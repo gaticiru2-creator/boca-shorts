@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boca Shorts</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         background: #0b2f7a; color: #fff; line-height: 1.6; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 24px; }
+  h1 { color: #f3b700; font-size: 2.4rem; margin: 0 0 8px; }
+  .card { background: rgba(0,0,0,.25); border: 2px solid #f3b700; border-radius: 16px;
+          padding: 20px 24px; margin: 24px 0; }
+  a { color: #f3b700; }
+  footer { margin-top: 40px; font-size: .9rem; opacity: .8; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Boca Shorts</h1>
+  <p>Herramienta personal y automática que publica en mi propio canal de YouTube
+     resúmenes breves (YouTube Shorts) de las noticias de Boca Juniors.</p>
+
+  <div class="card">
+    <h2>Cómo funciona</h2>
+    <ul>
+      <li>Lee titulares públicos de medios deportivos (RSS).</li>
+      <li>Una inteligencia artificial redacta un resumen corto, citando siempre las fuentes originales.</li>
+      <li>Se genera un video con voz sintética, imágenes ilustrativas creadas con IA y subtítulos, y se sube a mi canal.</li>
+      <li>Todos los videos indican que la voz y las imágenes son generadas por IA.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Uso de datos de Google</h2>
+    <p>La aplicación usa la API de YouTube únicamente con el permiso
+       <code>youtube.upload</code>, solo para subir videos al canal de su dueño.
+       No tiene otros usuarios y no recopila datos personales.</p>
+    <p><a href="privacy.html">Política de privacidad</a></p>
+  </div>
+
+  <footer>
+    Proyecto independiente, sin relación oficial con el Club Atlético Boca Juniors.
+  </footer>
+</main>
+</body>
+</html>

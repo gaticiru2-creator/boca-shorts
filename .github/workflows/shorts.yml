@@ -1,0 +1,89 @@
+# Genera y sube un Short de Boca cada 8 horas.
+# El horario del cron está en UTC: 00:00, 08:00 y 16:00 UTC
+# = 21:00, 05:00 y 13:00 hora argentina.
+name: Boca Shorts
+
+on:
+  schedule:
+    - cron: "0 */8 * * *"
+  workflow_dispatch:          # botón "Run workflow" para correrlo a mano
+    inputs:
+      dry_run:
+        description: "Dry-run (genera el video pero NO lo sube)"
+        type: boolean
+        default: true
+
+# Necesario para guardar state.json (notas ya usadas) en el repo.
+permissions:
+  contents: write
+
+# Nunca dos ejecuciones a la vez (evita subir dos veces la misma noticia).
+concurrency:
+  group: boca-shorts
+  cancel-in-progress: false
+
+jobs:
+  short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Descargar el código
+        uses: actions/checkout@v4
+
+      - name: Instalar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar ffmpeg y fuentes
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          sudo apt-get install -y -qq fonts-montserrat || echo "Montserrat no disponible, uso DejaVu"
+
+      - name: Instalar dependencias de Python
+        run: pip install -r requirements.txt
+
+      - name: Generar (y subir) el Short
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          # Opcionales: se configuran en Settings > Secrets and variables > Actions > Variables
+          YT_PRIVACY: ${{ vars.YT_PRIVACY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GROQ_MODEL: ${{ vars.GROQ_MODEL }}
+          TTS_VOICE: ${{ vars.TTS_VOICE }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
+            python -m src.main --dry-run
+          else
+            python -m src.main
+          fi
+
+      - name: Guardar el video como artefacto (para revisarlo)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: short-${{ github.run_number }}
+          path: output/
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Guardar state.json (notas ya usadas)
+        if: success()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json
+          if git diff --cached --quiet; then
+            echo "state.json sin cambios"
+          else
+            git commit -m "Actualizar state.json [skip ci]"
+            git push
+          fi

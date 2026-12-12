@@ -1,0 +1,154 @@
+"""
+Prueba que, si Gemini falla, el sistema pasa solo a Groq.
+
+No necesita claves ni internet: simula las respuestas.
+Correr con:  python -m tests.test_fallback
+"""
+import json
+from types import SimpleNamespace
+
+from google.genai import errors
+
+from src import script_gen
+from src.llm import GeminiProvider, ProviderError
+from src.news import NewsItem
+from src.utils import setup_logging
+
+ITEMS = [
+    NewsItem("1", "Boca se consagró campeón del Clausura femenino ante Talleres",
+             "El equipo empató en el final y se quedó con el título.", "https://x/1",
+             "ESPN", "2026-12-12T03:00:00+00:00"),
+    NewsItem("2", "Se habla de una posible salida de un delantero de Boca en 2027",
+             "", "https://x/2", "Olé", "2026-12-12T02:00:00+00:00"),
+]
+
+GOOD_SCRIPT = (
+    "¿Te enteraste de lo que pasó anoche? Las chicas de Boca volvieron a dar la vuelta. "
+    "El equipo femenino rescató un empate agónico contra Talleres y con ese resultado se "
+    "quedó con el Clausura, otro título para las vitrinas del club. Un festejo enorme para "
+    "un plantel que viene peleando arriba hace rato y que demostró carácter hasta el último "
+    "minuto. Y ojo con el mercado, porque hay movimientos que pueden cambiar el ataque. "
+    "Según versiones que circulan, un delantero xeneize podría irse del club el año que viene. "
+    "Por ahora es solo un rumor y no hay nada confirmado, así que habrá que esperar a ver qué "
+    "decide la dirigencia y qué dice el propio jugador cuando termine el año. Mientras tanto, "
+    "a disfrutar de esta copa que tanto se merecían. Suscribite al canal para no perderte "
+    "ninguna novedad de Boca."
+)
+GOOD_JSON = json.dumps({"title": "Las chicas de Boca campeonas y un rumor de salida",
+                        "description": "Resumen de las noticias de Boca.",
+                        "tags": ["Boca", "fútbol femenino"], "script": GOOD_SCRIPT,
+                        "sources": [1, 2],
+                        "scenes": [
+                            {"start_words": "¿Te enteraste de lo",
+                             "image_prompt": "Female football players celebrating a title under confetti at night"},
+                            {"start_words": "Un festejo enorme para",
+                             "image_prompt": "Golden trophy on a podium with stadium lights behind"},
+                            {"start_words": "Y ojo con el",
+                             "image_prompt": "A contract and a football on an office desk, moody light"},
+                            {"start_words": "Mientras tanto, a disfrutar",
+                             "image_prompt": "Crowded stands at night with blue and gold flares"}]})
+
+
+class FakeGroq:
+    name = "groq"
+    calls = 0
+
+    def complete_json(self, system, user):
+        FakeGroq.calls += 1
+        return GOOD_JSON
+
+
+def _gemini_that_raises(exc):
+    """GeminiProvider REAL, pero con un cliente falso que lanza `exc`."""
+    g = GeminiProvider.__new__(GeminiProvider)
+    g.model = "gemini-test"
+
+    def boom(**kwargs):
+        raise exc
+    g.client = SimpleNamespace(models=SimpleNamespace(generate_content=boom))
+    return g
+
+
+class GeminiBadJSON:
+    name = "gemini"
+    calls = 0
+
+    def complete_json(self, system, user):
+        GeminiBadJSON.calls += 1
+        return "esto no es JSON {"
+
+
+def test_429_falls_back_to_groq(monkeypatch=None):
+    script_gen.time.sleep = lambda s: None  # no esperar en la prueba
+    FakeGroq.calls = 0
+    err = errors.ClientError(429, {"error": {"code": 429, "message": "Resource exhausted",
+                                             "status": "RESOURCE_EXHAUSTED"}})
+    result = script_gen.generate_script(ITEMS, [_gemini_that_raises(err), FakeGroq()])
+    assert result["provider"] == "groq", result
+    assert FakeGroq.calls == 1
+    print("OK: 429 de Gemini -> 3 reintentos -> Groq")
+
+
+def test_invalid_json_falls_back_to_groq():
+    script_gen.time.sleep = lambda s: None
+    GeminiBadJSON.calls = 0
+    result = script_gen.generate_script(ITEMS, [GeminiBadJSON(), FakeGroq()])
+    assert result["provider"] == "groq"
+    assert GeminiBadJSON.calls == script_gen.ATTEMPTS_PER_PROVIDER
+    print("OK: JSON inválido de Gemini -> reintentos -> Groq")
+
+
+def test_bad_key_skips_retries():
+    script_gen.time.sleep = lambda s: None
+    err = errors.ClientError(400, {"error": {"code": 400, "message": "API key not valid",
+                                             "status": "INVALID_ARGUMENT"}})
+    result = script_gen.generate_script(ITEMS, [_gemini_that_raises(err), FakeGroq()])
+    assert result["provider"] == "groq"
+    print("OK: clave inválida de Gemini -> directo a Groq sin reintentar")
+
+
+def test_all_fail_raises():
+    script_gen.time.sleep = lambda s: None
+    try:
+        script_gen.generate_script(ITEMS, [GeminiBadJSON()])
+    except script_gen.PipelineError:
+        print("OK: si fallan todos, el pipeline corta con error claro")
+    else:
+        raise AssertionError("debería haber fallado")
+
+
+def test_validation_rejects_copy():
+    data = json.loads(GOOD_JSON)
+    data["script"] = GOOD_SCRIPT.replace(
+        "El equipo femenino rescató un empate agónico contra Talleres",
+        "Boca se consagró campeón del Clausura femenino ante Talleres")
+    try:
+        script_gen.validate(data, ITEMS)
+    except script_gen.InvalidScript as e:
+        assert "copia" in str(e), e
+        print(f"OK: detecta copia textual ({e})")
+    else:
+        raise AssertionError("debería detectar la copia")
+
+
+def test_validation_rejects_names_in_image():
+    data = json.loads(GOOD_JSON)
+    data["scenes"][0]["image_prompt"] = "Boca Juniors players celebrating at La Bombonera"
+    try:
+        script_gen.validate(data, ITEMS)
+    except script_gen.InvalidScript as e:
+        print(f"OK: rechaza nombres reales en las imágenes ({e})")
+    else:
+        raise AssertionError("debería detectar la copia")
+
+
+if __name__ == "__main__":
+    setup_logging()
+    assert isinstance(ProviderError("x"), Exception)
+    test_429_falls_back_to_groq()
+    test_invalid_json_falls_back_to_groq()
+    test_bad_key_skips_retries()
+    test_all_fail_raises()
+    test_validation_rejects_copy()
+    test_validation_rejects_names_in_image()
+    print("\nTodas las pruebas de respaldo pasaron.")

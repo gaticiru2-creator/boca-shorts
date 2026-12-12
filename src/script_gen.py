@@ -1,0 +1,225 @@
+"""
+Paso 2: GUION.
+
+`generate_script(news_items)` le pide a la IA un guion en JSON, lo valida y,
+si algo sale mal, reintenta con backoff y pasa al proveedor de respaldo.
+"""
+import json
+import re
+import time
+import random
+
+from .llm import LLMProvider, ProviderError, get_providers
+from .news import NewsItem, _normalize
+from .utils import PipelineError, log
+
+MAX_CANDIDATES = 15     # cuántas notas le mostramos a la IA para que elija
+ATTEMPTS_PER_PROVIDER = 3
+MIN_WORDS, MAX_WORDS = 100, 150  # pedimos 110-140; damos un margen al validar
+
+SYSTEM_PROMPT = """\
+Sos el guionista de un canal de YouTube Shorts de noticias de Boca Juniors.
+Escribís en español rioplatense (voseo), con tono de hincha informado: \
+cercano y con energía, pero serio con los datos.
+
+REGLAS ESTRICTAS (no negociables):
+1. Usá SOLO hechos que aparezcan en los titulares y resúmenes que te paso. \
+No agregues resultados, fechas, cifras, nombres, lesiones ni contexto que no estén ahí.
+2. No inventes citas ni pongas frases entre comillas atribuidas a nadie.
+3. Si una nota es un rumor, versión, posibilidad o negociación ("podría", "interesa", \
+"suena", "estaría"), decilo explícitamente como rumor ("se habla de", "según versiones").
+4. No copies frases textuales de las notas: contalo con tus palabras.
+5. Elegí como máximo 3 noticias (2 o 3 ideal), las más relevantes para el hincha. \
+Si hay notas repetidas sobre el mismo tema, tomalas como una sola.
+6. El guion se lee en voz alta: entre 110 y 140 palabras, sin emojis, sin hashtags, \
+sin listas ni viñetas, sin acotaciones entre paréntesis.
+7. La PRIMERA frase es un gancho corto que genere curiosidad.
+8. La ÚLTIMA frase invita a suscribirse al canal para no perderse nada de Boca.
+
+IMÁGENES: dividí el guion en 4 a 7 escenas, una por cada frase o idea (cada escena dura 
+unos 5 a 8 segundos, o sea entre 15 y 25 palabras del guion; la primera arranca con el gancho). Que las imágenes sean variadas 
+entre sí (planos generales, detalles, tribunas, objetos) para que el video tenga ritmo.
+Para cada escena escribí, EN INGLÉS, la descripción de una imagen que se va a generar con IA:
+- Una escena genérica y evocadora del tema (por ejemplo: un arquero volando hacia la pelota \
+en un estadio de noche; jugadoras festejando un título bajo papelitos; una oficina con un \
+contrato y una pelota sobre el escritorio; tribunas repletas con bengalas).
+- NUNCA nombres personas reales, clubes, marcas ni estadios por su nombre. Nada de caras \
+reconocibles, escudos, logos, camisetas con sponsors ni texto.
+- Para temas tristes (un fallecimiento), algo sobrio: unos guantes de arquero sobre el \
+césped, un estadio vacío al atardecer.
+
+Respondé SOLO con un objeto JSON válido, sin texto antes ni después, con esta forma:
+{
+  "title": "título atractivo de menos de 70 caracteres, sin hashtags",
+  "description": "2 o 3 oraciones que resuman el video",
+  "tags": ["entre 5 y 12 etiquetas cortas"],
+  "script": "el texto completo que va a leer el locutor",
+  "sources": [números de las notas que usaste, por ejemplo 1, 4],
+  "scenes": [
+    {"start_words": "las primeras 4 palabras exactas del guion donde empieza la escena",
+     "image_prompt": "English description of the image"}
+  ]
+}
+La primera escena empieza con las primeras palabras del guion."""
+
+# Palabras que no pueden aparecer en la descripción de una imagen.
+# (Que diga "no logos" o "no text" está bien: el estilo fijo ya lo pide igual.)
+BANNED_IN_IMAGE = ("boca", "juniors", "bombonera", "xeneize", "riquelme", "maradona")
+
+
+def _build_user_prompt(items: list[NewsItem]) -> str:
+    lines = ["Estas son las notas disponibles (más recientes primero):\n"]
+    for n, it in enumerate(items, start=1):
+        lines.append(f"[{n}] ({it.source}) {it.title}")
+        if it.summary:
+            lines.append(f"    Resumen: {it.summary}")
+    lines.append("\nEscribí el guion siguiendo todas las reglas.")
+    return "\n".join(lines)
+
+
+# ----------------------------------------------------------------------------
+# Validación
+# ----------------------------------------------------------------------------
+class InvalidScript(Exception):
+    pass
+
+
+def _extract_json(text: str) -> dict:
+    """Parsea el JSON; tolera que el modelo lo envuelva en ```json ... ```."""
+    text = text.strip()
+    text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text)
+    try:
+        data = json.loads(text)
+    except json.JSONDecodeError as e:
+        raise InvalidScript(f"no es JSON válido ({e})") from e
+    if not isinstance(data, dict):
+        raise InvalidScript("el JSON no es un objeto")
+    return data
+
+
+def _copied_fragment(script: str, items: list[NewsItem], n: int = 8) -> str | None:
+    """Busca si el guion copió 8+ palabras seguidas de alguna nota."""
+    words = _normalize(script).split()
+    script_ngrams = {" ".join(words[i:i + n]) for i in range(len(words) - n + 1)}
+    for it in items:
+        src = _normalize(f"{it.title} {it.summary}").split()
+        for i in range(len(src) - n + 1):
+            frag = " ".join(src[i:i + n])
+            if frag in script_ngrams:
+                return frag
+    return None
+
+
+def validate(data: dict, items: list[NewsItem]) -> dict:
+    """Controla el esquema y las reglas. Devuelve el dict limpio o lanza InvalidScript."""
+    for key, typ in (("title", str), ("description", str), ("tags", list),
+                     ("script", str), ("sources", list)):
+        if not isinstance(data.get(key), typ):
+            raise InvalidScript(f"falta '{key}' o no es {typ.__name__}")
+
+    title = data["title"].replace("#", "").strip()
+    if not 5 <= len(title) < 70:
+        raise InvalidScript(f"el título tiene {len(title)} caracteres (debe ser < 70)")
+
+    script = re.sub(r"\s+", " ", data["script"]).strip()
+    n_words = len(script.split())
+    if not MIN_WORDS <= n_words <= MAX_WORDS:
+        raise InvalidScript(f"el guion tiene {n_words} palabras (deben ser 110-140)")
+    if "suscrib" not in script[-250:].lower():
+        raise InvalidScript("el guion no cierra invitando a suscribirse")
+    if re.search(r"[#*\[\]]|https?://", script):
+        raise InvalidScript("el guion tiene hashtags, links o formato markdown")
+
+    frag = _copied_fragment(script, items)
+    if frag:
+        raise InvalidScript(f"el guion copia texto literal de una nota: '{frag}'")
+
+    try:
+        sources = sorted({int(s) for s in data["sources"]})
+    except (TypeError, ValueError) as e:
+        raise InvalidScript("'sources' debe ser una lista de números") from e
+    if not sources or not all(1 <= s <= len(items) for s in sources):
+        raise InvalidScript("'sources' tiene números de notas que no existen")
+    if len(sources) > 6:
+        raise InvalidScript("'sources' tiene demasiadas notas")
+
+    tags = [str(t).replace("#", "").strip() for t in data["tags"] if str(t).strip()]
+    return {
+        "title": title,
+        "description": data["description"].strip(),
+        "tags": tags[:15],
+        "script": script,
+        "sources": sources,
+        "scenes": _validate_scenes(data.get("scenes"), script),
+    }
+
+
+def _validate_scenes(scenes, script: str) -> list[dict]:
+    """Controla las escenas de imagen. Deben ser 1 a 4, con prompts limpios."""
+    if not isinstance(scenes, list) or not 3 <= len(scenes) <= 8:
+        raise InvalidScript("'scenes' debe ser una lista de 4 a 7 escenas")
+    clean = []
+    for s in scenes:
+        if not isinstance(s, dict):
+            raise InvalidScript("cada escena debe ser un objeto")
+        prompt = str(s.get("image_prompt", "")).strip()
+        start = str(s.get("start_words", "")).strip()
+        if len(prompt) < 15:
+            raise InvalidScript("una escena no tiene 'image_prompt'")
+        bad = [w for w in BANNED_IN_IMAGE if re.search(rf"\b{w}\b", prompt.lower())]
+        if bad:
+            raise InvalidScript(f"un image_prompt menciona {bad}: describí una escena "
+                                "genérica, sin nombres, logos ni texto")
+        clean.append({"start_words": start, "image_prompt": prompt})
+    return clean
+
+
+# ----------------------------------------------------------------------------
+# Función principal
+# ----------------------------------------------------------------------------
+def generate_script(news_items: list[NewsItem],
+                    providers: list[LLMProvider] | None = None) -> dict:
+    """
+    Genera el guion a partir de las noticias.
+
+    Devuelve: {title, description, tags, script, sources, provider, used_items}
+    donde used_items son las NewsItem que la IA dijo haber usado.
+    """
+    items = news_items[:MAX_CANDIDATES]
+    providers = get_providers() if providers is None else providers
+    if not providers:
+        raise PipelineError("No hay ningún proveedor de IA configurado "
+                            "(cargá GEMINI_API_KEY y/o GROQ_API_KEY).")
+
+    base_prompt = _build_user_prompt(items)
+    for provider in providers:
+        prompt = base_prompt
+        for attempt in range(1, ATTEMPTS_PER_PROVIDER + 1):
+            log.info("Pidiendo guion a %s (intento %d/%d)",
+                     provider.name, attempt, ATTEMPTS_PER_PROVIDER)
+            try:
+                raw = provider.complete_json(SYSTEM_PROMPT, prompt)
+                result = validate(_extract_json(raw), items)
+            except ProviderError as e:
+                log.warning("%s falló: %s", provider.name, e)
+                if not e.retryable:
+                    break  # clave/modelo inválido: no tiene sentido insistir
+            except InvalidScript as e:
+                log.warning("Respuesta de %s inválida: %s", provider.name, e)
+                # Le contamos al modelo qué hizo mal para que lo corrija.
+                prompt = (f"{base_prompt}\n\nATENCIÓN: tu respuesta anterior se rechazó "
+                          f"porque {e}. Corregilo y respetá todas las reglas.")
+            else:
+                result["provider"] = provider.name
+                result["used_items"] = [items[s - 1] for s in result["sources"]]
+                log.info("Guion OK con %s: \"%s\" (%d palabras)", provider.name,
+                         result["title"], len(result["script"].split()))
+                return result
+            if attempt < ATTEMPTS_PER_PROVIDER:
+                wait = 3 * 2 ** (attempt - 1) + random.uniform(0, 1)
+                log.info("Espero %.1f s antes de reintentar", wait)
+                time.sleep(wait)
+        log.warning("Paso al siguiente proveedor de IA")
+
+    raise PipelineError("Ningún proveedor de IA pudo generar un guion válido. "
+                        "Revisá las claves y los límites del plan gratuito.")

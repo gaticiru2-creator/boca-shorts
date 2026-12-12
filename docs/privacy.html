@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad — Boca Shorts</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         background: #f6f7fb; color: #1b2440; line-height: 1.65; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 24px; }
+  h1 { color: #0b2f7a; margin-bottom: 4px; }
+  h2 { color: #0b2f7a; margin-top: 32px; }
+  .muted { color: #5b6480; }
+  a { color: #0b2f7a; }
+  hr { border: 0; border-top: 1px solid #d5d9e6; margin: 40px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Política de privacidad</h1>
+  <p class="muted">Boca Shorts · Última actualización: 12 de diciembre de 2026</p>
+
+  <h2>Qué es esta aplicación</h2>
+  <p>Boca Shorts es una herramienta personal y automática que genera videos cortos
+     con resúmenes de noticias de Boca Juniors y los sube al canal de YouTube de su dueño.
+     No es un servicio para el público: no tiene otros usuarios ni cuentas.</p>
+
+  <h2>Datos de Google a los que accede</h2>
+  <p>La aplicación solicita un único permiso de la API de YouTube:
+     <code>https://www.googleapis.com/auth/youtube.upload</code>, que permite subir videos.
+     Lo usa exclusivamente para publicar los videos que genera en el canal de su dueño.
+     No lee, modifica ni borra otros videos, comentarios, suscriptores, listas ni
+     ningún otro dato de la cuenta.</p>
+
+  <h2>Qué datos se guardan</h2>
+  <ul>
+    <li>El token de autorización de YouTube del dueño del canal, guardado de forma
+        cifrada como secreto del repositorio en GitHub. No se comparte con nadie.</li>
+    <li>Una lista de las direcciones (URL) de las noticias ya usadas, para no repetirlas.
+        Son enlaces públicos de medios periodísticos, no datos personales.</li>
+  </ul>
+  <p>La aplicación <strong>no recopila datos personales</strong> de espectadores ni de
+     ninguna otra persona, no usa cookies ni herramientas de seguimiento, y no vende ni
+     transfiere datos a terceros.</p>
+
+  <h2>Servicios de terceros</h2>
+  <p>Para generar los resúmenes se envían a servicios de inteligencia artificial
+     (Google Gemini y Groq) únicamente titulares y resúmenes públicos de noticias.
+     Para generar la voz se envía el texto del guion a un servicio de texto a voz, y para
+     ilustrar los videos se envían descripciones genéricas de escenas a un servicio de
+     generación de imágenes (Cloudflare Workers AI).
+     Ninguno de estos envíos incluye datos personales ni datos de la cuenta de Google.</p>
+
+  <h2>Cumplimiento</h2>
+  <p>El uso de la información recibida de las API de Google cumple con la
+     <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de
+     datos de usuario de los servicios de API de Google</a>, incluidos los requisitos de uso
+     limitado, y con las <a href="https://www.youtube.com/t/terms">Condiciones del servicio de
+     YouTube</a>. También se aplica la
+     <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</p>
+
+  <h2>Cómo revocar el acceso</h2>
+  <p>El dueño del canal puede quitarle el permiso a la aplicación en cualquier momento desde
+     <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+     Al hacerlo, la aplicación deja de poder subir videos.</p>
+
+  <h2>Contacto</h2>
+  <p>Para cualquier consulta sobre esta política, escribí a la dirección de correo de
+     asistencia que figura en la pantalla de consentimiento de Google de esta aplicación.</p>
+
+  <hr>
+
+  <h2>Summary (English)</h2>
+  <p>Boca Shorts is a personal, single-user tool that uploads auto-generated news summary
+     Shorts to its owner's YouTube channel. It requests only the
+     <code>youtube.upload</code> scope and uses it solely to upload videos to the owner's
+     channel. It does not collect personal data from anyone, does not use cookies or
+     tracking, and does not share or sell data. The OAuth token is stored encrypted as a
+     GitHub repository secret. Use of information received from Google APIs adheres to the
+     Google API Services User Data Policy, including the Limited Use requirements. Access can
+     be revoked at any time at myaccount.google.com/permissions.</p>
+</main>
+</body>
+</html>
