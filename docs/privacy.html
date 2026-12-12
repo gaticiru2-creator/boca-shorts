@@ -25,6 +25,14 @@
      con resúmenes de noticias de Boca Juniors y los sube al canal de YouTube de su dueño.
      No es un servicio para el público: no tiene otros usuarios ni cuentas.</p>
 
+  <h2>Uso de los Servicios de API de YouTube</h2>
+  <p><strong>Esta aplicación usa los Servicios de API de YouTube</strong> (YouTube API
+     Services) para subir videos. Al usar esta aplicación, aceptás quedar sujeto a las
+     <a href="https://www.youtube.com/t/terms">Condiciones del Servicio de YouTube</a>.
+     La información obtenida a través de los Servicios de API de YouTube también está sujeta a la
+     <a href="https://policies.google.com/privacy">Política de Privacidad de Google</a>
+     (<a href="http://www.google.com/policies/privacy">www.google.com/policies/privacy</a>).</p>
+
   <h2>Datos de Google a los que accede</h2>
   <p>La aplicación solicita un único permiso de la API de YouTube:
      <code>https://www.googleapis.com/auth/youtube.upload</code>, que permite subir videos.
@@ -61,8 +69,25 @@
 
   <h2>Cómo revocar el acceso</h2>
   <p>El dueño del canal puede quitarle el permiso a la aplicación en cualquier momento desde
-     <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+     la página de configuración de seguridad de Google:
+     <a href="https://security.google.com/settings/security/permissions">security.google.com/settings/security/permissions</a>
+     (también accesible en
+     <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>).
      Al hacerlo, la aplicación deja de poder subir videos.</p>
+
+  <h2>Eliminación de datos</h2>
+  <p>Los únicos datos relacionados con la cuenta de Google que guarda la aplicación son el
+     token de autorización y los identificadores de los videos que subió. Para eliminarlos:</p>
+  <ul>
+    <li>Al revocar el acceso (ver sección anterior), el token deja de funcionar de inmediato.</li>
+    <li>El token se borra eliminando el secreto <code>YT_REFRESH_TOKEN</code> del repositorio,
+        y la lista de videos se borra eliminando el archivo <code>state.json</code>.</li>
+    <li>Además, la lista de noticias y videos usados se depura automáticamente: cada registro
+        se elimina a los 14 días.</li>
+    <li>Cualquier persona puede pedir la eliminación de datos escribiendo a la dirección de
+        contacto indicada abajo; la solicitud se atiende dentro de los 7 días.</li>
+  </ul>
+  <p>Los videos publicados en YouTube pueden borrarse en cualquier momento desde YouTube Studio.</p>
 
   <h2>Contacto</h2>
   <p>Para cualquier consulta sobre esta política, escribí a la dirección de correo de
@@ -71,14 +96,21 @@
   <hr>
 
   <h2>Summary (English)</h2>
-  <p>Boca Shorts is a personal, single-user tool that uploads auto-generated news summary
+  <p><strong>This application uses YouTube API Services.</strong> By using it you agree to be
+     bound by the YouTube Terms of Service (https://www.youtube.com/t/terms), and the Google
+     Privacy Policy (http://www.google.com/policies/privacy) applies.
+     Boca Shorts is a personal, single-user tool that uploads auto-generated news summary
      Shorts to its owner's YouTube channel. It requests only the
      <code>youtube.upload</code> scope and uses it solely to upload videos to the owner's
      channel. It does not collect personal data from anyone, does not use cookies or
      tracking, and does not share or sell data. The OAuth token is stored encrypted as a
      GitHub repository secret. Use of information received from Google APIs adheres to the
      Google API Services User Data Policy, including the Limited Use requirements. Access can
-     be revoked at any time at myaccount.google.com/permissions.</p>
+     be revoked at any time at https://security.google.com/settings/security/permissions.
+     Stored data (the token and the list of uploaded video IDs) can be deleted by revoking
+     access and removing the repository secret and state.json; records are also purged
+     automatically after 14 days. Deletion requests sent to the contact address on the Google
+     consent screen are handled within 7 days.</p>
 </main>
 </body>
 </html>
