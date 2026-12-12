@@ -54,6 +54,8 @@ class FakeGroq:
     calls = 0
 
     def complete_json(self, system, user):
+        if system == script_gen.VERIFY_PROMPT:
+            return '{"problems": []}'
         FakeGroq.calls += 1
         return GOOD_JSON
 
@@ -142,6 +144,50 @@ def test_validation_rejects_names_in_image():
         raise AssertionError("debería detectar la copia")
 
 
+class StrictChecker:
+    """Escribe un guion; el verificador lo rechaza la primera vez y lo aprueba después."""
+    name = "gemini"
+
+    def __init__(self):
+        self.writes = 0
+        self.checks = 0
+        self.prompts = []
+
+    def complete_json(self, system, user):
+        if system == script_gen.VERIFY_PROMPT:
+            self.checks += 1
+            if self.checks == 1:
+                return json.dumps({"problems": [{"frase": "podría irse",
+                                                 "problema": "ejemplo de error"}]})
+            return '{"problems": []}'
+        self.writes += 1
+        self.prompts.append(user)
+        return GOOD_JSON
+
+
+def test_fact_check_forces_rewrite():
+    script_gen.time.sleep = lambda s: None
+    p = StrictChecker()
+    result = script_gen.generate_script(ITEMS, [p])
+    assert result["provider"] == "gemini"
+    assert p.writes == 2 and p.checks == 2, (p.writes, p.checks)
+    assert "ejemplo de error" in p.prompts[1]
+    print("OK: si la verificación encuentra un error, el guion se rehace con esa corrección")
+
+
+class BrokenChecker(StrictChecker):
+    def complete_json(self, system, user):
+        if system == script_gen.VERIFY_PROMPT:
+            raise ProviderError("429 en la verificación", retryable=True)
+        return GOOD_JSON
+
+
+def test_fact_check_failure_does_not_block():
+    result = script_gen.generate_script(ITEMS, [BrokenChecker()])
+    assert result["provider"] == "gemini"
+    print("OK: si la verificación no responde, el guion se acepta igual (con aviso)")
+
+
 if __name__ == "__main__":
     setup_logging()
     assert isinstance(ProviderError("x"), Exception)
@@ -151,4 +197,6 @@ if __name__ == "__main__":
     test_all_fail_raises()
     test_validation_rejects_copy()
     test_validation_rejects_names_in_image()
+    test_fact_check_forces_rewrite()
+    test_fact_check_failure_does_not_block()
     print("\nTodas las pruebas de respaldo pasaron.")

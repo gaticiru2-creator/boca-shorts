@@ -27,8 +27,15 @@ REGLAS ESTRICTAS (no negociables):
 1. Usá SOLO hechos que aparezcan en los titulares y resúmenes que te paso. \
 No agregues resultados, fechas, cifras, nombres, lesiones ni contexto que no estén ahí.
 2. No inventes citas ni pongas frases entre comillas atribuidas a nadie.
-3. Si una nota es un rumor, versión, posibilidad o negociación ("podría", "interesa", \
-"suena", "estaría"), decilo explícitamente como rumor ("se habla de", "según versiones").
+3. RUMORES: si el título o el resumen usan condicional o lenguaje de posibilidad \
+("manejaría", "podría", "estaría", "sería", "interesa", "suena", "evalúa", "en carpeta"), \
+es un rumor y así lo tenés que contar ("según versiones", "se habla de", "todavía no hay \
+nada confirmado"). Nunca lo conviertas en un hecho ni le agregues certeza ("concreto", \
+"confirmado", "ya está"). Si una nota dice que algo "sigue" o "no hay novedades", contalo \
+igual, sin exagerar.
+3b. No cambies el papel de nadie: quién quiere a quién, quién negocia, quién es el \
+refuerzo y quién la alternativa, quién dijo qué. Si un título es ambiguo, quedate con lo \
+que dice literalmente o no lo uses.
 4. No copies frases textuales de las notas: contalo con tus palabras.
 5. Nunca uses más de 3 noticias; cuántas y en qué orden lo dice el FORMATO que te indico \
 al final del pedido. Elegí las más relevantes para el hincha. Si hay notas repetidas \
@@ -66,6 +73,23 @@ Respondé SOLO con un objeto JSON válido, sin texto antes ni después, con esta
   ]
 }
 La primera escena empieza con las primeras palabras del guion."""
+
+VERIFY_PROMPT = """\
+Sos un verificador de datos de un canal de noticias. Te paso unas notas (títulos y \
+resúmenes) y un guion escrito a partir de ellas. Tu trabajo es encontrar ERRORES DE \
+CONTENIDO en el guion. Marcá solo estos problemas:
+- un hecho, nombre, cifra, fecha o resultado que no está en ninguna nota;
+- un rumor o posibilidad (condicional, "interesa", "en carpeta", "suena") contado como \
+hecho seguro, o con más certeza de la que dice la nota;
+- un papel cambiado (quién es el refuerzo y quién la alternativa, quién negocia, quién \
+dijo qué, a quién se refiere cada dato);
+- una cita entre comillas inventada.
+NO marques: el estilo, el gancho, preguntas al público, la invitación a suscribirse, \
+frases de color genéricas ("la dirigencia se mueve", "un festejo enorme") ni \
+reformulaciones que respetan el sentido.
+Respondé SOLO con JSON: {"problems": [{"frase": "fragmento del guion", \
+"problema": "qué está mal y qué dice realmente la nota"}]}. \
+Si no hay errores, respondé {"problems": []}."""
 
 # Palabras que no pueden aparecer en la descripción de una imagen.
 # (Que diga "no logos" o "no text" está bien: el estilo fijo ya lo pide igual.)
@@ -181,6 +205,31 @@ def _validate_scenes(scenes, script: str) -> list[dict]:
     return clean
 
 
+def check_facts(provider: LLMProvider, result: dict, items: list[NewsItem]) -> None:
+    """
+    Segunda pasada: la IA compara el guion con las notas. Si encuentra errores
+    lanza InvalidScript (y el guion se rehace). Si la verificación misma falla
+    (límite de la API, respuesta rara), se avisa en el log y se sigue.
+    """
+    notes = "\n".join(f"[{n}] ({it.source}) {it.title}\n    Resumen: {it.summary or '-'}"
+                      for n, it in enumerate(items, start=1))
+    prompt = f"NOTAS:\n{notes}\n\nGUION:\n{result['script']}"
+    try:
+        data = _extract_json(provider.complete_json(VERIFY_PROMPT, prompt))
+        problems = data["problems"]
+        if not isinstance(problems, list):
+            raise TypeError("'problems' no es una lista")
+    except (ProviderError, InvalidScript, KeyError, TypeError) as e:
+        log.warning("No se pudo verificar el guion con %s (%s); sigo sin verificar",
+                    provider.name, e)
+        return
+    if problems:
+        detail = "; ".join(f"\"{p.get('frase', '')}\": {p.get('problema', '')}"
+                           if isinstance(p, dict) else str(p) for p in problems[:4])
+        raise InvalidScript(f"la verificación encontró errores de contenido: {detail}")
+    log.info("Verificación de datos OK (%s)", provider.name)
+
+
 # ----------------------------------------------------------------------------
 # Función principal
 # ----------------------------------------------------------------------------
@@ -211,6 +260,7 @@ def generate_script(news_items: list[NewsItem],
             try:
                 raw = provider.complete_json(SYSTEM_PROMPT, prompt)
                 result = validate(_extract_json(raw), items)
+                check_facts(provider, result, items)
             except ProviderError as e:
                 log.warning("%s falló: %s", provider.name, e)
                 if not e.retryable:
