@@ -6,7 +6,9 @@ Dibuja cada cuadro con numpy + Pillow y se lo pasa a ffmpeg por una tubería
 
 Elementos del video (1080x1920, 30 fps):
   - Fondo animado: degradado azul con una franja dorada que ondula suave.
-  - Arriba: rótulo "NOTICIAS DE BOCA" y el título del video en una caja.
+  - Arriba: rótulo del formato (por ejemplo "A FONDO") y el título en una caja.
+  - Los colores, el rótulo y el tamaño de los subtítulos cambian según el
+    formato elegido en styles.py, para que los videos no sean todos iguales.
   - Centro: subtítulos grandes, con contorno, palabra resaltada en dorado.
   - Abajo: barra de progreso dorada.
 No usa fotos, capturas ni escudos: todo se genera por código.
@@ -22,7 +24,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-from . import config
+from . import config, styles
 from .tts import WordTiming
 from .utils import PipelineError, log
 
@@ -119,18 +121,24 @@ def _wrap(text: str, fnt: ImageFont.FreeTypeFont, max_w: int) -> list[str]:
     return lines
 
 
-def header_layer(title: str) -> Image.Image:
+DEFAULT_STYLE = styles.FORMATS[0]
+
+
+def header_layer(title: str, style: dict = DEFAULT_STYLE) -> Image.Image:
     """Capa transparente con el rótulo y el título (no cambia en todo el video)."""
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
+    theme = style["theme"]
 
-    # Rótulo dorado
+    # Rótulo del formato
+    tag = style["label"]
     tag_font = font(46)
-    tag = "NOTICIAS DE BOCA"
+    while tag_font.getlength(tag) > W - 220 and tag_font.size > 30:
+        tag_font = font(tag_font.size - 4)
     tw = tag_font.getlength(tag)
     x0 = (W - tw) / 2 - 34
-    d.rounded_rectangle((x0, 150, x0 + tw + 68, 230), radius=40, fill=GOLD_T)
-    d.text((W / 2, 190), tag, font=tag_font, fill=(10, 30, 80), anchor="mm")
+    d.rounded_rectangle((x0, 150, x0 + tw + 68, 230), radius=40, fill=theme["pill_bg"])
+    d.text((W / 2, 190), tag, font=tag_font, fill=theme["pill_fg"], anchor="mm")
 
     # Título: hasta 3 líneas; achicamos la letra si no entra.
     for size in (76, 68, 60, 54):
@@ -142,7 +150,7 @@ def header_layer(title: str) -> Image.Image:
     line_h = int(size * 1.2)
     box_h = line_h * len(lines) + 60
     d.rounded_rectangle((50, 260, W - 50, 260 + box_h), radius=36,
-                        fill=(4, 18, 52, 215), outline=GOLD_T, width=6)
+                        fill=(4, 18, 52, 215), outline=theme["accent"], width=6)
     for i, ln in enumerate(lines):
         d.text((W / 2, 260 + 30 + line_h * i + line_h / 2), ln, font=tfont,
                fill=WHITE, anchor="mm")
@@ -163,8 +171,9 @@ def caption_groups(words: list[WordTiming], per_group: int) -> list[list[WordTim
 
 
 @lru_cache(maxsize=512)
-def caption_image(group_text: tuple[str, ...], active: int) -> Image.Image:
-    """Dibuja un grupo de palabras; la palabra `active` va en dorado y más grande."""
+def caption_image(group_text: tuple[str, ...], active: int,
+                  highlight: tuple = GOLD_T) -> Image.Image:
+    """Dibuja un grupo de palabras; la palabra `active` va en el color `highlight`."""
     layer = Image.new("RGBA", (W, 700), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
     words = [w.upper() for w in group_text]
@@ -184,7 +193,7 @@ def caption_image(group_text: tuple[str, ...], active: int) -> Image.Image:
         total = f.getlength(" ".join(lw))
         x = (W - total) / 2
         for word in lw:
-            color = GOLD_T if idx == active else WHITE
+            color = highlight if idx == active else WHITE
             d.text((x, y), word, font=f, fill=color, stroke_width=10, stroke_fill=BLACK)
             x += f.getlength(word + " ")
             idx += 1
@@ -216,19 +225,14 @@ def _rounded_mask(size: int, radius: int) -> Image.Image:
     return mask
 
 
-_CARD_MASK = None
-_CARD_BORDER = None
-
-
-def _card_assets():
-    global _CARD_MASK, _CARD_BORDER
-    if _CARD_MASK is None:
-        _CARD_MASK = _rounded_mask(CARD, 40)
-        border = Image.new("RGBA", (CARD + 16, CARD + 16), (0, 0, 0, 0))
-        ImageDraw.Draw(border).rounded_rectangle((0, 0, CARD + 15, CARD + 15), radius=48,
-                                                 outline=GOLD_T, width=8)
-        _CARD_BORDER = border
-    return _CARD_MASK, _CARD_BORDER
+@lru_cache(maxsize=8)
+def _card_assets(accent: tuple = GOLD_T):
+    """Máscara redondeada de la tarjeta y su borde del color del formato."""
+    mask = _rounded_mask(CARD, 40)
+    border = Image.new("RGBA", (CARD + 16, CARD + 16), (0, 0, 0, 0))
+    ImageDraw.Draw(border).rounded_rectangle((0, 0, CARD + 15, CARD + 15), radius=48,
+                                             outline=accent, width=8)
+    return mask, border
 
 
 # Movimientos de cámara ("efecto Ken Burns"). Cada escena usa uno distinto.
@@ -243,8 +247,9 @@ def _ease(x: float) -> float:
 class SceneVisual:
     """Prepara una imagen: fondo desenfocado (fijo) + tarjeta con movimiento de cámara."""
 
-    def __init__(self, path: Path, move: str = "zoom_in"):
+    def __init__(self, path: Path, move: str = "zoom_in", accent: tuple = GOLD_T):
         self.move = move
+        self.accent = accent
         from PIL import ImageEnhance, ImageFilter, ImageOps
         img = ImageOps.exif_transpose(Image.open(path)).convert("RGB")
         side = min(img.size)  # recorte cuadrado centrado
@@ -287,7 +292,7 @@ class SceneVisual:
 
     def frame(self, progress: float, punch: float = 0.0) -> Image.Image:
         """progress: 0 a 1 durante la escena. punch: zoom extra al entrar (0 a 1)."""
-        mask, border = _card_assets()
+        mask, border = _card_assets(self.accent)
         x0, y0, x1, y1 = self._box(_ease(progress))
         if punch:  # "golpe" de zoom al aparecer la imagen
             k = (x1 - x0) * 0.08 * punch
@@ -360,7 +365,8 @@ def _base_frame(t: float, scene_idx: int, starts: list[float], visuals: list,
 def render_frame(t: float, duration: float, header: Image.Image,
                  groups: list[list[WordTiming]],
                  starts: list[float] | None = None,
-                 visuals: list | None = None) -> Image.Image:
+                 visuals: list | None = None,
+                 theme: dict = DEFAULT_STYLE["theme"]) -> Image.Image:
     starts = starts or [0.0]
     visuals = visuals or []
     idx = max(i for i, s in enumerate(starts) if s <= t) if t >= starts[0] else 0
@@ -382,32 +388,40 @@ def render_frame(t: float, duration: float, header: Image.Image,
             break
     if current and t <= current[-1].end + 0.6:
         active = max(i for i, w in enumerate(current) if w.start <= t)
-        img = caption_image(tuple(w.word for w in current), active)
-        frame.alpha_composite(img, (0, CAPTION_Y))
+        img = caption_image(tuple(w.word for w in current), active, theme["highlight"])
+        frame.alpha_composite(img, (0, CAPTION_Y + theme["caption_dy"]))
 
     # Barra de progreso
     d = ImageDraw.Draw(frame)
-    d.rectangle((0, H - 18, int(W * min(t / duration, 1)), H), fill=GOLD_T)
+    d.rectangle((0, H - 18, int(W * min(t / duration, 1)), H), fill=theme["accent"])
     return frame.convert("RGB")
 
 
 def render_video(title: str, words: list[WordTiming], voice_mp3: Path,
                  audio_dur: float, out_mp4: Path,
                  scenes: list[dict] | None = None,
-                 image_paths: list[Path | None] | None = None) -> Path:
+                 image_paths: list[Path | None] | None = None,
+                 style: dict | None = None) -> Path:
+    style = style or DEFAULT_STYLE
+    theme = style["theme"]
     duration = round(audio_dur + 0.8, 2)  # pequeña cola al final
     n_frames = int(duration * FPS)
-    header = header_layer(title)
-    groups = caption_groups(words, config.WORDS_PER_CAPTION)
+    header = header_layer(title, style)
+    # WORDS_PER_CAPTION en .env manda; si no está, cada formato usa su tamaño.
+    per_group = int(os.getenv("WORDS_PER_CAPTION") or theme["words"])
+    groups = caption_groups(words, per_group)
+    log.info("Diseño: rótulo '%s', subtítulos de a %d palabras", style["label"], per_group)
     music = _pick_music()
 
     # Escenas: cuándo empieza cada una y su imagen (None = fondo animado)
     starts, visuals = [0.0], []
     if scenes and image_paths and any(image_paths):
         starts = scene_start_times(scenes, words)
+        shift = random.randrange(len(MOVES))  # cada video arranca con otro movimiento
         for n, p in enumerate(image_paths):
             try:
-                visuals.append(SceneVisual(p, MOVES[n % len(MOVES)]) if p else None)
+                move = MOVES[(n + shift) % len(MOVES)]
+                visuals.append(SceneVisual(p, move, theme["accent"]) if p else None)
             except Exception as e:  # noqa: BLE001  (imagen corrupta)
                 log.warning("Imagen inválida %s, uso fondo animado: %s", p, e)
                 visuals.append(None)
@@ -438,7 +452,7 @@ def render_video(title: str, words: list[WordTiming], voice_mp3: Path,
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stderr=subprocess.PIPE)
     try:
         for i in range(n_frames):
-            frame = render_frame(i / FPS, duration, header, groups, starts, visuals)
+            frame = render_frame(i / FPS, duration, header, groups, starts, visuals, theme)
             proc.stdin.write(frame.tobytes())
             if i and i % (FPS * 10) == 0:
                 log.info("  %d/%d cuadros", i, n_frames)

@@ -21,6 +21,7 @@ RSS (Google News, Olé, TyC Sports, ESPN)
 |---|---|
 | `src/news.py` | Lee los RSS, filtra las últimas 12 h, saca repetidas y ya usadas (`state.json`) |
 | `src/llm.py` | Proveedores de IA (Gemini y Groq). Para sumar otro, se agrega una clase |
+| `src/styles.py` | Elige el formato y el tipo de gancho de cada video, sin repetir los recientes |
 | `src/script_gen.py` | `generate_script(news_items)`: prompt, validación del JSON, reintentos y respaldo |
 | `src/tts.py` | Texto a voz con edge-tts y tiempos por palabra |
 | `src/images.py` | Genera una imagen IA por escena (Cloudflare FLUX; si falla, fondo animado) |
@@ -214,6 +215,14 @@ videos que te gusten.
   el error al modelo y reintenta (3 veces con espera creciente); después pasa a Groq.
   Además del esquema pedido (`title`, `description`, `tags`, `script`) se pide `sources`
   (qué notas usó) para poner en la descripción **solo** los links reales de esas notas.
+- **Variedad**: para que los Shorts no salgan todos iguales (YouTube penaliza el contenido
+  repetitivo), cada video elige al azar un **formato** (resumen, a fondo, 3 cosas que tenés
+  que saber, último momento, ¿vos qué opinás?) y un **tipo de gancho** (pregunta, dato fuerte,
+  contraste, llamado de atención, número, "si te perdiste"). No repite el formato de los
+  últimos 2 videos ni el gancho de los últimos 3, y le pasa a la IA las primeras frases
+  recientes para que no las imite. El rótulo, los colores y el tamaño de los subtítulos
+  cambian según el formato. Para forzar uno al probar: `SHORT_FORMAT=a_fondo` y
+  `SHORT_HOOK=dato` (los ids están en `src/styles.py`).
 - **Voz**: edge-tts devuelve el momento de cada palabra. Si la locución dura más de 58 s,
   se regenera un poco más rápida.
 - **Imágenes**: la IA del guion divide el texto en 4 a 7 escenas y describe (en inglés) una
@@ -223,8 +232,8 @@ videos que te gusten.
   cambios llevan fundido con golpe de zoom. Si no hay clave o falla, esa escena usa el fondo
   animado.
 - **Video**: fondo azul con una franja dorada ondulante cuando no hay imagen, todo generado
-  por código (sin fotos de agencias ni escudos). Subtítulos de a 3 palabras con la palabra actual en dorado
-  (`WORDS_PER_CAPTION=1` para que sea estrictamente de a una). Barra de progreso abajo.
+  por código (sin fotos de agencias ni escudos). Subtítulos de a 2 o 3 palabras (según el formato) con la palabra
+  actual resaltada (`WORDS_PER_CAPTION=1` para que sea estrictamente de a una). Barra de progreso abajo.
 - **Validación**: antes de subir se comprueba con ffprobe que dure < 60 s, sea 1080x1920 y
   tenga audio. Si algo falla, el job termina en rojo con un mensaje claro y **no sube nada**.
 - **YouTube**: título con `#Shorts`, categoría Deportes (17), idioma `es`, no apto para niños,

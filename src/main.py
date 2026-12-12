@@ -14,7 +14,7 @@ import json
 import sys
 from datetime import datetime, timezone
 
-from . import config, images, news, script_gen, tts, video, youtube
+from . import config, images, news, script_gen, styles, tts, video, youtube
 from .utils import PipelineError, log, setup_logging
 
 
@@ -31,10 +31,13 @@ def run(dry_run: bool, hours: float | None, ignore_state: bool) -> int:
 
     # 2. Guion
     log.info("== 2/5 Guion ==")
-    script = script_gen.generate_script(items)
+    style = styles.pick_style(news.load_state().get("recent_styles"))
+    log.info("Formato: %s | gancho: %s", style["format"]["id"], style["hook"]["id"])
+    script = script_gen.generate_script(items, style=style)
     meta = youtube.build_metadata(script)
     (config.OUTPUT_DIR / f"short_{stamp}.json").write_text(json.dumps(
         {**{k: v for k, v in script.items() if k != "used_items"},
+         "style": {"format": style["format"]["id"], "hook": style["hook"]["id"]},
          "sources_used": news.to_dicts(script["used_items"]), "youtube": meta},
         ensure_ascii=False, indent=2), encoding="utf-8")
     log.info("Guion:\n%s", script["script"])
@@ -50,7 +53,8 @@ def run(dry_run: bool, hours: float | None, ignore_state: bool) -> int:
                                                f"short_{stamp}")
     mp4 = config.OUTPUT_DIR / f"short_{stamp}.mp4"
     video.render_video(script["title"], words, mp3, dur, mp4,
-                       scenes=script["scenes"], image_paths=image_paths)
+                       scenes=script["scenes"], image_paths=image_paths,
+                       style=style["format"])
     video.validate_video(mp4)
 
     # 5. Subida
@@ -61,7 +65,8 @@ def run(dry_run: bool, hours: float | None, ignore_state: bool) -> int:
         return 0
     log.info("== 5/5 Subida ==")
     video_id = youtube.upload(mp4, meta)
-    news.mark_used(script["used_items"], video_id)  # solo si se subió bien
+    # Solo si se subió bien: notas usadas + estilo (para no repetirlo)
+    news.mark_used(script["used_items"], video_id, style=style, script=script["script"])
     log.info("Listo. Estado actualizado en state.json")
     return 0
 

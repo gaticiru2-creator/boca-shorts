@@ -10,6 +10,7 @@ import time
 import random
 
 from .llm import LLMProvider, ProviderError, get_providers
+from . import styles
 from .news import NewsItem, _normalize
 from .utils import PipelineError, log
 
@@ -29,12 +30,16 @@ No agregues resultados, fechas, cifras, nombres, lesiones ni contexto que no est
 3. Si una nota es un rumor, versión, posibilidad o negociación ("podría", "interesa", \
 "suena", "estaría"), decilo explícitamente como rumor ("se habla de", "según versiones").
 4. No copies frases textuales de las notas: contalo con tus palabras.
-5. Elegí como máximo 3 noticias (2 o 3 ideal), las más relevantes para el hincha. \
-Si hay notas repetidas sobre el mismo tema, tomalas como una sola.
+5. Nunca uses más de 3 noticias; cuántas y en qué orden lo dice el FORMATO que te indico \
+al final del pedido. Elegí las más relevantes para el hincha. Si hay notas repetidas \
+sobre el mismo tema, tomalas como una sola.
 6. El guion se lee en voz alta: entre 110 y 140 palabras, sin emojis, sin hashtags, \
 sin listas ni viñetas, sin acotaciones entre paréntesis.
-7. La PRIMERA frase es un gancho corto que genere curiosidad.
-8. La ÚLTIMA frase invita a suscribirse al canal para no perderse nada de Boca.
+7. La PRIMERA frase es un gancho corto, del TIPO que te indico al final del pedido.
+8. La ÚLTIMA frase invita a suscribirse al canal (con la palabra "suscribite" o \
+"suscribirte"), con una frase distinta cada vez.
+9. Cada video tiene que sonar distinto a los anteriores: variá la estructura, las \
+transiciones y las palabras, sin muletillas fijas.
 
 IMÁGENES: dividí el guion en 4 a 7 escenas, una por cada frase o idea (cada escena dura 
 unos 5 a 8 segundos, o sea entre 15 y 25 palabras del guion; la primera arranca con el gancho). Que las imágenes sean variadas 
@@ -67,12 +72,14 @@ La primera escena empieza con las primeras palabras del guion."""
 BANNED_IN_IMAGE = ("boca", "juniors", "bombonera", "xeneize", "riquelme", "maradona")
 
 
-def _build_user_prompt(items: list[NewsItem]) -> str:
+def _build_user_prompt(items: list[NewsItem], style: dict | None = None) -> str:
     lines = ["Estas son las notas disponibles (más recientes primero):\n"]
     for n, it in enumerate(items, start=1):
         lines.append(f"[{n}] ({it.source}) {it.title}")
         if it.summary:
             lines.append(f"    Resumen: {it.summary}")
+    if style:
+        lines.append("\n" + styles.style_prompt(style))
     lines.append("\nEscribí el guion siguiendo todas las reglas.")
     return "\n".join(lines)
 
@@ -178,9 +185,13 @@ def _validate_scenes(scenes, script: str) -> list[dict]:
 # Función principal
 # ----------------------------------------------------------------------------
 def generate_script(news_items: list[NewsItem],
-                    providers: list[LLMProvider] | None = None) -> dict:
+                    providers: list[LLMProvider] | None = None,
+                    style: dict | None = None) -> dict:
     """
     Genera el guion a partir de las noticias.
+
+    `style` (de styles.pick_style) indica formato y tipo de gancho; si no se pasa,
+    se usa el pedido base sin indicaciones de formato.
 
     Devuelve: {title, description, tags, script, sources, provider, used_items}
     donde used_items son las NewsItem que la IA dijo haber usado.
@@ -191,7 +202,7 @@ def generate_script(news_items: list[NewsItem],
         raise PipelineError("No hay ningún proveedor de IA configurado "
                             "(cargá GEMINI_API_KEY y/o GROQ_API_KEY).")
 
-    base_prompt = _build_user_prompt(items)
+    base_prompt = _build_user_prompt(items, style)
     for provider in providers:
         prompt = base_prompt
         for attempt in range(1, ATTEMPTS_PER_PROVIDER + 1):

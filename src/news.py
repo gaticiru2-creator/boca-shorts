@@ -130,8 +130,9 @@ def load_state() -> dict:
     return {"used": []}
 
 
-def mark_used(items: list[NewsItem], video_id: str | None = None) -> None:
-    """Guarda las notas usadas y borra las que tienen más de 14 días."""
+def mark_used(items: list[NewsItem], video_id: str | None = None,
+              style: dict | None = None, script: str = "") -> None:
+    """Guarda las notas usadas (y el estilo del video) y borra lo de más de 14 días."""
     state = load_state()
     now = datetime.now(timezone.utc)
     cutoff = now - timedelta(days=KEEP_STATE_DAYS)
@@ -140,6 +141,9 @@ def mark_used(items: list[NewsItem], video_id: str | None = None) -> None:
     for it in items:
         state["used"].append({"id": it.id, "title": it.title,
                               "ts": now.isoformat(), "video": video_id})
+    if style:
+        from . import styles
+        styles.remember(state, style, script, now.isoformat())
     config.STATE_FILE.write_text(
         json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
 
