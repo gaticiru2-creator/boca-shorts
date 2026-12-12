@@ -12,14 +12,31 @@
   .card { background: rgba(0,0,0,.25); border: 2px solid #f3b700; border-radius: 16px;
           padding: 20px 24px; margin: 24px 0; }
   a { color: #f3b700; }
-  footer { margin-top: 40px; font-size: .9rem; opacity: .8; }
+  footer { margin-top: 40px; font-size: .9rem; opacity: .85; }
+  nav.top { display: flex; gap: 20px; justify-content: flex-end; font-weight: 600; margin-bottom: 24px; }
+  .yt { display: flex; align-items: center; gap: 14px; background: #fff; color: #222;
+        border-radius: 14px; padding: 14px 20px; margin: 24px 0; }
+  .yt strong { font-size: 1.15rem; }
+  .yt a { color: #c00; font-weight: 700; }
 </style>
 </head>
 <body>
 <main>
+  <nav class="top">
+    <a href="privacy.html">Política de privacidad</a>
+    <a href="terms.html">Condiciones del Servicio</a>
+  </nav>
   <h1>Boca Shorts</h1>
   <p>Herramienta personal y automática que publica en mi propio canal de YouTube
      resúmenes breves (YouTube Shorts) de las noticias de Boca Juniors.</p>
+
+  <div class="yt">
+    <div>
+      <strong>Desarrollado con <a href="https://www.youtube.com">YouTube</a></strong><br>
+      Esta aplicación usa los Servicios de API de YouTube. Al usarla aceptás las
+      <a href="https://www.youtube.com/t/terms">Condiciones del Servicio de YouTube</a>.
+    </div>
+  </div>
 
   <div class="card">
     <h2>Cómo funciona</h2>
@@ -36,11 +53,16 @@
     <p>La aplicación usa la API de YouTube únicamente con el permiso
        <code>youtube.upload</code>, solo para subir videos al canal de su dueño.
        No tiene otros usuarios y no recopila datos personales.</p>
-    <p><a href="privacy.html">Política de privacidad</a></p>
+    <p><a href="privacy.html">Política de privacidad</a> ·
+       <a href="terms.html">Condiciones del Servicio</a> ·
+       <a href="https://policies.google.com/privacy">Política de Privacidad de Google</a></p>
   </div>
 
   <footer>
+    <a href="privacy.html">Política de privacidad</a> ·
+    <a href="terms.html">Condiciones del Servicio</a><br>
     Proyecto independiente, sin relación oficial con el Club Atlético Boca Juniors.
+    YouTube es una marca de Google LLC.
   </footer>
 </main>
 </body>
