@@ -305,9 +305,10 @@ Así el permiso de YouTube deja de vencer a los 7 días.
       Adentro está el MP4 y el JSON con el guion. Miralo.
 - [ ] 5. Ahora una prueba real: **Run workflow** otra vez, pero **destildá Dry-run**.
       Cuando termine, verificá en YouTube Studio que apareció el Short (en privado).
-- [ ] 6. **Listo.** Desde ahora corre solo cada 8 horas: aprox. **21:00, 05:00 y 13:00**
-      hora argentina (GitHub a veces demora unos minutos). Si no hay noticias nuevas,
-      no sube nada y termina en verde.
+- [ ] 6. **Listo.** Desde ahora sube solo un Short cada 8 horas. El bot se fija cada hora
+      si ya pasaron 8 horas desde la última subida; si no, termina en segundos (vas a ver
+      muchas ejecuciones cortas en Actions, es normal). Si no hay noticias nuevas, no sube
+      nada, termina en verde y vuelve a probar a la hora siguiente.
 
 ---
 

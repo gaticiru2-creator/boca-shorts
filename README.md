@@ -30,7 +30,8 @@ RSS (Google News, Olé, TyC Sports, ESPN)
 | `src/main.py` | Une todo. `--dry-run` hace todo menos subir |
 | `auth_youtube.py` | Se corre **una sola vez** para obtener el refresh token de YouTube |
 | `tests/test_fallback.py` | Prueba (sin internet) que si Gemini falla se use Groq |
-| `.github/workflows/shorts.yml` | Programa la ejecución cada 8 horas |
+| `.github/workflows/shorts.yml` | Programa la ejecución (revisa cada hora, sube cada 8 horas) |
+| `scripts/toca_video.py` | Decide si ya pasaron 8 horas desde la última subida |
 | `assets/music/` | Poné acá MP3 propios o libres de derechos si querés música (opcional) |
 
 ---
@@ -193,8 +194,11 @@ videos que te gusten.
    y el JSON. Revisalo.
 4. Hacé otra ejecución manual **destildando** *Dry-run* (con `YT_PRIVACY=private` si querés
    ir a lo seguro) y verificá que aparezca en YouTube Studio.
-5. Listo: desde ahí corre solo cada 8 horas (00:00, 08:00 y 16:00 UTC = 21, 5 y 13 h de
-   Argentina). Las ejecuciones programadas siempre suben (no son dry-run).
+5. Listo: desde ahí sube solo un Short cada 8 horas. El cron se dispara cada hora (minuto 23)
+   y un primer paso rápido (`scripts/toca_video.py`) mira en `state.json` cuándo fue la última
+   subida: si no pasaron 8 horas termina en segundos; si pasaron, corre todo. Así, si GitHub
+   saltea un disparo (pasa seguido), el de la hora siguiente lo cubre. Las ejecuciones
+   programadas siempre suben (no son dry-run).
    Para pausarlo: **Actions → Boca Shorts → ⋯ → Disable workflow**.
 
 > GitHub puede demorar los cron unos minutos, y en repos públicos desactiva los workflows

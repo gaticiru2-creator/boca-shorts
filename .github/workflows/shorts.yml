@@ -1,11 +1,17 @@
 # Genera y sube un Short de Boca cada 8 horas.
-# El horario del cron está en UTC: 00:00, 08:00 y 16:00 UTC
-# = 21:00, 05:00 y 13:00 hora argentina.
+#
+# GitHub NO garantiza los horarios del cron: con mucha carga atrasa o
+# directamente saltea ejecuciones (sobre todo las de "en punto").
+# Por eso el cron se dispara cada hora en el minuto 23 y el primer job
+# ("revisar") mira en state.json cuándo fue la última subida:
+#   - si pasaron menos de 8 horas, termina en segundos sin hacer nada;
+#   - si pasaron 8 horas o más, corre el pipeline completo.
+# Así, si GitHub saltea un disparo, el siguiente (una hora después) lo cubre.
 name: Boca Shorts
 
 on:
   schedule:
-    - cron: "0 */8 * * *"
+    - cron: "23 * * * *"
   workflow_dispatch:          # botón "Run workflow" para correrlo a mano
     inputs:
       dry_run:
@@ -23,7 +29,28 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      correr: ${{ steps.ver.outputs.correr }}
+    steps:
+      - name: Descargar el código
+        uses: actions/checkout@v7
+
+      - name: ¿Ya toca un video nuevo?
+        id: ver
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "Ejecución manual: corre siempre."
+            echo "correr=true" >> "$GITHUB_OUTPUT"
+          else
+            python scripts/toca_video.py --horas 8 >> "$GITHUB_OUTPUT"
+          fi
+
   short:
+    needs: revisar
+    if: needs.revisar.outputs.correr == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
