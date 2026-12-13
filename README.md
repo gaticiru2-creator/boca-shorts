@@ -199,6 +199,8 @@ videos que te gusten.
    subida: si no pasaron 8 horas termina en segundos; si pasaron, corre todo. Así, si GitHub
    saltea un disparo (pasa seguido), el de la hora siguiente lo cubre. Las ejecuciones
    programadas siempre suben (no son dry-run).
+   Como respaldo, cron-job.org lanza el workflow cada hora por la API de GitHub
+   (`programado=true`, pasa por el mismo control): ver la Parte 9 de la guía.
    Para pausarlo: **Actions → Boca Shorts → ⋯ → Disable workflow**.
 
 > GitHub puede demorar los cron unos minutos, y en repos públicos desactiva los workflows

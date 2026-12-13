@@ -7,6 +7,11 @@
 #   - si pasaron menos de 8 horas, termina en segundos sin hacer nada;
 #   - si pasaron 8 horas o más, corre el pipeline completo.
 # Así, si GitHub saltea un disparo, el siguiente (una hora después) lo cubre.
+#
+# Respaldo: como el cron de GitHub puede no dispararse, cron-job.org llama
+# cada hora a la API de GitHub para lanzar este workflow con programado=true.
+# Esas llamadas pasan por el mismo control de 8 horas y suben de verdad
+# (ver la Parte 9 de GUIA_PASO_A_PASO.md).
 name: Boca Shorts
 
 on:
@@ -18,6 +23,10 @@ on:
         description: "Dry-run (genera el video pero NO lo sube)"
         type: boolean
         default: true
+      programado:
+        description: "Disparo automático externo (cron-job.org): respeta las 8 horas y sube"
+        type: boolean
+        default: false
 
 # Necesario para guardar state.json (notas ya usadas) en el repo.
 permissions:
@@ -41,7 +50,7 @@ jobs:
       - name: ¿Ya toca un video nuevo?
         id: ver
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.programado }}" != "true" ]; then
             echo "Ejecución manual: corre siempre."
             echo "correr=true" >> "$GITHUB_OUTPUT"
           else
@@ -87,7 +96,7 @@ jobs:
           GROQ_MODEL: ${{ vars.GROQ_MODEL }}
           TTS_VOICE: ${{ vars.TTS_VOICE }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ] && [ "${{ inputs.programado }}" != "true" ]; then
             python -m src.main --dry-run
           else
             python -m src.main

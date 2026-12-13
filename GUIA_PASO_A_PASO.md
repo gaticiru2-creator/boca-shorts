@@ -312,11 +312,76 @@ Así el permiso de YouTube deja de vencer a los 7 días.
 
 ---
 
+## Parte 9 — Disparador de respaldo con cron-job.org (15 min)
+
+GitHub no garantiza su reloj (`schedule`): a veces se atrasa y a veces no dispara nunca.
+Por eso un servicio gratuito, **cron-job.org**, le "toca el timbre" al workflow cada hora
+a través de la API de GitHub. El bot sigue respetando las 8 horas entre videos: si no
+toca, termina en segundos.
+
+### 9.1 Crear un token de GitHub (solo para lanzar este workflow)
+
+- [ ] 1. Entrá a https://github.com/settings/personal-access-tokens/new
+      (es Settings → Developer settings → Personal access tokens → **Fine-grained tokens**).
+- [ ] 2. **Token name:** `cron-job boca-shorts`.
+- [ ] 3. **Expiration:** elegí la más larga que te deje (por ejemplo 1 año) y **anotá la
+      fecha**: ese día hay que crear otro y reemplazarlo en cron-job.org.
+- [ ] 4. **Repository access:** **Only select repositories** → elegí `boca-shorts`.
+- [ ] 5. **Permissions** → **Repository permissions** → **Actions** → **Read and write**.
+      No toques ningún otro permiso (Metadata: Read-only aparece solo, está bien).
+- [ ] 6. **Generate token** y copialo (empieza con `github_pat_`). GitHub lo muestra una
+      sola vez. **No lo pegues en el chat ni en ningún archivo del proyecto.**
+
+### 9.2 Crear el cronjob
+
+- [ ] 1. Creá una cuenta gratis en https://cron-job.org y entrá.
+- [ ] 2. **Dashboard** → **Create cronjob**.
+- [ ] 3. **Title:** `Boca Shorts`.
+- [ ] 4. **URL:**
+      ```
+      https://api.github.com/repos/gaticiru2-creator/boca-shorts/actions/workflows/shorts.yml/dispatches
+      ```
+- [ ] 5. **Execution schedule:** cada hora, en el minuto **41** (en "Custom"/"Every hour",
+      elegí minuto 41). El minuto no importa mucho; evitá el 0.
+- [ ] 6. Pestaña **Advanced**:
+      - **Request method:** `POST`
+      - **Headers** (agregá estas 4, una por una):
+
+        | Key | Value |
+        |---|---|
+        | `Authorization` | `Bearer ` + tu token (ej.: `Bearer github_pat_...`) |
+        | `Accept` | `application/vnd.github+json` |
+        | `X-GitHub-Api-Version` | `2022-11-28` |
+        | `Content-Type` | `application/json` |
+
+      - **Request body:**
+        ```
+        {"ref":"main","inputs":{"dry_run":"false","programado":"true"}}
+        ```
+- [ ] 7. Si hay una opción para que te avise por mail cuando falla, dejala activada.
+- [ ] 8. **Create** (o **Save**).
+
+### 9.3 Probarlo
+
+- [ ] 1. En el cronjob, tocá **Test run** (o **Run now**). La respuesta correcta es
+      **204** (sin contenido). Si sale 401 o 403, el token está mal copiado o le falta el
+      permiso de Actions; si sale 404, revisá la URL; si sale 422, revisá el body.
+- [ ] 2. Entrá a Actions en GitHub: tiene que aparecer una ejecución nueva de
+      **Boca Shorts**. Si no pasaron 8 horas desde el último video, termina en segundos
+      sin subir nada (es lo esperado).
+
+> **Ojo:** cualquiera que tenga este token puede lanzar el workflow (no puede ver ni
+> cambiar tu código ni tus Secrets). Si sospechás que se filtró, borralo en
+> https://github.com/settings/personal-access-tokens y creá otro.
+
+---
+
 ## Después
 
 - **Cuando aprueben la auditoría:** Settings → Secrets and variables → Actions →
   Variables → editá `YT_PRIVACY` y poné `public`.
-- **Pausar el bot:** Actions → Boca Shorts → botón **⋯** → **Disable workflow**.
+- **Pausar el bot:** Actions → Boca Shorts → botón **⋯** → **Disable workflow**
+  (y en cron-job.org, desactivá el cronjob para que no dé errores).
 - **Música de fondo:** poné MP3 libres de derechos (por ejemplo de la Biblioteca de audio
   de YouTube Studio) en `assets/music`, y subilos con:
   `git add assets/music` → `git commit -m "Música"` → `git push`.
