@@ -123,7 +123,7 @@ def test_validation_rejects_copy():
     data = json.loads(GOOD_JSON)
     data["script"] = GOOD_SCRIPT.replace(
         "El equipo femenino rescató un empate agónico contra Talleres",
-        "Boca se consagró campeón del Clausura femenino ante Talleres")
+        "Boca se consagró campeón del Clausura femenino ante Talleres. El equipo empató en el final")
     try:
         script_gen.validate(data, ITEMS)
     except script_gen.InvalidScript as e:

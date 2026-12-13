@@ -15,7 +15,7 @@ from .news import NewsItem, _normalize
 from .utils import PipelineError, log
 
 MAX_CANDIDATES = 15     # cuántas notas le mostramos a la IA para que elija
-ATTEMPTS_PER_PROVIDER = 3
+ATTEMPTS_PER_PROVIDER = 4
 MIN_WORDS, MAX_WORDS = 100, 150  # pedimos 110-140; damos un margen al validar
 
 SYSTEM_PROMPT = """\
@@ -61,6 +61,14 @@ conocido.
    - Priorizá siempre los temas que todavía no contamos.
    - Si TODAS las notas son temas ya contados sin ningún dato nuevo, no escribas guion: \
 respondé solo {"skip": true, "reason": "explicación corta"}.
+11. NOTICIAS CERRADAS, CON DATOS CONCRETOS: cada noticia que cuentes tiene que quedar \
+completa. Decí QUIÉN (nombre y apellido), QUÉ pasó y CUÁL (qué torneo, qué club, qué \
+partido, qué cifra, qué fecha) cuando la nota lo dice. Nunca dejes una intriga abierta: \
+nada de "un refuerzo de jerarquía", "dos figuras de la Reserva", "un torneo de 2028", "un \
+arquero juvenil" o "la condición que pone el club" sin decir cuál o quién. Muchos títulos \
+son ganchos ("Quién es...", "Las dos figuras que...", "La condición para...", "Lo que \
+dijo..."): si el título y el texto de la nota NO traen la respuesta, NO uses esa noticia. \
+Es mejor contar menos noticias, bien contadas y completas, que muchas a medias.
 
 IMÁGENES: dividí el guion en 4 a 7 escenas, una por cada frase o idea (cada escena dura 
 unos 5 a 8 segundos, o sea entre 15 y 25 palabras del guion; la primera arranca con el gancho). Que las imágenes sean variadas 
@@ -105,7 +113,11 @@ hecho seguro, o con más certeza de la que dice la nota;
 dijo qué, a quién se refiere cada dato);
 - una cita entre comillas inventada;
 - si te paso VIDEOS ANTERIORES: información que ya se contó ahí repetida como si fuera \
-nueva, sin ningún dato nuevo que la justifique.
+nueva, sin ningún dato nuevo que la justifique;
+- una noticia contada a medias: el guion menciona a alguien o algo sin decir quién o cuál \
+("un refuerzo de jerarquía", "dos juveniles", "un torneo", "la condición del club") y deja \
+la intriga sin resolver. Marcalo siempre: si la nota trae el dato, decí cuál es; si no lo \
+trae, decí que esa noticia hay que sacarla.
 NO marques: el estilo, el gancho, preguntas al público, la invitación a suscribirse, \
 frases de color genéricas ("la dirigencia se mueve", "un festejo enorme") ni \
 reformulaciones que respetan el sentido.
@@ -214,8 +226,8 @@ def _extract_json(text: str) -> dict:
     return data
 
 
-def _copied_fragment(script: str, items: list[NewsItem], n: int = 8) -> str | None:
-    """Busca si el guion copió 8+ palabras seguidas de alguna nota."""
+def _copied_fragment(script: str, items: list[NewsItem], n: int = 10) -> str | None:
+    """Busca si el guion copió 10+ palabras seguidas de alguna nota."""
     words = _normalize(script).split()
     script_ngrams = {" ".join(words[i:i + n]) for i in range(len(words) - n + 1)}
     for it in items:

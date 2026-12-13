@@ -44,6 +44,7 @@ def _make_script(dry_run: bool, hours: float | None, ignore_state: bool,
             raise PipelineError(f"No encontré noticias sobre «{tema}» en las últimas "
                                 f"{hours or news.TOPIC_MAX_AGE_HOURS:.0f} horas. Probá "
                                 "con otras palabras (por ejemplo, el apellido del jugador).")
+        news.enrich(items[:script_gen.MAX_CANDIDATES])
         log.info("== 2/5 Guion ==")
         # Un solo tema: formato "A fondo", con un gancho que no se haya usado hace poco.
         style["format"] = styles._by_id(styles.FORMATS, "a_fondo")
@@ -63,6 +64,7 @@ def _make_script(dry_run: bool, hours: float | None, ignore_state: bool,
     if not items:
         log.info("No hay noticias nuevas. Nada para subir. ¡Hasta la próxima!")
         return None, style
+    news.enrich(items[:script_gen.MAX_CANDIDATES])
 
     log.info("== 2/5 Guion ==")
     log.info("Formato: %s | gancho: %s", style["format"]["id"], style["hook"]["id"])

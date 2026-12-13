@@ -4,7 +4,7 @@ Genera y sube **YouTube Shorts automáticos con las noticias de Boca Juniors**, 
 usando solo servicios **gratuitos** (sin tarjeta de crédito) y GitHub Actions.
 
 ```
-RSS (Google News, Olé, TyC Sports, ESPN)
+RSS (Google News, Olé, TyC Sports, ESPN, Planeta Boca Juniors, Bolavip, La Número 12, Infobae)
    → Guion con IA (Gemini; si falla, Groq)
    → Voz (edge-tts, es-AR-TomasNeural) con tiempos por palabra
    → Imágenes IA por escena (Cloudflare Workers AI, opcional)
@@ -262,6 +262,9 @@ imagen IA de siempre. Nunca se usan fotos de agencias, diarios ni capturas de TV
   así que se lee a través de Google News (`site:tycsports.com`). Se descartan notas repetidas
   entre medios (títulos parecidos) y las ya usadas (`state.json`, que se guarda solo
   después de una subida exitosa y recuerda 14 días).
+  De las notas con link directo al medio se lee el comienzo del texto, para que el guion
+  dé los datos concretos (nombres, torneos, cifras). Las que llegan por Google News solo
+  traen el título: si el título es un gancho sin respuesta, la IA no las usa.
 - **Guion**: la IA recibe hasta 15 notas y elige 2-3. El prompt le prohíbe inventar datos o
   citas, la obliga a marcar los rumores y a no copiar texto. El programa **valida** el JSON:
   título < 70 caracteres, 100-150 palabras, cierre con invitación a suscribirse, sin links ni

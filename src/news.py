@@ -12,6 +12,7 @@ import unicodedata
 from dataclasses import asdict, dataclass
 from datetime import datetime, timedelta, timezone
 from difflib import SequenceMatcher
+from concurrent.futures import ThreadPoolExecutor
 from math import ceil
 from urllib.parse import urlencode
 
@@ -29,7 +30,15 @@ FEEDS = [
     ("Olé", "https://www.ole.com.ar/rss/boca-juniors/", False),
     ("TyC Sports", "https://news.google.com/rss/search?q=Boca+site:tycsports.com+when:1d&hl=es-419&gl=AR&ceid=AR:es-419", True),
     ("ESPN", "https://www.espn.com.ar/espn/rss/futbol/argentina/news", True),
+    # Medios con RSS propio y links directos: de estos se puede leer el texto de la nota.
+    ("Planeta Boca Juniors", "https://planetabj.com/rss/feed", True),
+    ("Bolavip", "https://bolavip.com/ar/rss/feed", True),
+    ("La Número 12", "https://www.lanumero12.com.ar/feed", True),
+    ("Infobae", "https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/", True),
 ]
+
+ARTICLE_CHARS = 700    # cuánto texto de cada nota le pasamos a la IA (Groq gratis
+                       # acepta pedidos de hasta ~8000 tokens por minuto)
 
 USER_AGENT = "Mozilla/5.0 (compatible; BocaShortsBot/1.0)"
 KEEP_STATE_DAYS = 14  # cuánto tiempo recordamos las notas usadas
@@ -65,7 +74,8 @@ def _similar(a: str, b: str) -> bool:
 
 
 def _mentions_boca(text: str) -> bool:
-    return "boca" in _normalize(text).split() or "xeneize" in _normalize(text)
+    norm = _normalize(text).replace("boca de urna", "")  # elecciones, no el club
+    return "boca" in norm.split() or "xeneize" in norm
 
 
 # ----------------------------------------------------------------------------
@@ -82,6 +92,10 @@ def _fetch_feed(name: str, url: str, only_boca: bool) -> list[NewsItem]:
     for e in parsed.entries:
         title = _clean_html(e.get("title", ""))
         summary = _clean_html(e.get("summary", ""))
+        # Algunos medios mandan la nota completa en el feed: mejor para la IA.
+        content = _clean_html((e.get("content") or [{}])[0].get("value", ""))
+        if len(content) > len(summary):
+            summary = content
         source = name
         # Google News pone el medio al final del título: "Título - Olé"
         if "news.google.com" in url:
@@ -93,7 +107,9 @@ def _fetch_feed(name: str, url: str, only_boca: bool) -> list[NewsItem]:
             summary = ""
         if not title or not e.get("link"):
             continue
-        if only_boca and not _mentions_boca(f"{title} {summary}"):
+        # En los medios generales, la nota tiene que ser de Boca: lo miramos en el
+        # título y el comienzo del texto, no en una mención al pasar.
+        if only_boca and not _mentions_boca(f"{title} {summary[:200]}"):
             continue
         t = e.get("published_parsed") or e.get("updated_parsed")
         if not t:
@@ -101,7 +117,7 @@ def _fetch_feed(name: str, url: str, only_boca: bool) -> list[NewsItem]:
         published = datetime(*t[:6], tzinfo=timezone.utc)
         items.append(NewsItem(
             id=e.link.split("?")[0] if "news.google.com" not in e.link else e.link,
-            title=title, summary=summary[:600], link=e.link,
+            title=title, summary=summary[:ARTICLE_CHARS], link=e.link,
             source=source, published=published.isoformat(),
         ))
     return items
@@ -284,9 +300,52 @@ def search_topic(topic: str, max_age_hours: float | None = None) -> list[NewsIte
     return result
 
 
+# ----------------------------------------------------------------------------
+# Texto de las notas (para que el guion dé los datos concretos)
+# ----------------------------------------------------------------------------
+BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+              "(KHTML, like Gecko) Chrome/130 Safari/537.36")
+def _article_text(url: str) -> str:
+    """Primeros párrafos de una nota (solo links directos al medio)."""
+    r = requests.get(url, headers={"User-Agent": BROWSER_UA}, timeout=15)
+    r.raise_for_status()
+    page = r.text
+    m = re.search(r"<article\b.*?</article>", page, re.S | re.I)
+    body = m.group(0) if m else page
+    paragraphs = [_clean_html(p) for p in re.findall(r"<p\b[^>]*>(.*?)</p>", body, re.S | re.I)]
+    text = " ".join(p for p in paragraphs if len(p) > 60)
+    return text[:ARTICLE_CHARS]
+
+
+def enrich(items: list[NewsItem]) -> None:
+    """
+    Agrega el texto de cada nota a su resumen, para que la IA tenga los datos
+    concretos (nombres, torneos, cifras) y no solo el título. Solo se puede con
+    los links directos al medio (Olé, ESPN); las de Google News quedan con el
+    título. Si una nota no se puede leer, queda como estaba.
+    """
+    direct = [it for it in items if "news.google.com" not in it.link]
+    if not direct:
+        return
+
+    def read(it: NewsItem) -> None:
+        try:
+            text = _article_text(it.link)
+        except Exception as e:  # noqa: BLE001
+            log.info("No pude leer la nota de %s (%s): sigo con el resumen", it.source, e)
+            return
+        if len(text) > len(it.summary):
+            it.summary = text
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        list(pool.map(read, direct))
+    log.info("Texto completo leído de %d notas con link directo", len(direct))
+
+
 # Medios que priorizamos cuando hay muchas notas (el resto va después).
 PREFERRED_SOURCES = ["Olé", "ESPN", "TyC Sports", "Infobae", "Clarín", "La Nación",
-                     "TNT Sports", "Página/12", "Doble Amarilla", "La Número 12"]
+                     "TNT Sports", "Página/12", "Doble Amarilla", "La Número 12",
+                     "Bolavip", "Planeta Boca Juniors"]
 
 
 def _source_rank(source: str) -> int:
