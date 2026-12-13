@@ -235,6 +235,19 @@ def _card_assets(accent: tuple = GOLD_T):
     return mask, border
 
 
+def _credit_strip(text: str) -> Image.Image:
+    """Texto chico con el crédito de una foto real (lo piden sus licencias)."""
+    fnt = font(26)
+    while fnt.getlength(text) > CARD and len(text) > 20:
+        text = text[:-2].rstrip() + "…"
+    img = Image.new("RGBA", (CARD, 40), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    x = (CARD - fnt.getlength(text)) / 2
+    d.text((x, 4), text, font=fnt, fill=(235, 235, 235, 230),
+           stroke_width=2, stroke_fill=(0, 0, 0, 200))
+    return img
+
+
 # Movimientos de cámara ("efecto Ken Burns"). Cada escena usa uno distinto.
 MOVES = ["zoom_in", "pan_right", "zoom_out", "pan_left", "pan_up"]
 
@@ -247,13 +260,19 @@ def _ease(x: float) -> float:
 class SceneVisual:
     """Prepara una imagen: fondo desenfocado (fijo) + tarjeta con movimiento de cámara."""
 
-    def __init__(self, path: Path, move: str = "zoom_in", accent: tuple = GOLD_T):
+    def __init__(self, path: Path, move: str = "zoom_in", accent: tuple = GOLD_T,
+                 credit: str | None = None):
         self.move = move
         self.accent = accent
+        self.credit = _credit_strip(credit) if credit else None
+        # Las fotos reales suelen ser verticales: recortamos más cerca de arriba
+        # para no cortarle la cabeza al jugador.
+        self.focus_y = 0.25 if credit else 0.5
         from PIL import ImageEnhance, ImageFilter, ImageOps
         img = ImageOps.exif_transpose(Image.open(path)).convert("RGB")
-        side = min(img.size)  # recorte cuadrado centrado
-        self.src = ImageOps.fit(img, (side, side), Image.LANCZOS)
+        side = min(img.size)  # recorte cuadrado
+        self.src = ImageOps.fit(img, (side, side), Image.LANCZOS,
+                                centering=(0.5, self.focus_y))
         bg = ImageOps.fit(img, (W // 4, H // 4), Image.BILINEAR)
         bg = bg.filter(ImageFilter.GaussianBlur(10))
         bg = ImageEnhance.Brightness(bg).enhance(0.45)
@@ -265,8 +284,8 @@ class SceneVisual:
         import copy
         shot = copy.copy(self)
         side = self.src.size[0]
-        crop = int(side / 1.45)  # recorte más cerrado, centrado un poco abajo
-        x, y = (side - crop) // 2, int((side - crop) * 0.6)
+        crop = int(side / 1.45)  # recorte más cerrado (en fotos, hacia la cara)
+        x, y = (side - crop) // 2, int((side - crop) * (0.15 if self.credit else 0.6))
         shot.src = self.src.crop((x, y, x + crop, y + crop))
         shot.move = move
         return shot
@@ -301,6 +320,8 @@ class SceneVisual:
         out = self.bg.copy()
         out.paste(card, (CARD_X, CARD_Y), mask)
         out.paste(border, (CARD_X - 8, CARD_Y - 8), border)
+        if self.credit:  # crédito de la foto, justo arriba de la tarjeta
+            out.paste(self.credit, (CARD_X, CARD_Y - 48), self.credit)
         return out
 
 
@@ -401,7 +422,8 @@ def render_video(title: str, words: list[WordTiming], voice_mp3: Path,
                  audio_dur: float, out_mp4: Path,
                  scenes: list[dict] | None = None,
                  image_paths: list[Path | None] | None = None,
-                 style: dict | None = None) -> Path:
+                 style: dict | None = None,
+                 credits: list[str | None] | None = None) -> Path:
     style = style or DEFAULT_STYLE
     theme = style["theme"]
     duration = round(audio_dur + 0.8, 2)  # pequeña cola al final
@@ -421,7 +443,8 @@ def render_video(title: str, words: list[WordTiming], voice_mp3: Path,
         for n, p in enumerate(image_paths):
             try:
                 move = MOVES[(n + shift) % len(MOVES)]
-                visuals.append(SceneVisual(p, move, theme["accent"]) if p else None)
+                credit = credits[n] if credits and n < len(credits) else None
+                visuals.append(SceneVisual(p, move, theme["accent"], credit) if p else None)
             except Exception as e:  # noqa: BLE001  (imagen corrupta)
                 log.warning("Imagen inválida %s, uso fondo animado: %s", p, e)
                 visuals.append(None)

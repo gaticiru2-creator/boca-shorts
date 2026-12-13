@@ -251,6 +251,13 @@ Sacá `--dry-run` para subirlo de verdad.
 
 ## Cómo funciona por dentro
 
+**Fotos reales de jugadores (Wikimedia Commons):** cuando una escena habla de un jugador,
+técnico o dirigente puntual, el bot busca su foto principal de Wikipedia y la usa solo si
+está en Wikimedia Commons con licencia libre (dominio público, CC0, CC BY o CC BY-SA) y con
+autor conocido. Como mucho 2 escenas por video. El crédito (autor, licencia y link) va en
+la descripción y, chiquito, arriba de la foto. Si no hay foto libre, esa escena usa la
+imagen IA de siempre. Nunca se usan fotos de agencias, diarios ni capturas de TV.
+
 - **Noticias**: si un feed falla, se sigue con los demás. TyC Sports no publica RSS propio,
   así que se lee a través de Google News (`site:tycsports.com`). Se descartan notas repetidas
   entre medios (títulos parecidos) y las ya usadas (`state.json`, que se guarda solo

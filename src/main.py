@@ -21,7 +21,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import config, images, news, script_gen, styles, tts, video, youtube
+from . import config, images, news, photos, script_gen, styles, tts, video, youtube
 from .utils import PipelineError, log, setup_logging
 
 
@@ -90,12 +90,6 @@ def run(dry_run: bool, hours: float | None, ignore_state: bool,
     script, style = _make_script(dry_run, hours, ignore_state, tema, guion)
     if script is None:
         return 0
-    meta = youtube.build_metadata(script)
-    (config.OUTPUT_DIR / f"short_{stamp}.json").write_text(json.dumps(
-        {**{k: v for k, v in script.items() if k != "used_items"},
-         "style": {"format": style["format"]["id"], "hook": style["hook"]["id"]},
-         "sources_used": news.to_dicts(script["used_items"]), "youtube": meta},
-        ensure_ascii=False, indent=2), encoding="utf-8")
     log.info("Guion:\n%s", script["script"])
 
     # 3. Voz
@@ -103,10 +97,29 @@ def run(dry_run: bool, hours: float | None, ignore_state: bool,
     mp3 = config.OUTPUT_DIR / f"short_{stamp}.mp3"
     words, dur = tts.make_voiceover(script["script"], mp3)
 
-    # 4. Imágenes IA (opcionales) + video + validación
+    # 4. Imágenes (fotos libres de jugadores + imágenes IA) + video + validación
     log.info("== 4/5 Imágenes y video ==")
-    image_paths = images.generate_scene_images(script["scenes"], config.OUTPUT_DIR,
-                                               f"short_{stamp}")
+    scenes = script["scenes"]
+    photo_map = photos.fetch_scene_photos(scenes, config.OUTPUT_DIR, f"short_{stamp}")
+    ai_idx = [i for i in range(len(scenes)) if i not in photo_map]
+    ai_paths = images.generate_scene_images([scenes[i] for i in ai_idx], config.OUTPUT_DIR,
+                                            f"short_{stamp}")
+    image_paths = [photo_map[i].path if i in photo_map else None for i in range(len(scenes))]
+    for i, path in zip(ai_idx, ai_paths):
+        image_paths[i] = path
+    credits = [photo_map[i].credit_line() if i in photo_map else None
+               for i in range(len(scenes))]
+    script["photos"] = list({ph.page_url: ph for ph in photo_map.values()}.values())
+
+    meta = youtube.build_metadata(script)
+    (config.OUTPUT_DIR / f"short_{stamp}.json").write_text(json.dumps(
+        {**{k: v for k, v in script.items() if k not in ("used_items", "photos")},
+         "style": {"format": style["format"]["id"], "hook": style["hook"]["id"]},
+         "sources_used": news.to_dicts(script["used_items"]),
+         "photos": [{"person": ph.person, "author": ph.author, "license": ph.license,
+                     "url": ph.page_url} for ph in script["photos"]],
+         "youtube": meta},
+        ensure_ascii=False, indent=2), encoding="utf-8")
     if script["scenes"] and not any(image_paths):
         msg = ("No se pudo generar ninguna imagen IA (mirá los avisos de arriba: "
                "puede ser la cuota diaria de Cloudflare o las claves CF_*).")
@@ -117,7 +130,7 @@ def run(dry_run: bool, hours: float | None, ignore_state: bool,
     mp4 = config.OUTPUT_DIR / f"short_{stamp}.mp4"
     video.render_video(script["title"], words, mp3, dur, mp4,
                        scenes=script["scenes"], image_paths=image_paths,
-                       style=style["format"])
+                       style=style["format"], credits=credits)
     video.validate_video(mp4)
 
     # 5. Subida

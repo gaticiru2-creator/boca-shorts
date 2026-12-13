@@ -73,6 +73,11 @@ contrato y una pelota sobre el escritorio; tribunas repletas con bengalas).
 reconocibles, escudos, logos, camisetas con sponsors ni texto.
 - Para temas tristes (un fallecimiento), algo sobrio: unos guantes de arquero sobre el \
 césped, un estadio vacío al atardecer.
+- FOTO REAL: si una escena habla de UNA persona puntual del fútbol que aparece en las notas \
+(un jugador, un técnico, un dirigente), poné su nombre y apellido completos en "person"; \
+se va a buscar una foto real con licencia libre y, si no hay, se usa la imagen IA. Como \
+mucho 2 escenas con "person"; en las demás poné null. Igual escribí el image_prompt \
+genérico, sin nombres, por si no aparece la foto.
 
 Respondé SOLO con un objeto JSON válido, sin texto antes ni después, con esta forma:
 {
@@ -83,7 +88,8 @@ Respondé SOLO con un objeto JSON válido, sin texto antes ni después, con esta
   "sources": [números de las notas que usaste, por ejemplo 1, 4],
   "scenes": [
     {"start_words": "las primeras 4 palabras exactas del guion donde empieza la escena",
-     "image_prompt": "English description of the image"}
+     "image_prompt": "English description of the image",
+     "person": "Nombre Apellido o null"}
   ]
 }
 La primera escena empieza con las primeras palabras del guion."""
@@ -119,7 +125,9 @@ unos 5 a 8 segundos; la primera arranca con las primeras palabras del guion). Pa
 escena escribí, EN INGLÉS, la descripción de una imagen que se va a generar con IA: una \
 escena genérica y evocadora del tema. NUNCA nombres personas reales, clubes, marcas ni \
 estadios por su nombre. Nada de caras reconocibles, escudos, logos, camisetas con \
-sponsors ni texto.
+sponsors ni texto. Si una escena habla de UNA persona puntual del fútbol nombrada en el \
+guion, poné su nombre y apellido completos en "person" (como mucho 2 escenas; si no, null): \
+se va a buscar una foto real con licencia libre.
 
 Respondé SOLO con un objeto JSON válido, sin texto antes ni después, con esta forma:
 {
@@ -128,7 +136,8 @@ Respondé SOLO con un objeto JSON válido, sin texto antes ni después, con esta
   "tags": ["entre 5 y 12 etiquetas cortas"],
   "scenes": [
     {"start_words": "las primeras 4 palabras exactas del guion donde empieza la escena",
-     "image_prompt": "English description of the image"}
+     "image_prompt": "English description of the image",
+     "person": "Nombre Apellido o null"}
   ]
 }"""
 OWN_MIN_WORDS = 30  # unos 12 segundos
@@ -278,7 +287,11 @@ def _validate_scenes(scenes, script: str, min_scenes: int = 3) -> list[dict]:
         if bad:
             raise InvalidScript(f"un image_prompt menciona {bad}: describí una escena "
                                 "genérica, sin nombres, logos ni texto")
-        clean.append({"start_words": start, "image_prompt": prompt})
+        person = s.get("person")
+        person = person.strip() if isinstance(person, str) else ""
+        if person.lower() in ("null", "none", "") or not 4 <= len(person) <= 60:
+            person = ""
+        clean.append({"start_words": start, "image_prompt": prompt, "person": person or None})
     return clean
 
 

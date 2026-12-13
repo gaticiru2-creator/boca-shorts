@@ -370,6 +370,35 @@ def test_second_image_account_after_quota():
     print("OK: al quedarse sin cuota la cuenta 1, sigue con la cuenta 2")
 
 
+def test_photos_rules():
+    from pathlib import Path
+    from src import photos, youtube
+    assert photos.is_free_license("CC BY-SA 4.0") and photos.is_free_license("CC0")
+    assert photos.is_free_license("Public domain")
+    assert not photos.is_free_license("CC BY-NC-SA 2.0") and not photos.is_free_license("Fair use")
+    # la IA marca la persona; "null" o vacío no cuentan
+    sc = script_gen._validate_scenes([
+        {"start_words": "a", "image_prompt": "A football midfielder on the pitch", "person": "Leandro Paredes"},
+        {"start_words": "b", "image_prompt": "Crowded stands at night with flares", "person": "null"},
+        {"start_words": "c", "image_prompt": "Empty stadium at dusk, golden light", "person": None}], "a b c")
+    assert [x["person"] for x in sc] == ["Leandro Paredes", None, None], sc
+    # como mucho 2 escenas con foto, y la misma persona se busca una sola vez
+    calls = []
+    real = photos.find_photo
+    photos.find_photo = lambda person, out: calls.append(person) or photos.Photo(
+        out, person, "Autor", "CC BY 4.0", f"https://commons/{person}")
+    try:
+        found = photos.fetch_scene_photos([{"person": "A B"}, {"person": "A B"}, {"person": None},
+                                           {"person": "C D"}], Path("."), "x")
+    finally:
+        photos.find_photo = real
+    assert sorted(found) == [0, 1] and calls == ["A B"], (found, calls)
+    meta = youtube.build_metadata({"title": "t", "description": "d", "tags": [],
+                                   "used_items": [], "photos": [found[0]]})
+    assert "foto de Autor, CC BY 4.0" in meta["description"], meta["description"]
+    print("OK: fotos solo con licencia libre, máximo 2 por video y con créditos en la descripción")
+
+
 if __name__ == "__main__":
     setup_logging()
     assert isinstance(ProviderError("x"), Exception)
@@ -391,4 +420,5 @@ if __name__ == "__main__":
     test_topic_without_matching_news()
     test_manual_videos_do_not_move_schedule()
     test_second_image_account_after_quota()
+    test_photos_rules()
     print("\nTodas las pruebas de respaldo pasaron.")
