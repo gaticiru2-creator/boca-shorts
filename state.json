@@ -128,6 +128,24 @@
       "ts": "2026-12-13T06:46:48.927890+00:00",
       "video": "ngOrlvSKaJs",
       "manual": true
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaUJTQ2lCdmR3OTZ4bTBfODYzejlsUW9HR1FKSGpDQWpoVXpOdWMyV1hsakhCN2lIYVNtWEg1ZndGM0Nkb0VuUm1xME5LNDlOemNBeE92WFFDWXRHS2NiN2c5X0hkMG1KeXgyX182TmdEbzFqVjc4VzJsU3FrRkk2SVBjWGR2Wk9NTWVVLVd1UVRkQ1RJaXc4VmpJVWtUMzZBcy1NVW9ZZzVvS1g3NGN3VE1PbjZaZWZFSDlxRjA1ejVxTndNQzRDX2JKQk1tT2xBNF96OWNObUI4eTBOU0dILXRB?oc=5",
+      "title": "Quién es el arquero de la Reserva de Boca que peleará el puesto con Brey",
+      "ts": "2026-12-13T13:36:48.382094+00:00",
+      "video": "9_asxkDhSPA"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPMDljLU1hYjZ4ZzJ1NmhyWnI5Z3JGQ0lnVGItSVVSdG10Tkg5TU9zTldoOVB6Nks0bVhFM3pVR0NmbVRJaWxVRlJhcDZCTVJaZmpwaFNEd0tyeDE3cFVTOEZMUjV1dXlUSUVFMWhqNlJOYmd5SU5fendhU1hrTGtiTHBnaVh3anF5aHdkemlnbkZNZHdWbW1DcWQxcTlNcVlfdTkxN1F5SmdHQXpic2VONk9rY0V5M2ROTlFXTGNHdWxDOHQ1d3pGX2tmTGJWaXR3M0pmY0FqRGE4ZUR1MlpvSHdMRVVxQ1pYS04xRnNMMnkxYXZHWGN2QmJnQXJXbEJZR1FZ?oc=5",
+      "title": "Las dos figuras de la Reserva que Arruabarrena mira para la pretemporada de Boca",
+      "ts": "2026-12-13T13:36:48.382094+00:00",
+      "video": "9_asxkDhSPA"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRl90anFTQmFGa2lfVVlvenM2RnQ1dVB6NXYxeHhBTUF1Y3VzNzEzZGxrVElzMkJrUXJidWg1X291OS1RNlhFU3FnSzRVVlY4TWREN0hjMDRxa1Bwa1EzaGlINDFNcEtxRVV6MlZ2QnNtc1dHSllObFlxWXp3MUsxTlloNHUxS3RGQ3RLVm4xc2lESng1bHNBS01rZUZmX0RjdjloQUF1aU9ta0pfaDFUQTJyRlZYSFhVN1lxdmNKRlBqNVpwLVpzck95ZC15X2lmR0VsVmd4T1dWeHlaSXh1NFJuaw?oc=5",
+      "title": "Sebastián Battaglia y Óscar Córdoba confirmaron su presencia en la despedida de Carlos Tevez",
+      "ts": "2026-12-13T13:36:48.382094+00:00",
+      "video": "9_asxkDhSPA"
     }
   ],
   "recent_styles": [
@@ -149,6 +167,12 @@
       "opening": "El futuro de Miguel Merentiel en Boca está más incierto que nunca.",
       "ts": "2026-12-13T06:46:48.927890+00:00",
       "manual": true
+    },
+    {
+      "format": "debate",
+      "hook": "si_te_perdiste",
+      "opening": "Si estuviste desconectado en las últimas horas, te perdiste novedades muy importantes en el mundo Boca.",
+      "ts": "2026-12-13T13:36:48.382094+00:00"
     }
   ],
   "recent_videos": [
@@ -173,6 +197,17 @@
         "Boca Juniors no piensa mejorar el vínculo de Merentiel y escuchará ofertas para venderlo"
       ],
       "manual": true
+    },
+    {
+      "ts": "2026-12-13T13:36:48.382094+00:00",
+      "video": "9_asxkDhSPA",
+      "title": "Arruabarrena mira a la Reserva y se arma la despedida de Tevez",
+      "script": "Si estuviste desconectado en las últimas horas, te perdiste novedades muy importantes en el mundo Boca. El técnico Rodolfo Arruabarrena tiene la mirada puesta en las inferiores y sigue de cerca a dos figuras de la Reserva para llevarlas a la próxima pretemporada. A su vez, un arquero juvenil de la categoría asoma con chances de pelear el puesto mano a mano con Leandro Brey. Por otro lado, la fiesta de despedida de Carlos Tevez sumó presencias de lujo: Sebastián Battaglia y Óscar Córdoba confirmaron que van a participar del homenaje. Pensando en el armado del plantel, ¿vos qué opinás? ¿Arruabarrena tiene que darle rodaje a los pibes o Boca debe salir al mercado por figuras consagradas? Dejá tu respuesta en los comentarios y animate a suscribirte para acompañar al club día a día.",
+      "topics": [
+        "Quién es el arquero de la Reserva de Boca que peleará el puesto con Brey",
+        "Las dos figuras de la Reserva que Arruabarrena mira para la pretemporada de Boca",
+        "Sebastián Battaglia y Óscar Córdoba confirmaron su presencia en la despedida de Carlos Tevez"
+      ]
     }
   ]
 }
