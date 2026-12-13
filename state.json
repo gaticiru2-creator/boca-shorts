@@ -146,6 +146,24 @@
       "title": "Sebastián Battaglia y Óscar Córdoba confirmaron su presencia en la despedida de Carlos Tevez",
       "ts": "2026-12-13T13:36:48.382094+00:00",
       "video": "9_asxkDhSPA"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/bareiro-mensaje-despedir-ano-inolvidable-boca_0_WW8h28SIng.html",
+      "title": "Bareiro y su mensaje para cerrar el 2026 con la gente de Boca: \"Fue un año...\"",
+      "ts": "2026-12-13T22:50:38.834959+00:00",
+      "video": "ucBsPq-ijpo"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/boca-2026-contraste-efectividad-partidos-eliminacion-directa-comparacion_0_RSYXOzOIDO.html",
+      "title": "El contraste de Boca en los mata-mata: del caos en 2025 al tremendo porcentaje de triunfos con el Vasco",
+      "ts": "2026-12-13T22:50:38.834959+00:00",
+      "video": "ucBsPq-ijpo"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/mercado-pases-boca-salidas-ventas-millonarias-leonel-flores-milton-delgado_0_CGceyQdWIv.html",
+      "title": "De las posibles ventas millonarias a la limpieza del plantel: el mercado que se le viene a Boca",
+      "ts": "2026-12-13T22:50:38.834959+00:00",
+      "video": "ucBsPq-ijpo"
     }
   ],
   "recent_styles": [
@@ -173,6 +191,12 @@
       "hook": "si_te_perdiste",
       "opening": "Si estuviste desconectado en las últimas horas, te perdiste novedades muy importantes en el mundo Boca.",
       "ts": "2026-12-13T13:36:48.382094+00:00"
+    },
+    {
+      "format": "resumen",
+      "hook": "pregunta",
+      "opening": "¿Te imaginás cómo se prepara Boca para encarar la próxima Copa Libertadores tras un año lleno de vueltas olímpicas?",
+      "ts": "2026-12-13T22:50:38.834959+00:00"
     }
   ],
   "recent_videos": [
@@ -207,6 +231,17 @@
         "Quién es el arquero de la Reserva de Boca que peleará el puesto con Brey",
         "Las dos figuras de la Reserva que Arruabarrena mira para la pretemporada de Boca",
         "Sebastián Battaglia y Óscar Córdoba confirmaron su presencia en la despedida de Carlos Tevez"
+      ]
+    },
+    {
+      "ts": "2026-12-13T22:50:38.834959+00:00",
+      "video": "ucBsPq-ijpo",
+      "title": "El mercado de Boca para 2027 y el gran balance del año",
+      "script": "¿Te imaginás cómo se prepara Boca para encarar la próxima Copa Libertadores tras un año lleno de vueltas olímpicas? Juan Román Riquelme y Rodolfo Arruabarrena ya trazaron los lineamientos para 2027. La prioridad es sostener la base del plantel tricampeón y sumar jerarquía, mientras evalúan posibles ventas millonarias y una depuración de nombres. Este proyecto se apoya en un ciclo demoledor: el Vasco revirtió por completo el flojo paso de 2025 y cerró un 2026 con una efectividad inédita en los partidos de eliminación directa. Además, Adam Bareiro compartió un balance de su primera temporada, marcada por tres conquistas, una prolongada recuperación y aquel festejo en la final de Copa Argentina. Si querés mantenerte siempre informado de toda la actualidad xeneize, sumate a la comunidad y suscribite.",
+      "topics": [
+        "Bareiro y su mensaje para cerrar el 2026 con la gente de Boca: \"Fue un año...\"",
+        "El contraste de Boca en los mata-mata: del caos en 2025 al tremendo porcentaje de triunfos con el Vasco",
+        "De las posibles ventas millonarias a la limpieza del plantel: el mercado que se le viene a Boca"
       ]
     }
   ]
