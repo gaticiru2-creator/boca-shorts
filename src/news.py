@@ -12,6 +12,8 @@ import unicodedata
 from dataclasses import asdict, dataclass
 from datetime import datetime, timedelta, timezone
 from difflib import SequenceMatcher
+from math import ceil
+from urllib.parse import urlencode
 
 import feedparser
 import requests
@@ -137,11 +139,15 @@ HISTORY_HOURS = 72       # no le mostramos a la IA videos más viejos que esto
 
 
 def mark_used(items: list[NewsItem], video_id: str | None = None,
-              style: dict | None = None, script: str = "", title: str = "") -> None:
+              style: dict | None = None, script: str = "", title: str = "",
+              manual: bool = False) -> None:
     """
     Guarda las notas usadas (y el estilo y el guion del video) y borra lo de
     más de 14 días. Con video_id=None las notas quedan marcadas como vistas
     (no se vuelven a ofrecer) pero no cuentan como video subido.
+    manual=True marca los videos pedidos a mano (con tema o guion propio):
+    la IA igual los tiene en cuenta para no repetir, pero no corren el horario
+    del automático (scripts/toca_video.py los ignora).
     """
     state = load_state()
     now = datetime.now(timezone.utc)
@@ -149,15 +155,22 @@ def mark_used(items: list[NewsItem], video_id: str | None = None,
     state["used"] = [u for u in state["used"]
                      if datetime.fromisoformat(u["ts"]) > cutoff]
     for it in items:
-        state["used"].append({"id": it.id, "title": it.title,
-                              "ts": now.isoformat(), "video": video_id})
+        entry = {"id": it.id, "title": it.title, "ts": now.isoformat(), "video": video_id}
+        if manual:
+            entry["manual"] = True
+        state["used"].append(entry)
     if style:
         from . import styles
         styles.remember(state, style, script, now.isoformat())
+        if manual:
+            state["recent_styles"][-1]["manual"] = True
     if video_id and script:
         videos = state.setdefault("recent_videos", [])
-        videos.append({"ts": now.isoformat(), "video": video_id, "title": title,
-                       "script": script, "topics": [it.title for it in items]})
+        entry = {"ts": now.isoformat(), "video": video_id, "title": title,
+                 "script": script, "topics": [it.title for it in items]}
+        if manual:
+            entry["manual"] = True
+        videos.append(entry)
         del videos[:-KEEP_VIDEOS]
     config.STATE_FILE.write_text(
         json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -219,6 +232,56 @@ def get_fresh_news(max_age_hours: float | None = None,
     fresh.sort(key=lambda it: (not it.summary, _source_rank(it.source)))
     log.info("Notas nuevas de las últimas %.0f h: %d", max_age, len(fresh))
     return fresh
+
+
+# ----------------------------------------------------------------------------
+# Búsqueda por tema (para los videos pedidos a mano con --tema)
+# ----------------------------------------------------------------------------
+TOPIC_MAX_AGE_HOURS = 72   # para un tema puntual buscamos más atrás que de costumbre
+_STOPWORDS = {"boca", "juniors", "xeneize", "sobre", "para", "como", "entre", "desde",
+              "hasta", "esta", "este", "todo", "toda", "cual", "donde", "cuando"}
+
+
+def search_topic(topic: str, max_age_hours: float | None = None) -> list[NewsItem]:
+    """
+    Notas recientes sobre un tema puntual (por ejemplo "la renovación de Merentiel").
+    Busca el tema en Google News y además filtra los feeds de siempre por las
+    palabras del tema. No descarta notas ya usadas: si pedís un tema, es porque
+    querés un video de eso. La IA después usa solo las que tratan el tema.
+    """
+    hours = max_age_hours or TOPIC_MAX_AGE_HOURS
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=hours)
+    query = topic if _mentions_boca(topic) else f"Boca {topic}"
+    url = "https://news.google.com/rss/search?" + urlencode(
+        {"q": f"{query} when:{max(1, ceil(hours / 24))}d",
+         "hl": "es-419", "gl": "AR", "ceid": "AR:es-419"})
+    found: list[NewsItem] = []
+    try:
+        found = _fetch_feed("Google News", url, False)
+        log.info("Búsqueda \"%s\" en Google News -> %d notas", query, len(found))
+    except Exception as e:  # noqa: BLE001
+        log.warning("La búsqueda en Google News falló: %s", e)
+
+    keywords = [w for w in _normalize(topic).split() if len(w) >= 4 and w not in _STOPWORDS]
+    if keywords:
+        for it in fetch_all():
+            text = _normalize(f"{it.title} {it.summary}")
+            if any(k in text for k in keywords):
+                found.append(it)
+
+    result: list[NewsItem] = []
+    for it in sorted(found, key=lambda x: x.published, reverse=True):
+        if datetime.fromisoformat(it.published) < cutoff:
+            continue
+        dup = next((i for i, f in enumerate(result)
+                    if f.id == it.id or _similar(it.title, f.title)), None)
+        if dup is not None:
+            if it.summary and not result[dup].summary:
+                result[dup] = it
+            continue
+        result.append(it)
+    log.info("Notas sobre \"%s\" de las últimas %.0f h: %d", topic, hours, len(result))
+    return result
 
 
 # Medios que priorizamos cuando hay muchas notas (el resto va después).

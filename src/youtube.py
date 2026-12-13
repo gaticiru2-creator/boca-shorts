@@ -36,10 +36,13 @@ def build_metadata(script: dict) -> dict:
     """Arma título, descripción (con fuentes) y tags para YouTube."""
     title = f"{script['title']} #Shorts"[:100]
     sources = "\n".join(f"• {it.source}: {it.link}" for it in script["used_items"])
+    # Con guion propio no hay notas: no ponemos la sección de fuentes.
+    based_on = (f"Fuentes:\n{sources}\n\n"
+                "Resumen informativo elaborado a partir de las notas citadas. "
+                if sources else "")
     description = (
         f"{script['description']}\n\n"
-        f"Fuentes:\n{sources}\n\n"
-        "Resumen informativo elaborado a partir de las notas citadas. "
+        f"{based_on}"
         "Voz e imágenes generadas con inteligencia artificial (ilustrativas, "
         "no son fotos reales de los hechos).\n\n"
         "#Boca #BocaJuniors #Shorts"

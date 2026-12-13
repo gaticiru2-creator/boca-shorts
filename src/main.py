@@ -5,43 +5,90 @@ Uso:
     python -m src.main             # todo, incluida la subida
     python -m src.main --dry-run   # todo menos la subida (deja el MP4 en ./output)
 
+Videos a pedido (el automático no los usa):
+    --tema "la renovación de Merentiel"   video solo sobre ese tema, con noticias reales
+    --guion "texto..."                     usar tu propio guion tal cual
+    --guion-archivo mi_guion.txt           lo mismo, leyendo el texto de un archivo
+
 Opciones útiles para probar:
     --hours 24          buscar noticias de las últimas 24 h en vez de 12
     --ignore-state      no descartar las notas ya usadas
 """
 import argparse
 import json
+import random
 import sys
 from datetime import datetime, timezone
+from pathlib import Path
 
 from . import config, images, news, script_gen, styles, tts, video, youtube
 from .utils import PipelineError, log, setup_logging
 
 
-def run(dry_run: bool, hours: float | None, ignore_state: bool) -> int:
-    config.OUTPUT_DIR.mkdir(exist_ok=True)
-    stamp = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M")
+def _make_script(dry_run: bool, hours: float | None, ignore_state: bool,
+                 tema: str | None, guion: str | None) -> tuple[dict | None, dict]:
+    """Pasos 1 y 2. Devuelve (guion, estilo); guion=None si no hay nada para subir."""
+    recent_styles = news.load_state().get("recent_styles")
+    style = styles.pick_style(recent_styles)
 
-    # 1. Noticias
+    if guion:  # ---- Guion propio: no se buscan noticias ----
+        log.info("== 1/5 Noticias OMITIDAS (guion propio) ==")
+        log.info("== 2/5 Guion propio ==")
+        log.info("Diseño: %s", style["format"]["id"])
+        return script_gen.complete_own_script(guion), style
+
+    if tema:  # ---- Tema pedido: noticias solo de ese tema ----
+        log.info("== 1/5 Noticias sobre: %s ==", tema)
+        items = news.search_topic(tema, hours)
+        if not items:
+            raise PipelineError(f"No encontré noticias sobre «{tema}» en las últimas "
+                                f"{hours or news.TOPIC_MAX_AGE_HOURS:.0f} horas. Probá "
+                                "con otras palabras (por ejemplo, el apellido del jugador).")
+        log.info("== 2/5 Guion ==")
+        # Un solo tema: formato "A fondo", con un gancho que no se haya usado hace poco.
+        style["format"] = styles._by_id(styles.FORMATS, "a_fondo")
+        last_hooks = [r.get("hook") for r in (recent_styles or [])[-styles.AVOID_HOOKS:]]
+        style["hook"] = random.choice([h for h in styles.HOOKS if h["id"] not in last_hooks]
+                                      or styles.HOOKS)
+        log.info("Formato: %s | gancho: %s", style["format"]["id"], style["hook"]["id"])
+        try:
+            return script_gen.generate_script(items, style=style, topic=tema), style
+        except script_gen.NoTopicNews:
+            raise PipelineError(f"Encontré notas, pero ninguna trata de verdad sobre «{tema}». "
+                                "Probá con otras palabras.") from None
+
+    # ---- Automático: noticias nuevas ----
     log.info("== 1/5 Noticias ==")
     items = news.get_fresh_news(hours, ignore_state=ignore_state)
     if not items:
         log.info("No hay noticias nuevas. Nada para subir. ¡Hasta la próxima!")
-        return 0
+        return None, style
 
-    # 2. Guion
     log.info("== 2/5 Guion ==")
-    style = styles.pick_style(news.load_state().get("recent_styles"))
     log.info("Formato: %s | gancho: %s", style["format"]["id"], style["hook"]["id"])
     history = [] if ignore_state else news.recent_history()
     log.info("Videos recientes que la IA tiene en cuenta para no repetir: %d", len(history))
     try:
-        script = script_gen.generate_script(items, style=style, history=history)
+        return script_gen.generate_script(items, style=style, history=history), style
     except script_gen.NothingNew as e:
         log.info("Las notas nuevas son temas ya contados, sin novedades (%s). "
                  "Nada para subir.", e)
         if not dry_run:
             news.mark_used(items)  # no volver a ofrecerlas (no cuenta como subida)
+        return None, style
+
+
+def run(dry_run: bool, hours: float | None, ignore_state: bool,
+        tema: str | None = None, guion: str | None = None) -> int:
+    config.OUTPUT_DIR.mkdir(exist_ok=True)
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M")
+    tema = (tema or "").strip() or None
+    guion = (guion or "").strip() or None
+    if tema and guion:
+        raise PipelineError("Usá tema O guion propio, no los dos a la vez.")
+
+    script, style = _make_script(dry_run, hours, ignore_state, tema, guion)
+    if script is None:
         return 0
     meta = youtube.build_metadata(script)
     (config.OUTPUT_DIR / f"short_{stamp}.json").write_text(json.dumps(
@@ -83,7 +130,7 @@ def run(dry_run: bool, hours: float | None, ignore_state: bool) -> int:
     video_id = youtube.upload(mp4, meta)
     # Solo si se subió bien: notas usadas + estilo (para no repetirlo)
     news.mark_used(script["used_items"], video_id, style=style, script=script["script"],
-                   title=script["title"])
+                   title=script["title"], manual=bool(tema or guion))
     log.info("Listo. Estado actualizado en state.json")
     return 0
 
@@ -96,11 +143,20 @@ def main() -> None:
                         help="antigüedad máxima de las noticias (por defecto 12)")
     parser.add_argument("--ignore-state", action="store_true",
                         help="no descartar noticias ya usadas")
+    parser.add_argument("--tema", default=None,
+                        help="hacer un video solo sobre este tema (con noticias reales)")
+    parser.add_argument("--guion", default=None,
+                        help="usar este guion tal cual (máximo 150 palabras)")
+    parser.add_argument("--guion-archivo", default=None,
+                        help="leer el guion propio de un archivo de texto")
     args = parser.parse_args()
 
     setup_logging()
     try:
-        sys.exit(run(args.dry_run, args.hours, args.ignore_state))
+        guion = args.guion
+        if args.guion_archivo:
+            guion = Path(args.guion_archivo).read_text(encoding="utf-8")
+        sys.exit(run(args.dry_run, args.hours, args.ignore_state, args.tema, guion))
     except PipelineError as e:
         log.error("FALLÓ EL PIPELINE: %s", e)
         log.error("No se subió nada.")

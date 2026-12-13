@@ -27,6 +27,10 @@ def ultima_subida(state):
             # Notas marcadas como vistas sin video (temas repetidos) no cuentan.
             if clave == "used" and not item.get("video"):
                 continue
+            # Los videos pedidos a mano (con tema o guion propio) no corren
+            # el horario del automático.
+            if item.get("manual"):
+                continue
             ts = item.get("ts")
             if not ts:
                 continue

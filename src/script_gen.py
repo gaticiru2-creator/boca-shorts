@@ -107,6 +107,32 @@ Respondé SOLO con JSON: {"problems": [{"frase": "fragmento del guion", \
 "problema": "qué está mal y qué dice realmente la nota"}]}. \
 Si no hay errores, respondé {"problems": []}."""
 
+# Pedido para cuando el guion lo escribiste vos (--guion): la IA no lo toca,
+# solo arma título, descripción, tags y escenas.
+OWN_SCRIPT_PROMPT = """\
+Sos el editor de un canal de YouTube Shorts de noticias de Boca Juniors. Te paso un \
+guion YA ESCRITO por el dueño del canal. NO lo cambies, no lo corrijas ni lo resumas: \
+solo armá lo que falta para publicarlo, en español rioplatense.
+
+IMÁGENES: dividí el guion en 3 a 7 escenas, una por cada frase o idea (cada escena dura \
+unos 5 a 8 segundos; la primera arranca con las primeras palabras del guion). Para cada \
+escena escribí, EN INGLÉS, la descripción de una imagen que se va a generar con IA: una \
+escena genérica y evocadora del tema. NUNCA nombres personas reales, clubes, marcas ni \
+estadios por su nombre. Nada de caras reconocibles, escudos, logos, camisetas con \
+sponsors ni texto.
+
+Respondé SOLO con un objeto JSON válido, sin texto antes ni después, con esta forma:
+{
+  "title": "título atractivo de menos de 70 caracteres, sin hashtags, fiel al guion",
+  "description": "2 o 3 oraciones que resuman el video, sin agregar datos que no estén en el guion",
+  "tags": ["entre 5 y 12 etiquetas cortas"],
+  "scenes": [
+    {"start_words": "las primeras 4 palabras exactas del guion donde empieza la escena",
+     "image_prompt": "English description of the image"}
+  ]
+}"""
+OWN_MIN_WORDS = 30  # unos 12 segundos
+
 # Palabras que no pueden aparecer en la descripción de una imagen.
 # (Que diga "no logos" o "no text" está bien: el estilo fijo ya lo pide igual.)
 BANNED_IN_IMAGE = ("boca", "juniors", "bombonera", "xeneize", "riquelme", "maradona")
@@ -131,7 +157,7 @@ def _history_text(history: list[dict] | None) -> str:
 
 
 def _build_user_prompt(items: list[NewsItem], style: dict | None = None,
-                       history: list[dict] | None = None) -> str:
+                       history: list[dict] | None = None, topic: str | None = None) -> str:
     lines = ["Estas son las notas disponibles (más recientes primero):\n"]
     for n, it in enumerate(items, start=1):
         lines.append(f"[{n}] ({it.source}) {it.title}")
@@ -141,6 +167,12 @@ def _build_user_prompt(items: list[NewsItem], style: dict | None = None,
         lines.append("\n" + _history_text(history))
     if style:
         lines.append("\n" + styles.style_prompt(style))
+    if topic:
+        lines.append(
+            f"\nTEMA PEDIDO: este video es SOLO sobre «{topic}». Usá únicamente las notas "
+            "que tratan ese tema (las demás ignoralas) y seguí respetando todas las reglas, "
+            "en especial la de no inventar. Si ninguna nota trata ese tema, no escribas "
+            'guion: respondé solo {"no_topic": true}.')
     lines.append("\nEscribí el guion siguiendo todas las reglas.")
     return "\n".join(lines)
 
@@ -154,6 +186,10 @@ class InvalidScript(Exception):
 
 class NothingNew(Exception):
     """La IA dijo que todas las notas son temas ya contados, sin novedades."""
+
+
+class NoTopicNews(Exception):
+    """Se pidió un tema y la IA dijo que ninguna nota trata ese tema."""
 
 
 def _extract_json(text: str) -> dict:
@@ -226,10 +262,10 @@ def validate(data: dict, items: list[NewsItem]) -> dict:
     }
 
 
-def _validate_scenes(scenes, script: str) -> list[dict]:
-    """Controla las escenas de imagen. Deben ser 1 a 4, con prompts limpios."""
-    if not isinstance(scenes, list) or not 3 <= len(scenes) <= 8:
-        raise InvalidScript("'scenes' debe ser una lista de 4 a 7 escenas")
+def _validate_scenes(scenes, script: str, min_scenes: int = 3) -> list[dict]:
+    """Controla las escenas de imagen: entre 3 (o min_scenes) y 8, con prompts limpios."""
+    if not isinstance(scenes, list) or not min_scenes <= len(scenes) <= 8:
+        raise InvalidScript(f"'scenes' debe ser una lista de {max(min_scenes, 3)} a 7 escenas")
     clean = []
     for s in scenes:
         if not isinstance(s, dict):
@@ -280,7 +316,8 @@ def check_facts(provider: LLMProvider, result: dict, items: list[NewsItem],
 def generate_script(news_items: list[NewsItem],
                     providers: list[LLMProvider] | None = None,
                     style: dict | None = None,
-                    history: list[dict] | None = None) -> dict:
+                    history: list[dict] | None = None,
+                    topic: str | None = None) -> dict:
     """
     Genera el guion a partir de las noticias.
 
@@ -289,6 +326,8 @@ def generate_script(news_items: list[NewsItem],
     `history` (de news.recent_history) es lo que ya contamos en los últimos
     videos: la IA no lo repite y trata las novedades como actualización.
     Si todas las notas son temas ya contados sin nada nuevo, lanza NothingNew.
+    `topic` (opcional): el video es solo sobre ese tema; si ninguna nota lo
+    trata, lanza NoTopicNews.
 
     Devuelve: {title, description, tags, script, sources, provider, used_items}
     donde used_items son las NewsItem que la IA dijo haber usado.
@@ -299,7 +338,7 @@ def generate_script(news_items: list[NewsItem],
         raise PipelineError("No hay ningún proveedor de IA configurado "
                             "(cargá GEMINI_API_KEY y/o GROQ_API_KEY).")
 
-    base_prompt = _build_user_prompt(items, style, history)
+    base_prompt = _build_user_prompt(items, style, history, topic)
     for provider in providers:
         prompt = base_prompt
         for attempt in range(1, ATTEMPTS_PER_PROVIDER + 1):
@@ -308,6 +347,8 @@ def generate_script(news_items: list[NewsItem],
             try:
                 raw = provider.complete_json(SYSTEM_PROMPT, prompt)
                 data = _extract_json(raw)
+                if topic and data.get("no_topic") is True:
+                    raise NoTopicNews(topic)
                 if data.get("skip") is True:
                     if not history:
                         raise InvalidScript("no hay videos anteriores, así que las notas "
@@ -338,3 +379,67 @@ def generate_script(news_items: list[NewsItem],
 
     raise PipelineError("Ningún proveedor de IA pudo generar un guion válido. "
                         "Revisá las claves y los límites del plan gratuito.")
+
+
+# ----------------------------------------------------------------------------
+# Guion propio (--guion): el texto lo escribiste vos
+# ----------------------------------------------------------------------------
+def complete_own_script(text: str, providers: list[LLMProvider] | None = None) -> dict:
+    """
+    Usa tu guion TAL CUAL y le pide a la IA solo título, descripción, tags y
+    escenas para las imágenes. No se verifica contra noticias: lo que dice el
+    guion queda bajo tu responsabilidad.
+
+    Devuelve el mismo formato que generate_script (sin notas: used_items = []).
+    """
+    script = re.sub(r"\s+", " ", text or "").strip()
+    n_words = len(script.split())
+    if n_words < OWN_MIN_WORDS:
+        raise PipelineError(f"Tu guion tiene {n_words} palabras: escribí al menos "
+                            f"{OWN_MIN_WORDS} (unos 12 segundos).")
+    if n_words > MAX_WORDS:
+        raise PipelineError(f"Tu guion tiene {n_words} palabras y el máximo es {MAX_WORDS} "
+                            "(si no, el Short pasa de 60 segundos). Acortalo un poco.")
+    if re.search(r"https?://|www\.", script):
+        raise PipelineError("Sacá los links del guion: el locutor los leería letra por letra.")
+
+    providers = get_providers() if providers is None else providers
+    if not providers:
+        raise PipelineError("No hay ningún proveedor de IA configurado "
+                            "(cargá GEMINI_API_KEY y/o GROQ_API_KEY).")
+    base_prompt = f"GUION:\n{script}"
+    for provider in providers:
+        prompt = base_prompt
+        for attempt in range(1, ATTEMPTS_PER_PROVIDER + 1):
+            log.info("Pidiendo título y escenas a %s (intento %d/%d)",
+                     provider.name, attempt, ATTEMPTS_PER_PROVIDER)
+            try:
+                data = _extract_json(provider.complete_json(OWN_SCRIPT_PROMPT, prompt))
+                for key, typ in (("title", str), ("description", str), ("tags", list)):
+                    if not isinstance(data.get(key), typ):
+                        raise InvalidScript(f"falta '{key}' o no es {typ.__name__}")
+                title = data["title"].replace("#", "").strip()
+                if not 5 <= len(title) < 70:
+                    raise InvalidScript(f"el título tiene {len(title)} caracteres "
+                                        "(debe ser < 70)")
+                scenes = _validate_scenes(data.get("scenes"), script)
+            except ProviderError as e:
+                log.warning("%s falló: %s", provider.name, e)
+                if not e.retryable:
+                    break
+            except InvalidScript as e:
+                log.warning("Respuesta de %s inválida: %s", provider.name, e)
+                prompt = (f"{base_prompt}\n\nATENCIÓN: tu respuesta anterior se rechazó "
+                          f"porque {e}. Corregilo.")
+            else:
+                tags = [str(t).replace("#", "").strip() for t in data["tags"] if str(t).strip()]
+                log.info("Guion propio listo con %s: \"%s\" (%d palabras)",
+                         provider.name, title, n_words)
+                return {"title": title, "description": data["description"].strip(),
+                        "tags": tags[:15], "script": script, "sources": [],
+                        "scenes": scenes, "provider": provider.name, "used_items": []}
+            if attempt < ATTEMPTS_PER_PROVIDER:
+                time.sleep(3 * 2 ** (attempt - 1) + random.uniform(0, 1))
+        log.warning("Paso al siguiente proveedor de IA")
+    raise PipelineError("Ningún proveedor de IA pudo armar el título y las escenas "
+                        "de tu guion. Revisá las claves y los límites del plan gratuito.")

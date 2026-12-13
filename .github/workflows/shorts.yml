@@ -27,6 +27,14 @@ on:
         description: "Disparo automático externo (cron-job.org): respeta las 8 horas y sube"
         type: boolean
         default: false
+      tema:
+        description: "Tema (opcional): video solo sobre esto, con noticias reales. Ej: la renovación de Merentiel"
+        type: string
+        default: ""
+      guion:
+        description: "Guion propio (opcional): se lee tal cual. Máximo 150 palabras. Dejalo vacío si usás tema"
+        type: string
+        default: ""
 
 # Necesario para guardar state.json (notas ya usadas) en el repo.
 permissions:
@@ -96,11 +104,18 @@ jobs:
           GROQ_MODEL: ${{ vars.GROQ_MODEL }}
           TTS_VOICE: ${{ vars.TTS_VOICE }}
           REQUIRE_IMAGES: ${{ vars.REQUIRE_IMAGES }}
+          # Tema y guion propio (solo en "Run workflow"; vacíos en el automático).
+          # Van por variables de entorno para que comillas o símbolos no rompan el comando.
+          TEMA: ${{ inputs.tema }}
+          GUION: ${{ inputs.guion }}
         run: |
+          EXTRA=()
+          if [ -n "$TEMA" ]; then EXTRA+=(--tema "$TEMA"); fi
+          if [ -n "$GUION" ]; then EXTRA+=(--guion "$GUION"); fi
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ] && [ "${{ inputs.programado }}" != "true" ]; then
-            python -m src.main --dry-run
+            python -m src.main --dry-run "${EXTRA[@]}"
           else
-            python -m src.main
+            python -m src.main "${EXTRA[@]}"
           fi
 
       - name: Guardar el video como artefacto (para revisarlo)

@@ -376,6 +376,40 @@ toca, termina en segundos.
 
 ---
 
+## Videos a pedido: tema o guion propio
+
+Además del automático, podés pedir un video puntual cuando quieras. El automático
+sigue igual, y estos videos **no corren su horario**.
+
+**Desde GitHub:** Actions → **Boca Shorts** → **Run workflow**, y completá **uno** de
+estos dos campos (no los dos):
+
+- **Tema:** por ejemplo `Merentiel` o `el próximo partido`. El bot busca noticias de
+  ese tema de los últimos 3 días y la IA arma el guion **solo con esas notas**, con las
+  mismas reglas de siempre: no inventa, cuenta los rumores como rumores y pasa por la
+  verificación. Si no encuentra notas sobre el tema, no hace el video y la ejecución
+  queda en rojo con el aviso. Conviene escribir pocas palabras clave, como el apellido
+  del jugador.
+- **Guion:** pegás tu texto y se lee **tal cual**. La IA solo arma el título, la
+  descripción, los tags y las escenas para las imágenes. Entre 30 y 150 palabras, sin
+  links. Lo que dice el guion queda bajo tu responsabilidad, porque no se verifica
+  contra noticias.
+
+Con **Dry-run** tildado lo ves en el artefacto antes de subirlo. Si dejás los dos
+campos vacíos, funciona como una ejecución normal.
+
+**Desde tu PC:**
+
+```powershell
+.venv\Scripts\python -m src.main --dry-run --tema "Merentiel"
+```
+
+```powershell
+.venv\Scripts\python -m src.main --dry-run --guion-archivo mi_guion.txt
+```
+
+Sacá `--dry-run` para subirlo de verdad.
+
 ## Después
 
 - **Cuando aprueben la auditoría:** Settings → Secrets and variables → Actions →

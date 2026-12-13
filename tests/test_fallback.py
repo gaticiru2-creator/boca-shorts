@@ -278,6 +278,75 @@ def test_image_quota_stops_early():
     print("OK: con la cuota de imágenes agotada deja de pedir y no reintenta")
 
 
+class OwnScriptAI:
+    """Simula la IA cuando el guion lo escribiste vos: devuelve título y escenas."""
+    name = "gemini"
+    seen = []
+
+    def complete_json(self, system, user):
+        OwnScriptAI.seen.append((system, user))
+        return json.dumps({"title": "Mi guion sobre Boca", "description": "Un resumen.",
+                           "tags": ["Boca"], "scenes": json.loads(GOOD_JSON)["scenes"]})
+
+
+def test_own_script_kept_as_is():
+    mine = "  Hola   hinchas.\n" + " ".join(["Boca"] * 40) + " suscribite."
+    r = script_gen.complete_own_script(mine, providers=[OwnScriptAI()])
+    assert r["script"] == " ".join(mine.split()), r["script"]
+    assert r["used_items"] == [] and r["title"] == "Mi guion sobre Boca"
+    assert OwnScriptAI.seen[-1][0] == script_gen.OWN_SCRIPT_PROMPT
+    from src import youtube
+    meta = youtube.build_metadata(r)
+    assert "Fuentes" not in meta["description"], meta["description"]
+    print("OK: el guion propio se usa tal cual y la descripción no inventa fuentes")
+
+
+def test_own_script_length_limits():
+    from src.utils import PipelineError
+    for text in ("muy corto", " ".join(["palabra"] * 200), " ".join(["x"] * 40) + " https://a.b"):
+        try:
+            script_gen.complete_own_script(text, providers=[OwnScriptAI()])
+        except PipelineError:
+            continue
+        raise AssertionError(f"debía rechazar: {text[:30]}")
+    print("OK: rechaza guiones propios muy cortos, muy largos o con links")
+
+
+class NoTopicAI:
+    name = "gemini"
+    prompts = []
+
+    def complete_json(self, system, user):
+        NoTopicAI.prompts.append(user)
+        return '{"no_topic": true}'
+
+
+def test_topic_without_matching_news():
+    try:
+        script_gen.generate_script(ITEMS, providers=[NoTopicAI()], topic="el estadio nuevo")
+    except script_gen.NoTopicNews:
+        assert "TEMA PEDIDO" in NoTopicAI.prompts[-1] and "el estadio nuevo" in NoTopicAI.prompts[-1]
+        print("OK: si ninguna nota trata el tema pedido, no inventa y avisa")
+        return
+    raise AssertionError("debía lanzar NoTopicNews")
+
+
+def test_manual_videos_do_not_move_schedule():
+    import importlib.util
+    from datetime import datetime, timedelta, timezone
+    spec = importlib.util.spec_from_file_location("toca", "scripts/toca_video.py")
+    toca = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(toca)
+    now = datetime.now(timezone.utc)
+    old, recent = (now - timedelta(hours=9)).isoformat(), (now - timedelta(hours=1)).isoformat()
+    state = {"used": [{"id": "a", "title": "t", "ts": old, "video": "AUTO"},
+                      {"id": "b", "title": "t", "ts": recent, "video": "MAN", "manual": True}],
+             "recent_styles": [{"ts": recent, "manual": True}],
+             "recent_videos": [{"ts": recent, "video": "MAN", "manual": True}]}
+    assert toca.ultima_subida(state).isoformat() == old
+    print("OK: los videos pedidos a mano no corren el horario del automático")
+
+
 if __name__ == "__main__":
     setup_logging()
     assert isinstance(ProviderError("x"), Exception)
@@ -294,4 +363,8 @@ if __name__ == "__main__":
     test_skip_not_allowed_without_history()
     test_recent_history_from_old_state()
     test_image_quota_stops_early()
+    test_own_script_kept_as_is()
+    test_own_script_length_limits()
+    test_topic_without_matching_news()
+    test_manual_videos_do_not_move_schedule()
     print("\nTodas las pruebas de respaldo pasaron.")
