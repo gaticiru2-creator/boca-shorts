@@ -74,12 +74,45 @@ class CloudflareFluxProvider(ImageProvider):
         return out_path
 
 
+class QuotaFallbackProvider(ImageProvider):
+    """
+    Usa el primer proveedor hasta que se le agote la cuota y después pasa al
+    siguiente (por ejemplo, una segunda cuenta de Cloudflare). Si se agotan
+    todos, lanza QuotaExceeded.
+    """
+    name = "respaldo"
+
+    def __init__(self, providers: list[ImageProvider]):
+        self.providers = providers
+        self.current = 0
+
+    def generate(self, prompt: str, out_path: Path) -> Path:
+        while True:
+            provider = self.providers[self.current]
+            try:
+                return provider.generate(prompt, out_path)
+            except QuotaExceeded as e:
+                if self.current + 1 >= len(self.providers):
+                    raise
+                self.current += 1
+                log.warning("%s sin cuota (%s). Sigo con %s.", provider.name, e,
+                            self.providers[self.current].name)
+
+
 def get_provider() -> ImageProvider | None:
-    if config.CF_ACCOUNT_ID and config.CF_API_TOKEN:
-        return CloudflareFluxProvider(config.CF_ACCOUNT_ID, config.CF_API_TOKEN,
-                                      config.CF_IMAGE_MODEL)
-    log.warning("Faltan CF_ACCOUNT_ID / CF_API_TOKEN: el video va sin imágenes IA")
-    return None
+    """Cuenta principal de Cloudflare y, si está cargada, la segunda como respaldo."""
+    providers: list[ImageProvider] = []
+    for n, (account, token) in enumerate(((config.CF_ACCOUNT_ID, config.CF_API_TOKEN),
+                                          (config.CF_ACCOUNT_ID_2, config.CF_API_TOKEN_2)),
+                                         start=1):
+        if account and token:
+            p = CloudflareFluxProvider(account, token, config.CF_IMAGE_MODEL)
+            p.name = f"Cloudflare (cuenta {n})"
+            providers.append(p)
+    if not providers:
+        log.warning("Faltan CF_ACCOUNT_ID / CF_API_TOKEN: el video va sin imágenes IA")
+        return None
+    return providers[0] if len(providers) == 1 else QuotaFallbackProvider(providers)
 
 
 def generate_scene_images(scenes: list[dict], out_dir: Path, stem: str,

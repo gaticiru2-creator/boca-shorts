@@ -244,6 +244,8 @@ después de cargarlas).
       | `YT_REFRESH_TOKEN` | el refresh token |
       | `CF_ACCOUNT_ID` | el Account ID de Cloudflare |
       | `CF_API_TOKEN` | el token de Cloudflare |
+      | `CF_ACCOUNT_ID_2` | (opcional) el Account ID de tu segunda cuenta de Cloudflare |
+      | `CF_API_TOKEN_2` | (opcional) el token de esa segunda cuenta |
 
       Cuidado con espacios o saltos de línea al pegar.
 - [ ] 3. Pasá a la pestaña **Variables** → **New repository variable**:

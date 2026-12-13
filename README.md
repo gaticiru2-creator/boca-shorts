@@ -179,6 +179,9 @@ videos que te gusten.
    Creá estos 7 secrets, uno por uno, con el mismo valor que tenés en `.env`:
    `GEMINI_API_KEY`, `GROQ_API_KEY`, `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`,
    `CF_ACCOUNT_ID`, `CF_API_TOKEN` (estos dos últimos son opcionales: ver la Parte 0 de la guía).
+   Opcional: `CF_ACCOUNT_ID_2` y `CF_API_TOKEN_2`, de una segunda cuenta de Cloudflare que se usa
+   solo cuando la primera se queda sin cuota. Ojo: usar varias cuentas gratis para sumar cuota
+   puede ir contra las condiciones de Cloudflare.
    Si con las claves cargadas no sale ninguna imagen (por ejemplo, porque se agotó la cuota
    gratis diaria de Cloudflare, que se renueva a las 00:00 UTC), el bot **no sube** el video:
    la ejecución queda en rojo y se reintenta después. Para subirlo igual, creá la variable

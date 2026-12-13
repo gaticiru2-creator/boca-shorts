@@ -347,6 +347,29 @@ def test_manual_videos_do_not_move_schedule():
     print("OK: los videos pedidos a mano no corren el horario del automático")
 
 
+def test_second_image_account_after_quota():
+    from pathlib import Path
+    from src import images
+
+    class Acc(images.ImageProvider):
+        def __init__(self, name, quota):
+            self.name, self.quota, self.calls = name, quota, 0
+
+        def generate(self, prompt, out_path):
+            self.calls += 1
+            if self.calls > self.quota:
+                raise images.QuotaExceeded("sin cuota (prueba)")
+            return out_path
+
+    a, b = Acc("cuenta 1", 2), Acc("cuenta 2", 2)
+    scenes = [{"image_prompt": f"scene {n}"} for n in range(6)]
+    paths = images.generate_scene_images(scenes, Path("."), "x",
+                                         provider=images.QuotaFallbackProvider([a, b]))
+    assert [p is not None for p in paths] == [True, True, True, True, False, False], paths
+    assert a.calls == 3 and b.calls == 3, (a.calls, b.calls)
+    print("OK: al quedarse sin cuota la cuenta 1, sigue con la cuenta 2")
+
+
 if __name__ == "__main__":
     setup_logging()
     assert isinstance(ProviderError("x"), Exception)
@@ -367,4 +390,5 @@ if __name__ == "__main__":
     test_own_script_length_limits()
     test_topic_without_matching_news()
     test_manual_videos_do_not_move_schedule()
+    test_second_image_account_after_quota()
     print("\nTodas las pruebas de respaldo pasaron.")

@@ -44,6 +44,9 @@ GROQ_MODEL = env("GROQ_MODEL", "openai/gpt-oss-120b")
 # --- Imágenes IA (opcional) ---
 CF_ACCOUNT_ID = env("CF_ACCOUNT_ID")
 CF_API_TOKEN = env("CF_API_TOKEN")
+# Segunda cuenta (opcional): se usa solo cuando la primera se queda sin cuota.
+CF_ACCOUNT_ID_2 = env("CF_ACCOUNT_ID_2")
+CF_API_TOKEN_2 = env("CF_API_TOKEN_2")
 CF_IMAGE_MODEL = env("CF_IMAGE_MODEL", "@cf/black-forest-labs/flux-1-schnell")
 # Si es "true" (por defecto), no se sube un video que no tenga NINGUNA imagen IA
 # (por ejemplo, porque se agotó la cuota gratis de Cloudflare): el job falla y
