@@ -130,9 +130,19 @@ def load_state() -> dict:
     return {"used": []}
 
 
+# Memoria de lo que ya contamos: los últimos videos subidos (guion completo),
+# para que la IA no repita un tema con la misma información.
+KEEP_VIDEOS = 6          # unos 2 días de videos
+HISTORY_HOURS = 72       # no le mostramos a la IA videos más viejos que esto
+
+
 def mark_used(items: list[NewsItem], video_id: str | None = None,
-              style: dict | None = None, script: str = "") -> None:
-    """Guarda las notas usadas (y el estilo del video) y borra lo de más de 14 días."""
+              style: dict | None = None, script: str = "", title: str = "") -> None:
+    """
+    Guarda las notas usadas (y el estilo y el guion del video) y borra lo de
+    más de 14 días. Con video_id=None las notas quedan marcadas como vistas
+    (no se vuelven a ofrecer) pero no cuentan como video subido.
+    """
     state = load_state()
     now = datetime.now(timezone.utc)
     cutoff = now - timedelta(days=KEEP_STATE_DAYS)
@@ -144,8 +154,37 @@ def mark_used(items: list[NewsItem], video_id: str | None = None,
     if style:
         from . import styles
         styles.remember(state, style, script, now.isoformat())
+    if video_id and script:
+        videos = state.setdefault("recent_videos", [])
+        videos.append({"ts": now.isoformat(), "video": video_id, "title": title,
+                       "script": script, "topics": [it.title for it in items]})
+        del videos[:-KEEP_VIDEOS]
     config.STATE_FILE.write_text(
         json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def recent_history(state: dict | None = None) -> list[dict]:
+    """
+    Lo que contamos en los videos de las últimas HISTORY_HOURS horas, del más
+    viejo al más nuevo: [{ts, title, script, topics}]. Para videos guardados
+    antes de que existiera esta memoria, arma la lista con los títulos de las
+    notas usadas (sin guion).
+    """
+    state = load_state() if state is None else state
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=HISTORY_HOURS)
+    videos = [v for v in state.get("recent_videos") or []
+              if datetime.fromisoformat(v["ts"]) > cutoff]
+    known = {v.get("video") for v in videos}
+    old: dict[str, dict] = {}
+    for u in state.get("used") or []:
+        vid = u.get("video")
+        if not vid or vid in known or datetime.fromisoformat(u["ts"]) <= cutoff:
+            continue
+        entry = old.setdefault(vid, {"ts": u["ts"], "video": vid, "title": "",
+                                     "script": "", "topics": []})
+        if u["title"] not in entry["topics"]:
+            entry["topics"].append(u["title"])
+    return sorted(list(old.values()) + videos, key=lambda v: v["ts"])
 
 
 # ----------------------------------------------------------------------------

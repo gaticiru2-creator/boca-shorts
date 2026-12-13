@@ -188,6 +188,79 @@ def test_fact_check_failure_does_not_block():
     print("OK: si la verificación no responde, el guion se acepta igual (con aviso)")
 
 
+HISTORY = [{"ts": "2026-12-12T08:00:00+00:00", "title": "Boca campeón en el femenino",
+            "script": "Las chicas de Boca empataron con Talleres y se quedaron con el Clausura.",
+            "topics": ["Boca se consagró campeón del Clausura femenino ante Talleres"]}]
+
+
+class Recorder:
+    """Guarda lo que recibe y responde siempre lo mismo."""
+    name = "gemini"
+
+    def __init__(self, answer):
+        self.answer = answer
+        self.prompts = []
+        self.verify_prompts = []
+
+    def complete_json(self, system, user):
+        if system == script_gen.VERIFY_PROMPT:
+            self.verify_prompts.append(user)
+            return '{"problems": []}'
+        self.prompts.append(user)
+        return self.answer
+
+
+def test_history_reaches_writer_and_checker():
+    p = Recorder(GOOD_JSON)
+    script_gen.generate_script(ITEMS, [p], history=HISTORY)
+    assert "LO QUE YA CONTAMOS" in p.prompts[0] and "se quedaron con el Clausura" in p.prompts[0]
+    assert "VIDEOS ANTERIORES" in p.verify_prompts[0]
+    print("OK: la IA y el verificador reciben lo que ya contamos en los últimos videos")
+
+
+def test_skip_when_nothing_new():
+    p = Recorder(json.dumps({"skip": True, "reason": "todo repetido"}))
+    try:
+        script_gen.generate_script(ITEMS, [p], history=HISTORY)
+    except script_gen.NothingNew as e:
+        print(f"OK: si todo es repetido y sin novedades, no se hace video ({e})")
+    else:
+        raise AssertionError("debería lanzar NothingNew")
+
+
+class SkipThenWrite(Recorder):
+    def complete_json(self, system, user):
+        if system == script_gen.VERIFY_PROMPT:
+            return '{"problems": []}'
+        self.prompts.append(user)
+        return json.dumps({"skip": True}) if len(self.prompts) == 1 else GOOD_JSON
+
+
+def test_skip_not_allowed_without_history():
+    script_gen.time.sleep = lambda s: None
+    p = SkipThenWrite(None)
+    result = script_gen.generate_script(ITEMS, [p], history=[])
+    assert result["provider"] == "gemini" and len(p.prompts) == 2
+    print("OK: sin videos anteriores no puede saltear: se le pide el guion de nuevo")
+
+
+def test_recent_history_from_old_state():
+    from datetime import datetime, timedelta, timezone
+    from src import news
+    now = datetime.now(timezone.utc)
+    state = {"used": [
+        {"id": "a", "title": "Nota A", "ts": (now - timedelta(hours=5)).isoformat(), "video": "v1"},
+        {"id": "b", "title": "Nota B", "ts": (now - timedelta(hours=5)).isoformat(), "video": "v1"},
+        {"id": "c", "title": "Vista sin video", "ts": now.isoformat(), "video": None},
+        {"id": "d", "title": "Muy vieja", "ts": (now - timedelta(days=5)).isoformat(), "video": "v0"}],
+        "recent_videos": [{"ts": (now - timedelta(hours=1)).isoformat(), "video": "v2",
+                           "title": "T", "script": "Guion v2", "topics": ["Nota C"]}]}
+    h = news.recent_history(state)
+    assert [v["video"] for v in h] == ["v1", "v2"], h
+    assert h[0]["topics"] == ["Nota A", "Nota B"] and h[1]["script"] == "Guion v2"
+    print("OK: la memoria toma los videos de las últimas 72 h (también los de antes del cambio)")
+
+
 if __name__ == "__main__":
     setup_logging()
     assert isinstance(ProviderError("x"), Exception)
@@ -199,4 +272,8 @@ if __name__ == "__main__":
     test_validation_rejects_names_in_image()
     test_fact_check_forces_rewrite()
     test_fact_check_failure_does_not_block()
+    test_history_reaches_writer_and_checker()
+    test_skip_when_nothing_new()
+    test_skip_not_allowed_without_history()
+    test_recent_history_from_old_state()
     print("\nTodas las pruebas de respaldo pasaron.")

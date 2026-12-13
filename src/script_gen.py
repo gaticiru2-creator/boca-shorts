@@ -47,6 +47,20 @@ sin listas ni viñetas, sin acotaciones entre paréntesis.
 "suscribirte"), con una frase distinta cada vez.
 9. Cada video tiene que sonar distinto a los anteriores: variá la estructura, las \
 transiciones y las palabras, sin muletillas fijas.
+10. TEMAS YA CONTADOS: si te paso "LO QUE YA CONTAMOS EN LOS ÚLTIMOS VIDEOS", no repitas \
+esa información. Para cada nota fijate si su tema ya salió en esos videos:
+   - Si no trae nada nuevo respecto de lo que ya contamos, NO la uses.
+   - Si trae un dato nuevo, usala como ACTUALIZACIÓN: una o dos frases que lo presenten \
+como novedad de algo que ya contamos ("hay novedades sobre...", "actualización de lo de...") \
+y cuenten SOLO lo nuevo, sin repetir lo anterior. Va después de las noticias nuevas: no \
+puede ser el gancho ni la noticia principal.
+   - Excepción: si la novedad es CRUCIAL (se confirma o se cae un refuerzo o una salida, \
+cambio de técnico, lesión grave, un resultado o un título, un fallecimiento, una sanción \
+importante), puede ser la noticia principal, igual presentada como novedad de un tema ya \
+conocido.
+   - Priorizá siempre los temas que todavía no contamos.
+   - Si TODAS las notas son temas ya contados sin ningún dato nuevo, no escribas guion: \
+respondé solo {"skip": true, "reason": "explicación corta"}.
 
 IMÁGENES: dividí el guion en 4 a 7 escenas, una por cada frase o idea (cada escena dura 
 unos 5 a 8 segundos, o sea entre 15 y 25 palabras del guion; la primera arranca con el gancho). Que las imágenes sean variadas 
@@ -83,7 +97,9 @@ CONTENIDO en el guion. Marcá solo estos problemas:
 hecho seguro, o con más certeza de la que dice la nota;
 - un papel cambiado (quién es el refuerzo y quién la alternativa, quién negocia, quién \
 dijo qué, a quién se refiere cada dato);
-- una cita entre comillas inventada.
+- una cita entre comillas inventada;
+- si te paso VIDEOS ANTERIORES: información que ya se contó ahí repetida como si fuera \
+nueva, sin ningún dato nuevo que la justifique.
 NO marques: el estilo, el gancho, preguntas al público, la invitación a suscribirse, \
 frases de color genéricas ("la dirigencia se mueve", "un festejo enorme") ni \
 reformulaciones que respetan el sentido.
@@ -96,12 +112,33 @@ Si no hay errores, respondé {"problems": []}."""
 BANNED_IN_IMAGE = ("boca", "juniors", "bombonera", "xeneize", "riquelme", "maradona")
 
 
-def _build_user_prompt(items: list[NewsItem], style: dict | None = None) -> str:
+def _history_text(history: list[dict] | None) -> str:
+    """Lo que ya contamos en los últimos videos, para el prompt (o "" si no hay)."""
+    if not history:
+        return ""
+    lines = ["LO QUE YA CONTAMOS EN LOS ÚLTIMOS VIDEOS (no lo repitas; ver regla 10):"]
+    for v in history:
+        when = v.get("ts", "")[:16].replace("T", " ")
+        head = f"- Video del {when} UTC"
+        if v.get("title"):
+            head += f': "{v['title']}"'
+        lines.append(head)
+        if v.get("script"):
+            lines.append(f"  Guion: {v['script']}")
+        elif v.get("topics"):
+            lines.append("  Notas que usó: " + " | ".join(v["topics"]))
+    return "\n".join(lines)
+
+
+def _build_user_prompt(items: list[NewsItem], style: dict | None = None,
+                       history: list[dict] | None = None) -> str:
     lines = ["Estas son las notas disponibles (más recientes primero):\n"]
     for n, it in enumerate(items, start=1):
         lines.append(f"[{n}] ({it.source}) {it.title}")
         if it.summary:
             lines.append(f"    Resumen: {it.summary}")
+    if history:
+        lines.append("\n" + _history_text(history))
     if style:
         lines.append("\n" + styles.style_prompt(style))
     lines.append("\nEscribí el guion siguiendo todas las reglas.")
@@ -113,6 +150,10 @@ def _build_user_prompt(items: list[NewsItem], style: dict | None = None) -> str:
 # ----------------------------------------------------------------------------
 class InvalidScript(Exception):
     pass
+
+
+class NothingNew(Exception):
+    """La IA dijo que todas las notas son temas ya contados, sin novedades."""
 
 
 def _extract_json(text: str) -> dict:
@@ -205,7 +246,8 @@ def _validate_scenes(scenes, script: str) -> list[dict]:
     return clean
 
 
-def check_facts(provider: LLMProvider, result: dict, items: list[NewsItem]) -> None:
+def check_facts(provider: LLMProvider, result: dict, items: list[NewsItem],
+                history: list[dict] | None = None) -> None:
     """
     Segunda pasada: la IA compara el guion con las notas. Si encuentra errores
     lanza InvalidScript (y el guion se rehace). Si la verificación misma falla
@@ -214,6 +256,8 @@ def check_facts(provider: LLMProvider, result: dict, items: list[NewsItem]) -> N
     notes = "\n".join(f"[{n}] ({it.source}) {it.title}\n    Resumen: {it.summary or '-'}"
                       for n, it in enumerate(items, start=1))
     prompt = f"NOTAS:\n{notes}\n\nGUION:\n{result['script']}"
+    if history:
+        prompt = f"{prompt}\n\nVIDEOS ANTERIORES:\n{_history_text(history)}"
     try:
         data = _extract_json(provider.complete_json(VERIFY_PROMPT, prompt))
         problems = data["problems"]
@@ -235,12 +279,16 @@ def check_facts(provider: LLMProvider, result: dict, items: list[NewsItem]) -> N
 # ----------------------------------------------------------------------------
 def generate_script(news_items: list[NewsItem],
                     providers: list[LLMProvider] | None = None,
-                    style: dict | None = None) -> dict:
+                    style: dict | None = None,
+                    history: list[dict] | None = None) -> dict:
     """
     Genera el guion a partir de las noticias.
 
     `style` (de styles.pick_style) indica formato y tipo de gancho; si no se pasa,
     se usa el pedido base sin indicaciones de formato.
+    `history` (de news.recent_history) es lo que ya contamos en los últimos
+    videos: la IA no lo repite y trata las novedades como actualización.
+    Si todas las notas son temas ya contados sin nada nuevo, lanza NothingNew.
 
     Devuelve: {title, description, tags, script, sources, provider, used_items}
     donde used_items son las NewsItem que la IA dijo haber usado.
@@ -251,7 +299,7 @@ def generate_script(news_items: list[NewsItem],
         raise PipelineError("No hay ningún proveedor de IA configurado "
                             "(cargá GEMINI_API_KEY y/o GROQ_API_KEY).")
 
-    base_prompt = _build_user_prompt(items, style)
+    base_prompt = _build_user_prompt(items, style, history)
     for provider in providers:
         prompt = base_prompt
         for attempt in range(1, ATTEMPTS_PER_PROVIDER + 1):
@@ -259,8 +307,14 @@ def generate_script(news_items: list[NewsItem],
                      provider.name, attempt, ATTEMPTS_PER_PROVIDER)
             try:
                 raw = provider.complete_json(SYSTEM_PROMPT, prompt)
-                result = validate(_extract_json(raw), items)
-                check_facts(provider, result, items)
+                data = _extract_json(raw)
+                if data.get("skip") is True:
+                    if not history:
+                        raise InvalidScript("no hay videos anteriores, así que las notas "
+                                            "son todas nuevas: escribí el guion")
+                    raise NothingNew(str(data.get("reason") or "sin novedades"))
+                result = validate(data, items)
+                check_facts(provider, result, items, history)
             except ProviderError as e:
                 log.warning("%s falló: %s", provider.name, e)
                 if not e.retryable:

@@ -112,5 +112,7 @@ jobs:
             echo "state.json sin cambios"
           else
             git commit -m "Actualizar state.json [skip ci]"
+            # Si alguien subió cambios mientras corría, los traemos antes de empujar.
+            git pull --rebase origin main
             git push
           fi

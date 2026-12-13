@@ -20,9 +20,14 @@ MARGEN = timedelta(minutes=10)
 def ultima_subida(state):
     """Fecha de la última subida registrada en state.json (o None)."""
     fechas = []
-    for clave in ("used", "recent_styles"):
+    for clave in ("used", "recent_styles", "recent_videos"):
         for item in state.get(clave) or []:
-            ts = item.get("ts") if isinstance(item, dict) else None
+            if not isinstance(item, dict):
+                continue
+            # Notas marcadas como vistas sin video (temas repetidos) no cuentan.
+            if clave == "used" and not item.get("video"):
+                continue
+            ts = item.get("ts")
             if not ts:
                 continue
             try:

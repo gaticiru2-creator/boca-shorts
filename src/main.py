@@ -33,7 +33,16 @@ def run(dry_run: bool, hours: float | None, ignore_state: bool) -> int:
     log.info("== 2/5 Guion ==")
     style = styles.pick_style(news.load_state().get("recent_styles"))
     log.info("Formato: %s | gancho: %s", style["format"]["id"], style["hook"]["id"])
-    script = script_gen.generate_script(items, style=style)
+    history = [] if ignore_state else news.recent_history()
+    log.info("Videos recientes que la IA tiene en cuenta para no repetir: %d", len(history))
+    try:
+        script = script_gen.generate_script(items, style=style, history=history)
+    except script_gen.NothingNew as e:
+        log.info("Las notas nuevas son temas ya contados, sin novedades (%s). "
+                 "Nada para subir.", e)
+        if not dry_run:
+            news.mark_used(items)  # no volver a ofrecerlas (no cuenta como subida)
+        return 0
     meta = youtube.build_metadata(script)
     (config.OUTPUT_DIR / f"short_{stamp}.json").write_text(json.dumps(
         {**{k: v for k, v in script.items() if k != "used_items"},
@@ -66,7 +75,8 @@ def run(dry_run: bool, hours: float | None, ignore_state: bool) -> int:
     log.info("== 5/5 Subida ==")
     video_id = youtube.upload(mp4, meta)
     # Solo si se subió bien: notas usadas + estilo (para no repetirlo)
-    news.mark_used(script["used_items"], video_id, style=style, script=script["script"])
+    news.mark_used(script["used_items"], video_id, style=style, script=script["script"],
+                   title=script["title"])
     log.info("Listo. Estado actualizado en state.json")
     return 0
 
