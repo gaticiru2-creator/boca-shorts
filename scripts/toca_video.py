@@ -12,9 +12,10 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-# Margen de 10 minutos: el cron corre en el minuto 23 y el pipeline tarda
-# unos minutos, así la subida siguiente no se corre una hora por segundos.
-MARGEN = timedelta(minutes=10)
+# Margen de 45 minutos: la revisión corre una vez por hora (minuto 23) y el
+# pipeline tarda unos minutos, así la subida siguiente no se atrasa una hora
+# entera por haber llegado unos minutos antes de cumplirse las 8 horas.
+MARGEN = timedelta(minutes=45)
 
 
 def ultima_subida(state):
