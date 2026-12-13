@@ -25,6 +25,10 @@ STYLE_SUFFIX = (
 )
 
 
+class QuotaExceeded(Exception):
+    """Se agotó la cuota gratis del día: no tiene sentido pedir más imágenes."""
+
+
 class ImageProvider:
     name = "base"
 
@@ -44,6 +48,10 @@ class CloudflareFluxProvider(ImageProvider):
         def call() -> bytes:
             r = requests.post(self.url, headers=self.headers, timeout=90,
                               json={"prompt": prompt[:2000], "steps": 6})
+            if r.status_code == 429 and ("4006" in r.text or "allocation" in r.text):
+                # Cuota diaria gratis agotada (se renueva a las 00:00 UTC).
+                raise QuotaExceeded("se agotó la cuota gratis diaria de Cloudflare "
+                                    "(se renueva a las 00:00 UTC)")
             if r.status_code in (400, 401, 403):
                 # Error de clave/permisos/prompt: reintentar no sirve.
                 raise PermissionError(f"Cloudflare {r.status_code}: {r.text[:300]}")
@@ -80,6 +88,10 @@ def generate_scene_images(scenes: list[dict], out_dir: Path, stem: str,
             provider.generate(scene["image_prompt"] + STYLE_SUFFIX, out)
             log.info("Imagen %d/%d lista: %s", n, len(scenes), scene["image_prompt"][:70])
             paths.append(out)
+        except QuotaExceeded as e:
+            log.warning("No se pudo generar la imagen %d: %s. No pido las demás.", n, e)
+            paths.extend([None] * (len(scenes) - len(paths)))
+            break
         except Exception as e:  # noqa: BLE001
             log.warning("No se pudo generar la imagen %d (uso el fondo animado): %s", n, e)
             paths.append(None)

@@ -60,6 +60,13 @@ def run(dry_run: bool, hours: float | None, ignore_state: bool) -> int:
     log.info("== 4/5 Imágenes y video ==")
     image_paths = images.generate_scene_images(script["scenes"], config.OUTPUT_DIR,
                                                f"short_{stamp}")
+    if script["scenes"] and not any(image_paths):
+        msg = ("No se pudo generar ninguna imagen IA (mirá los avisos de arriba: "
+               "puede ser la cuota diaria de Cloudflare o las claves CF_*).")
+        if config.REQUIRE_IMAGES and not dry_run:
+            raise PipelineError(msg + " No subo un video sin imágenes; "
+                                "se reintenta en la próxima ejecución.")
+        log.warning("%s Sigo con el fondo animado.", msg)
     mp4 = config.OUTPUT_DIR / f"short_{stamp}.mp4"
     video.render_video(script["title"], words, mp3, dur, mp4,
                        scenes=script["scenes"], image_paths=image_paths,

@@ -179,6 +179,10 @@ videos que te gusten.
    Creá estos 7 secrets, uno por uno, con el mismo valor que tenés en `.env`:
    `GEMINI_API_KEY`, `GROQ_API_KEY`, `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`,
    `CF_ACCOUNT_ID`, `CF_API_TOKEN` (estos dos últimos son opcionales: ver la Parte 0 de la guía).
+   Si con las claves cargadas no sale ninguna imagen (por ejemplo, porque se agotó la cuota
+   gratis diaria de Cloudflare, que se renueva a las 00:00 UTC), el bot **no sube** el video:
+   la ejecución queda en rojo y se reintenta después. Para subirlo igual, creá la variable
+   `REQUIRE_IMAGES` con el valor `false`.
 4. (Opcional) En la pestaña **Variables** de esa misma pantalla podés crear `YT_PRIVACY`
    (`private` para probar, `public` cuando tengas la auditoría), `GEMINI_MODEL`,
    `GROQ_MODEL` o `TTS_VOICE`. Si no las creás, se usan los valores por defecto

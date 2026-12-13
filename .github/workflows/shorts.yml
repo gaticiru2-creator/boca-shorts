@@ -95,6 +95,7 @@ jobs:
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GROQ_MODEL: ${{ vars.GROQ_MODEL }}
           TTS_VOICE: ${{ vars.TTS_VOICE }}
+          REQUIRE_IMAGES: ${{ vars.REQUIRE_IMAGES }}
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ] && [ "${{ inputs.programado }}" != "true" ]; then
             python -m src.main --dry-run

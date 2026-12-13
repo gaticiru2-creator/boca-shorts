@@ -45,6 +45,10 @@ GROQ_MODEL = env("GROQ_MODEL", "openai/gpt-oss-120b")
 CF_ACCOUNT_ID = env("CF_ACCOUNT_ID")
 CF_API_TOKEN = env("CF_API_TOKEN")
 CF_IMAGE_MODEL = env("CF_IMAGE_MODEL", "@cf/black-forest-labs/flux-1-schnell")
+# Si es "true" (por defecto), no se sube un video que no tenga NINGUNA imagen IA
+# (por ejemplo, porque se agotó la cuota gratis de Cloudflare): el job falla y
+# se reintenta a la hora siguiente. Poné "false" para subirlo igual con el fondo animado.
+REQUIRE_IMAGES = env("REQUIRE_IMAGES", "true").lower() not in ("false", "0", "no")
 
 # --- Voz ---
 TTS_VOICE = env("TTS_VOICE", "es-AR-TomasNeural")

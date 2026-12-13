@@ -261,6 +261,23 @@ def test_recent_history_from_old_state():
     print("OK: la memoria toma los videos de las últimas 72 h (también los de antes del cambio)")
 
 
+def test_image_quota_stops_early():
+    from pathlib import Path
+    from src import images
+
+    class NoQuota(images.ImageProvider):
+        calls = 0
+
+        def generate(self, prompt, out_path):
+            NoQuota.calls += 1
+            raise images.QuotaExceeded("cuota agotada (prueba)")
+
+    scenes = [{"image_prompt": f"scene {n}"} for n in range(5)]
+    paths = images.generate_scene_images(scenes, Path("."), "x", provider=NoQuota())
+    assert paths == [None] * 5 and NoQuota.calls == 1, (paths, NoQuota.calls)
+    print("OK: con la cuota de imágenes agotada deja de pedir y no reintenta")
+
+
 if __name__ == "__main__":
     setup_logging()
     assert isinstance(ProviderError("x"), Exception)
@@ -276,4 +293,5 @@ if __name__ == "__main__":
     test_skip_when_nothing_new()
     test_skip_not_allowed_without_history()
     test_recent_history_from_old_state()
+    test_image_quota_stops_early()
     print("\nTodas las pruebas de respaldo pasaron.")
