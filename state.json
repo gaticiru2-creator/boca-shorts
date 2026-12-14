@@ -200,6 +200,30 @@
       "title": "Ryan Giggs se suma a la despedida de Tevez en la bombonera",
       "ts": "2026-12-14T15:19:30.215035+00:00",
       "video": "QbdlnaFadFs"
+    },
+    {
+      "id": "https://www.ole.com.ar/futbol-internacional/conmebo-ranking-top-30-clubes-argentinos-influye-sorteos-libertadores-sudamericana-2027_0_MuVKNZ8TlA.html",
+      "title": "Conmebol actualizó el ranking de clubes: los argentinos que integran el Top 30 y cómo influye para la Copa Libertadores y la Sudamericana 2027",
+      "ts": "2026-12-14T22:53:47.904321+00:00",
+      "video": "HVHxMkGQ0fc"
+    },
+    {
+      "id": "https://www.infobae.com/deportes/2026/12/14/la-conmebol-actualizo-el-ranking-con-los-mejores-30-equipos-de-la-libertadores-como-quedaron-boca-y-river-tras-sus-titulos/",
+      "title": "La Conmebol actualizó el ranking con los mejores 30 equipos de la Libertadores: cómo quedaron Boca y River tras sus títulos",
+      "ts": "2026-12-14T22:53:47.904321+00:00",
+      "video": "HVHxMkGQ0fc"
+    },
+    {
+      "id": "https://www.infobae.com/deportes/2026/12/14/boca-juniors-negocia-en-simultaneo-por-dos-figuras-del-futbol-argentino-que-falta-para-que-sean-refuerzos/",
+      "title": "Boca Juniors negocia en simultáneo por dos figuras del fútbol argentino: qué falta para que sean refuerzos",
+      "ts": "2026-12-14T22:53:47.904321+00:00",
+      "video": "HVHxMkGQ0fc"
+    },
+    {
+      "id": "https://lanumero12.com.ar/boca-supero-river-ranking-conmebol-2027/",
+      "title": "Boca superó a River en el ranking que define los bombos de la Libertadores 2027",
+      "ts": "2026-12-14T22:53:47.904321+00:00",
+      "video": "HVHxMkGQ0fc"
     }
   ],
   "recent_styles": [
@@ -245,19 +269,15 @@
       "hook": "contraste",
       "opening": "Muchos hinchas miran el mercado esperando incorporaciones millonarias, pero la sorpresa para el mediocampo xeneize puede estar adentro de ca",
       "ts": "2026-12-14T15:19:30.215035+00:00"
+    },
+    {
+      "format": "debate",
+      "hook": "dato",
+      "opening": "Boca superó a River en el ranking de la Conmebol y quedó ubicado como el mejor equipo argentino del continente.",
+      "ts": "2026-12-14T22:53:47.904321+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-13T00:43:32.368144+00:00",
-      "video": "oZz8L1bP2Vo",
-      "title": "Insólito: el reglamento de AFA metió a Boca en una copa para 2028",
-      "script": "Parecía que las cuatro copas clasificadas para 2027 eran el límite, pero un insólito detalle del reglamento de la AFA metió a Boca en un torneo para 2028. Gracias a los títulos conseguidos en esta temporada por el equipo del Vasco Arruabarrena, el Xeneize ya tenía garantizada su participación en cuatro certámenes durante 2027. Sin embargo, las normativas del fútbol argentino sorprendieron con la confirmación de una nueva competencia más lejana todavía. Al mismo tiempo, el armado del plantel ya se puso en marcha: comenzaron las primeras charlas y sondeos, con dos futbolistas en carpeta para un puesto clave del once inicial. Para seguir el minuto a minuto de nuestro club, acordate de suscribirte.",
-      "topics": [
-        "Insólito: el reglamento de AFA clasificó a Boca a un trofeo de 2028",
-        "Los dos nombres en carpeta para un puesto clave en el 11 de Arruabarrena"
-      ]
-    },
     {
       "ts": "2026-12-13T06:46:48.927890+00:00",
       "video": "ngOrlvSKaJs",
@@ -312,6 +332,18 @@
         "Boca hoy: los posibles rivales para la Libertadores, qué pasará con Saralegui y los objetivos para este mercado",
         "Saralegui, nombre clave en este mercado de Boca: se queda o se va como parte de pago",
         "Ryan Giggs se suma a la despedida de Tevez en la bombonera"
+      ]
+    },
+    {
+      "ts": "2026-12-14T22:53:47.904321+00:00",
+      "video": "HVHxMkGQ0fc",
+      "title": "Boca pasó a River en Conmebol y va por su primer refuerzo",
+      "script": "Boca superó a River en el ranking de la Conmebol y quedó ubicado como el mejor equipo argentino del continente. En la última actualización del escalafón sudamericano, el Xeneize escaló al tercer puesto, detrás de Palmeiras y Flamengo, desplazando al clásico rival a la cuarta posición para definir los cabezas de serie del sorteo copero. A su vez, el mercado no frena: por pedido de Rodolfo Arruabarrena, el club ya presentó una oferta formal para sumar al defensor Francisco Álvarez de Argentinos Juniors, mientras también negocia por el volante Matías Galarza de Talleres de Córdoba. Con la defensa actual, ¿te parece que Francisco Álvarez es el refuerzo justo para buscar la séptima o irías por otro puesto? Dejá tu opinión abajo y suscribite a este espacio azul y oro.",
+      "topics": [
+        "Conmebol actualizó el ranking de clubes: los argentinos que integran el Top 30 y cómo influye para la Copa Libertadores y la Sudamericana 2027",
+        "La Conmebol actualizó el ranking con los mejores 30 equipos de la Libertadores: cómo quedaron Boca y River tras sus títulos",
+        "Boca Juniors negocia en simultáneo por dos figuras del fútbol argentino: qué falta para que sean refuerzos",
+        "Boca superó a River en el ranking que define los bombos de la Libertadores 2027"
       ]
     }
   ]
