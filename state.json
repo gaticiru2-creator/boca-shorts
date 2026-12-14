@@ -164,6 +164,24 @@
       "title": "De las posibles ventas millonarias a la limpieza del plantel: el mercado que se le viene a Boca",
       "ts": "2026-12-13T22:50:38.834959+00:00",
       "video": "ucBsPq-ijpo"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/agenda-boca-libertadores-2026-fechas-tenes-saber_0_oVeHChOoHp.html",
+      "title": "La agenda de Boca en la Libertadores 2027: las fechas que tenés que saber",
+      "ts": "2026-12-14T07:06:08.099400+00:00",
+      "video": "F_7wOV6tg-M"
+    },
+    {
+      "id": "https://www.ole.com.ar/futbol-internacional/mls/major-league-soccer-final-mls-cup-new-england-vs-vancouver-whitecaps-ex-boca-andres-cubas-luca-langoni_0_TzTQwcNe3h.html",
+      "title": "Los dos ex Boca que siguen en carrera por conquistar la MLS 2026",
+      "ts": "2026-12-14T07:06:08.099400+00:00",
+      "video": "F_7wOV6tg-M"
+    },
+    {
+      "id": "https://bolavip.com/ar/boca/boca-hoy-homenaje-a-arruabarrena-inminente-venta-de-weigandt-max-verstappen-y-mas",
+      "title": "Boca hoy: homenaje a Arruabarrena, inminente venta de Weigandt, Max Verstappen y más",
+      "ts": "2026-12-14T07:06:08.099400+00:00",
+      "video": "F_7wOV6tg-M"
     }
   ],
   "recent_styles": [
@@ -197,6 +215,12 @@
       "hook": "pregunta",
       "opening": "¿Te imaginás cómo se prepara Boca para encarar la próxima Copa Libertadores tras un año lleno de vueltas olímpicas?",
       "ts": "2026-12-13T22:50:38.834959+00:00"
+    },
+    {
+      "format": "tres_cosas",
+      "hook": "numero",
+      "opening": "17 de diciembre es la fecha fijada para poner en marcha el sueño internacional de Boca, y hay tres cosas importantes que tenés que saber hoy",
+      "ts": "2026-12-14T07:06:08.099400+00:00"
     }
   ],
   "recent_videos": [
@@ -242,6 +266,17 @@
         "Bareiro y su mensaje para cerrar el 2026 con la gente de Boca: \"Fue un año...\"",
         "El contraste de Boca en los mata-mata: del caos en 2025 al tremendo porcentaje de triunfos con el Vasco",
         "De las posibles ventas millonarias a la limpieza del plantel: el mercado que se le viene a Boca"
+      ]
+    },
+    {
+      "ts": "2026-12-14T07:06:08.099400+00:00",
+      "video": "F_7wOV6tg-M",
+      "title": "3 cosas de Boca: Libertadores 2027, ex en la MLS y Weigandt",
+      "script": "17 de diciembre es la fecha fijada para poner en marcha el sueño internacional de Boca, y hay tres cosas importantes que tenés que saber hoy. Primero, ese día se sortearán las fases iniciales de la Copa Libertadores 2027, empezando a delinear el camino continental del equipo. Segundo, dos futbolistas con pasado xeneize disputarán la final de la MLS: Andrés Cubas avanzó con Vancouver Whitecaps y Luca Langoni hizo lo propio con New England Revolution. Y tercero, Marcelo Weigandt se encamina a cerrar su ciclo en la institución, ya que Liga de Quito negocia la adquisición de su pase definitivo tras su cesión. Para bancar la información del único grande, dale me gusta y suscribite.",
+      "topics": [
+        "La agenda de Boca en la Libertadores 2027: las fechas que tenés que saber",
+        "Los dos ex Boca que siguen en carrera por conquistar la MLS 2026",
+        "Boca hoy: homenaje a Arruabarrena, inminente venta de Weigandt, Max Verstappen y más"
       ]
     }
   ]
