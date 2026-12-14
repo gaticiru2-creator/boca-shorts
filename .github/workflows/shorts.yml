@@ -22,7 +22,7 @@ on:
       dry_run:
         description: "Dry-run (genera el video pero NO lo sube)"
         type: boolean
-        default: true
+        default: false
       programado:
         description: "Disparo automático externo (cron-job.org): respeta las 8 horas y sube"
         type: boolean
