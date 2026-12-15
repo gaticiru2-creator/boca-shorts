@@ -242,15 +242,21 @@
       "title": "Boca superó a River y ahora cuenta con el plantel más valioso del fútbol argentino",
       "ts": "2026-12-15T09:13:20.135242+00:00",
       "video": "SBMclXDQiS8"
+    },
+    {
+      "id": "https://planetabj.com/noticias/el-peor-grupo-que-le-podria-tocar-a-boca-en-la-copa-libertadores-2027-aOHm87U8k7SS/",
+      "title": "El peor grupo que le podría tocar a Boca en la Copa Libertadores 2027",
+      "ts": "2026-12-15T17:09:07.328802+00:00",
+      "video": "9M4eti6_tP4"
+    },
+    {
+      "id": "https://planetabj.com/noticias/rodolfo-arruabarrena-quiere-si-o-si-en-boca-a-tiago-palacios-para-2027-ayQMS7u00tf1/",
+      "title": "Rodolfo Arruabarrena quiere sí o sí en Boca a Tiago Palacios para 2027",
+      "ts": "2026-12-15T17:09:07.328802+00:00",
+      "video": "9M4eti6_tP4"
     }
   ],
   "recent_styles": [
-    {
-      "format": "a_fondo",
-      "hook": "contraste",
-      "opening": "Parecía que las cuatro copas clasificadas para 2027 eran el límite, pero un insólito detalle del reglamento de la AFA metió a Boca en un tor",
-      "ts": "2026-12-13T00:43:32.368144+00:00"
-    },
     {
       "format": "a_fondo",
       "hook": "dato",
@@ -293,20 +299,15 @@
       "hook": "pregunta",
       "opening": "¿Tenés idea de las tres novedades de Boca que están dando que hablar en plenas vacaciones?",
       "ts": "2026-12-15T09:13:20.135242+00:00"
+    },
+    {
+      "format": "a_fondo",
+      "hook": "atencion",
+      "opening": "¡Atención, Xeneizes!",
+      "ts": "2026-12-15T17:09:07.328802+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-13T13:36:48.382094+00:00",
-      "video": "9_asxkDhSPA",
-      "title": "Arruabarrena mira a la Reserva y se arma la despedida de Tevez",
-      "script": "Si estuviste desconectado en las últimas horas, te perdiste novedades muy importantes en el mundo Boca. El técnico Rodolfo Arruabarrena tiene la mirada puesta en las inferiores y sigue de cerca a dos figuras de la Reserva para llevarlas a la próxima pretemporada. A su vez, un arquero juvenil de la categoría asoma con chances de pelear el puesto mano a mano con Leandro Brey. Por otro lado, la fiesta de despedida de Carlos Tevez sumó presencias de lujo: Sebastián Battaglia y Óscar Córdoba confirmaron que van a participar del homenaje. Pensando en el armado del plantel, ¿vos qué opinás? ¿Arruabarrena tiene que darle rodaje a los pibes o Boca debe salir al mercado por figuras consagradas? Dejá tu respuesta en los comentarios y animate a suscribirte para acompañar al club día a día.",
-      "topics": [
-        "Quién es el arquero de la Reserva de Boca que peleará el puesto con Brey",
-        "Las dos figuras de la Reserva que Arruabarrena mira para la pretemporada de Boca",
-        "Sebastián Battaglia y Óscar Córdoba confirmaron su presencia en la despedida de Carlos Tevez"
-      ]
-    },
     {
       "ts": "2026-12-13T22:50:38.834959+00:00",
       "video": "ucBsPq-ijpo",
@@ -361,6 +362,16 @@
         "Paredes y Merentiel, de compinches en Boca a vacacionar juntos en Miami",
         "El premio internacional por el que Boca competirá con River y las grandes potencias de Europa",
         "Boca superó a River y ahora cuenta con el plantel más valioso del fútbol argentino"
+      ]
+    },
+    {
+      "ts": "2026-12-15T17:09:07.328802+00:00",
+      "video": "9M4eti6_tP4",
+      "title": "Arruabarrena persigue a Tiago Palacios para 2027",
+      "script": "¡Atención, Xeneizes! Arruabarrena tiene la mira puesta en un delantero que podría reforzar al equipo. Según versiones, el técnico quiere sí o sí a Tiago Palacios, extremo derecho que juega en Estudiantes de La Plata, para que llegue en enero y se incorpore al plantel. Se habla de que el club ya habría puesto el nombre en la lista de prioridades y que la directiva está evaluando la oferta. Por otro lado, Planeta Boca advierte que el peor grupo que podría tocar al Xeneize en la Libertadores 2027 incluiría a los equipos del bombo 2, salvo Rosario Central, lo que complicaría la fase de grupos. Si te gustó la info, no te pierdas los próximos boletines, suscribite y seguí la pasión azul y oro.",
+      "topics": [
+        "El peor grupo que le podría tocar a Boca en la Copa Libertadores 2027",
+        "Rodolfo Arruabarrena quiere sí o sí en Boca a Tiago Palacios para 2027"
       ]
     }
   ]
