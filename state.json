@@ -224,15 +224,27 @@
       "title": "Boca superó a River en el ranking que define los bombos de la Libertadores 2027",
       "ts": "2026-12-14T22:53:47.904321+00:00",
       "video": "HVHxMkGQ0fc"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/paredes-merentiel-compinches-boca-vacaciones-juntos-miami_0_iV2UGcwiY4.html",
+      "title": "Paredes y Merentiel, de compinches en Boca a vacacionar juntos en Miami",
+      "ts": "2026-12-15T09:13:20.135242+00:00",
+      "video": "SBMclXDQiS8"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/boca-river-globesoccerawards-realmadrid-superclasico-barcelona-penarol-flamengo-dubai-manchesterunited-bayernmunich-liverpool-juventus-votopopular-atlantisthepalm_0_uYxaMbf9sT.html",
+      "title": "El premio internacional por el que Boca competirá con River y las grandes potencias de Europa",
+      "ts": "2026-12-15T09:13:20.135242+00:00",
+      "video": "SBMclXDQiS8"
+    },
+    {
+      "id": "https://bolavip.com/ar/boca/boca-supero-a-river-y-ahora-cuenta-con-el-plantel-mas-valioso-del-futbol-argentino",
+      "title": "Boca superó a River y ahora cuenta con el plantel más valioso del fútbol argentino",
+      "ts": "2026-12-15T09:13:20.135242+00:00",
+      "video": "SBMclXDQiS8"
     }
   ],
   "recent_styles": [
-    {
-      "format": "resumen",
-      "hook": "pregunta",
-      "opening": "¿Te enteraste de las noticias que sacudieron al mundo azul y oro en estas últimas horas?",
-      "ts": "2026-12-12T11:48:12.319188+00:00"
-    },
     {
       "format": "a_fondo",
       "hook": "contraste",
@@ -275,21 +287,15 @@
       "hook": "dato",
       "opening": "Boca superó a River en el ranking de la Conmebol y quedó ubicado como el mejor equipo argentino del continente.",
       "ts": "2026-12-14T22:53:47.904321+00:00"
+    },
+    {
+      "format": "tres_cosas",
+      "hook": "pregunta",
+      "opening": "¿Tenés idea de las tres novedades de Boca que están dando que hablar en plenas vacaciones?",
+      "ts": "2026-12-15T09:13:20.135242+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-13T06:46:48.927890+00:00",
-      "video": "ngOrlvSKaJs",
-      "title": "¿Se va Merentiel? El futuro del delantero xeneize en la cuerda floja",
-      "script": "El futuro de Miguel Merentiel en Boca está más incierto que nunca. El club ha dejado clara su postura: la situación del delantero podría redefinir su carrera a partir de 2027. Según declaraciones del dirigente, Boca no puede garantizarle continuidad y contempla la posibilidad de que se marche. Además, la dirección ha señalado que no tiene intención de mejorar su vínculo contractual y que escuchará ofertas para venderlo. El reclamo del representante del jugador se mantiene sin respuesta, manteniendo la incertidumbre sobre si el nueve seguirá vistiendo la camiseta xeneize o buscará otro destino. Para la afición, la duda sobre su continuidad genera preguntas sobre la delantera que Boca necesita reforzar. No te pierdas los próximos informes, suscribite al canal.",
-      "topics": [
-        "Miguel Merentiel y su futuro en Boca: la postura del club que podría cambiar su carrera en 2027",
-        "Sosa sostuvo que Boca no puede garantizar el futuro de Merentiel y podría irse del club",
-        "Boca Juniors no piensa mejorar el vínculo de Merentiel y escuchará ofertas para venderlo"
-      ],
-      "manual": true
-    },
     {
       "ts": "2026-12-13T13:36:48.382094+00:00",
       "video": "9_asxkDhSPA",
@@ -344,6 +350,17 @@
         "La Conmebol actualizó el ranking con los mejores 30 equipos de la Libertadores: cómo quedaron Boca y River tras sus títulos",
         "Boca Juniors negocia en simultáneo por dos figuras del fútbol argentino: qué falta para que sean refuerzos",
         "Boca superó a River en el ranking que define los bombos de la Libertadores 2027"
+      ]
+    },
+    {
+      "ts": "2026-12-15T09:13:20.135242+00:00",
+      "video": "SBMclXDQiS8",
+      "title": "Plantel millonario, premio mundial y vacaciones en Miami",
+      "script": "¿Tenés idea de las tres novedades de Boca que están dando que hablar en plenas vacaciones? Primero, según el sitio Transfermarkt, el Xeneize ahora tiene el plantel más cotizado del país: superó los ciento cuarenta y nueve millones de euros y dejó atrás a River. Segundo, el club quedó nominado en los Globe Soccer Awards dos mil veintiséis al premio Fans Historic Club Award, donde compite contra gigantes de Europa por la historia y la pasión de su gente. Y tercero, la gran química del grupo se refleja afuera de la cancha: Leandro Paredes y Miguel Merentiel se fueron juntos de vacaciones a Miami para descansar tras la obtención del tricampeonato. Si querés estar al día con el Xeneize, unite a la comunidad y suscribite.",
+      "topics": [
+        "Paredes y Merentiel, de compinches en Boca a vacacionar juntos en Miami",
+        "El premio internacional por el que Boca competirá con River y las grandes potencias de Europa",
+        "Boca superó a River y ahora cuenta con el plantel más valioso del fútbol argentino"
       ]
     }
   ]
