@@ -284,15 +284,27 @@
       "title": "“No hay elecciones”: la picante frase con la que Riquelme abandonó un móvil de TV",
       "ts": "2026-12-16T09:05:31.241997+00:00",
       "video": "tM-UCHK_p4M"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/cristianmedina-juanromanriquelme-vascoarruabarrena-boca-estudiantes-botafogo-fostergillett_0_qpNUnB1v6Z.html",
+      "title": "La vuelta de Cristian Medina a Boca: el pedido del Vasco y qué chances hay",
+      "ts": "2026-12-16T17:06:45.253787+00:00",
+      "video": "zXuDonTm_Z0"
+    },
+    {
+      "id": "https://www.ole.com.ar/futbol-femenino/racing-boca-definen-trofeo-de-campeonas-cuando-juega-como-conseguir-entradas_0_of2GAnbFgb.html",
+      "title": "Racing y Boca definen el Trofeo de Campeonas: cuándo se juega, cómo ver y dónde comprar las entradas",
+      "ts": "2026-12-16T17:06:45.253787+00:00",
+      "video": "zXuDonTm_Z0"
+    },
+    {
+      "id": "https://planetabj.com/noticias/argentinos-quiere-a-figal-y-blondel-por-que-no-seran-parte-de-pago-por-alvarez-ahaMm8i8vgr4/",
+      "title": "Argentinos quiere a Figal y Blondel: por qué no serán parte de pago por Álvarez",
+      "ts": "2026-12-16T17:06:45.253787+00:00",
+      "video": "zXuDonTm_Z0"
     }
   ],
   "recent_styles": [
-    {
-      "format": "resumen",
-      "hook": "pregunta",
-      "opening": "¿Te imaginás cómo se prepara Boca para encarar la próxima Copa Libertadores tras un año lleno de vueltas olímpicas?",
-      "ts": "2026-12-13T22:50:38.834959+00:00"
-    },
     {
       "format": "tres_cosas",
       "hook": "numero",
@@ -334,20 +346,15 @@
       "hook": "dato",
       "opening": "Lionel Messi estará en la Bombonera este domingo veinte de diciembre para la gran despedida de Carlos Tevez.",
       "ts": "2026-12-16T09:05:31.241997+00:00"
+    },
+    {
+      "format": "resumen",
+      "hook": "contraste",
+      "opening": "Parecía una salida sin retorno, pero tras descender con Botafogo, Cristian Medina tiene chances de volver a Boca por pedido expreso de Rodol",
+      "ts": "2026-12-16T17:06:45.253787+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-14T15:19:30.215035+00:00",
-      "video": "QbdlnaFadFs",
-      "title": "El regreso que define el mediocampo de Boca para 2027",
-      "script": "Muchos hinchas miran el mercado esperando incorporaciones millonarias, pero la sorpresa para el mediocampo xeneize puede estar adentro de casa. Jabes Saralegui terminó su cesión de dieciocho meses en Tigre, donde sumó un protagonismo notable: jugó sesenta y ocho partidos, metió cuatro goles y dio diez asistencias. Con veintitrés años, el volante es uno de los pocos que regresa de un préstamo y quedará bajo la lupa de Rodolfo Arruabarrena. El Vasco lo evalúa para encarar el dos mil veintisiete, ya que puede desempeñarse como interno derecho, abierto o más adelantado, aunque también existe la posibilidad de que entre como parte de pago por otro pase. En paralelo, el galés Ryan Giggs confirmó su presencia para la despedida de Carlos Tevez. Para no quedarte afuera de lo último del club, sumate y suscribite.",
-      "topics": [
-        "Boca hoy: los posibles rivales para la Libertadores, qué pasará con Saralegui y los objetivos para este mercado",
-        "Saralegui, nombre clave en este mercado de Boca: se queda o se va como parte de pago",
-        "Ryan Giggs se suma a la despedida de Tevez en la bombonera"
-      ]
-    },
     {
       "ts": "2026-12-14T22:53:47.904321+00:00",
       "video": "HVHxMkGQ0fc",
@@ -400,6 +407,17 @@
         "Día, hora, invitados y TV de la despedida de Carlos Tevez",
         "Las confesiones de Benedetto: de la brutal frase sobre el gol de River “sacando del medio” a los detalles de su pelea con Zambrano",
         "“No hay elecciones”: la picante frase con la que Riquelme abandonó un móvil de TV"
+      ]
+    },
+    {
+      "ts": "2026-12-16T17:06:45.253787+00:00",
+      "video": "zXuDonTm_Z0",
+      "title": "El pedido del Vasco por Medina y final clave en el femenino",
+      "script": "Parecía una salida sin retorno, pero tras descender con Botafogo, Cristian Medina tiene chances de volver a Boca por pedido expreso de Rodolfo Arruabarrena. El volante debe resolver su futuro y el Vasco lo pretende como refuerzo para el plantel xeneize de cara al próximo año. Al mismo tiempo, Argentinos Juniors tiene en la mira a Nicolás Figal y Lucas Blondel, dos defensores que no serán tenidos en cuenta por el cuerpo técnico. Por otro lado, en el fútbol femenino se viene una definición clave: este sábado Boca enfrenta a Racing en Quilmes por el Trofeo de Campeonas, con el boleto a la Copa Libertadores en juego. Para acompañar al club todos los días, sumate a la comunidad y suscribite.",
+      "topics": [
+        "La vuelta de Cristian Medina a Boca: el pedido del Vasco y qué chances hay",
+        "Racing y Boca definen el Trofeo de Campeonas: cuándo se juega, cómo ver y dónde comprar las entradas",
+        "Argentinos quiere a Figal y Blondel: por qué no serán parte de pago por Álvarez"
       ]
     }
   ]
