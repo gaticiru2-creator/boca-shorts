@@ -254,16 +254,21 @@
       "title": "Rodolfo Arruabarrena quiere sí o sí en Boca a Tiago Palacios para 2027",
       "ts": "2026-12-15T17:09:07.328802+00:00",
       "video": "9M4eti6_tP4"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/riquelme-paredes-merentiel-villa_0_c8nVlSlYYg.html",
+      "title": "El uno por uno de Riquelme y los campeones de Boca: de \"Paredes no se vende\" a \"Merentiel tiene contrato...\"",
+      "ts": "2026-12-16T01:05:48.839071+00:00",
+      "video": "85Zj9ADOdt0"
+    },
+    {
+      "id": "https://www.ole.com.ar/futbol-primera/enner-valencia-deseo-jugar-gonzalo-plata-boca-declaraciones_0_QvpO7YQ7E3.html",
+      "title": "Valencia y el deseo de jugar con Plata en Boca: \"Ojalá que se dé\"",
+      "ts": "2026-12-16T01:05:48.839071+00:00",
+      "video": "85Zj9ADOdt0"
     }
   ],
   "recent_styles": [
-    {
-      "format": "a_fondo",
-      "hook": "dato",
-      "opening": "El futuro de Miguel Merentiel en Boca está más incierto que nunca.",
-      "ts": "2026-12-13T06:46:48.927890+00:00",
-      "manual": true
-    },
     {
       "format": "debate",
       "hook": "si_te_perdiste",
@@ -305,20 +310,15 @@
       "hook": "atencion",
       "opening": "¡Atención, Xeneizes!",
       "ts": "2026-12-15T17:09:07.328802+00:00"
+    },
+    {
+      "format": "debate",
+      "hook": "si_te_perdiste",
+      "opening": "Si estuviste desconectado en las últimas horas, te perdiste dos noticias bien fuertes que sacudieron la actualidad de Boca.",
+      "ts": "2026-12-16T01:05:48.839071+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-13T22:50:38.834959+00:00",
-      "video": "ucBsPq-ijpo",
-      "title": "El mercado de Boca para 2027 y el gran balance del año",
-      "script": "¿Te imaginás cómo se prepara Boca para encarar la próxima Copa Libertadores tras un año lleno de vueltas olímpicas? Juan Román Riquelme y Rodolfo Arruabarrena ya trazaron los lineamientos para 2027. La prioridad es sostener la base del plantel tricampeón y sumar jerarquía, mientras evalúan posibles ventas millonarias y una depuración de nombres. Este proyecto se apoya en un ciclo demoledor: el Vasco revirtió por completo el flojo paso de 2025 y cerró un 2026 con una efectividad inédita en los partidos de eliminación directa. Además, Adam Bareiro compartió un balance de su primera temporada, marcada por tres conquistas, una prolongada recuperación y aquel festejo en la final de Copa Argentina. Si querés mantenerte siempre informado de toda la actualidad xeneize, sumate a la comunidad y suscribite.",
-      "topics": [
-        "Bareiro y su mensaje para cerrar el 2026 con la gente de Boca: \"Fue un año...\"",
-        "El contraste de Boca en los mata-mata: del caos en 2025 al tremendo porcentaje de triunfos con el Vasco",
-        "De las posibles ventas millonarias a la limpieza del plantel: el mercado que se le viene a Boca"
-      ]
-    },
     {
       "ts": "2026-12-14T07:06:08.099400+00:00",
       "video": "F_7wOV6tg-M",
@@ -372,6 +372,16 @@
       "topics": [
         "El peor grupo que le podría tocar a Boca en la Copa Libertadores 2027",
         "Rodolfo Arruabarrena quiere sí o sí en Boca a Tiago Palacios para 2027"
+      ]
+    },
+    {
+      "ts": "2026-12-16T01:05:48.839071+00:00",
+      "video": "85Zj9ADOdt0",
+      "title": "Riquelme blindó a Paredes y Valencia pidió un refuerzo bomba",
+      "script": "Si estuviste desconectado en las últimas horas, te perdiste dos noticias bien fuertes que sacudieron la actualidad de Boca. Primero, Juan Román Riquelme habló sobre las figuras del plantel y fue contundente: avisó que Leandro Paredes no se vende ante ninguna oferta que pueda llegar desde el exterior. En paralelo, el delantero Enner Valencia reconoció su deseo de compartir vestuario con su compatriota Gonzalo Plata, atacante de Flamengo que suena como posible refuerzo para el próximo año. Con la Copa Libertadores como gran obsesión, ¿vos qué opinás: blindarías a los referentes cueste lo que cueste o harías el esfuerzo económico por sumar a Plata? Dejá tu postura abajo en los comentarios y suscribite para seguir bancando esta locura xeneize.",
+      "topics": [
+        "El uno por uno de Riquelme y los campeones de Boca: de \"Paredes no se vende\" a \"Merentiel tiene contrato...\"",
+        "Valencia y el deseo de jugar con Plata en Boca: \"Ojalá que se dé\""
       ]
     }
   ]
