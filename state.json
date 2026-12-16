@@ -266,15 +266,27 @@
       "title": "Valencia y el deseo de jugar con Plata en Boca: \"Ojalá que se dé\"",
       "ts": "2026-12-16T01:05:48.839071+00:00",
       "video": "85Zj9ADOdt0"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/dia-hora-tv-despedida-tevez-bombonera_0_RfBB3GEr9z.html",
+      "title": "Día, hora, invitados y TV de la despedida de Carlos Tevez",
+      "ts": "2026-12-16T09:05:31.241997+00:00",
+      "video": "tM-UCHK_p4M"
+    },
+    {
+      "id": "https://www.infobae.com/deportes/2026/12/15/las-confesiones-de-benedetto-de-la-brutal-frase-sobre-el-gol-de-river-sacando-del-medio-a-los-detalles-de-su-pelea-con-zambrano/",
+      "title": "Las confesiones de Benedetto: de la brutal frase sobre el gol de River “sacando del medio” a los detalles de su pelea con Zambrano",
+      "ts": "2026-12-16T09:05:31.241997+00:00",
+      "video": "tM-UCHK_p4M"
+    },
+    {
+      "id": "https://lanumero12.com.ar/no-hay-elecciones-riquelme-reeleccion-boca/",
+      "title": "“No hay elecciones”: la picante frase con la que Riquelme abandonó un móvil de TV",
+      "ts": "2026-12-16T09:05:31.241997+00:00",
+      "video": "tM-UCHK_p4M"
     }
   ],
   "recent_styles": [
-    {
-      "format": "debate",
-      "hook": "si_te_perdiste",
-      "opening": "Si estuviste desconectado en las últimas horas, te perdiste novedades muy importantes en el mundo Boca.",
-      "ts": "2026-12-13T13:36:48.382094+00:00"
-    },
     {
       "format": "resumen",
       "hook": "pregunta",
@@ -316,20 +328,15 @@
       "hook": "si_te_perdiste",
       "opening": "Si estuviste desconectado en las últimas horas, te perdiste dos noticias bien fuertes que sacudieron la actualidad de Boca.",
       "ts": "2026-12-16T01:05:48.839071+00:00"
+    },
+    {
+      "format": "ultimo_momento",
+      "hook": "dato",
+      "opening": "Lionel Messi estará en la Bombonera este domingo veinte de diciembre para la gran despedida de Carlos Tevez.",
+      "ts": "2026-12-16T09:05:31.241997+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-14T07:06:08.099400+00:00",
-      "video": "F_7wOV6tg-M",
-      "title": "3 cosas de Boca: Libertadores 2027, ex en la MLS y Weigandt",
-      "script": "17 de diciembre es la fecha fijada para poner en marcha el sueño internacional de Boca, y hay tres cosas importantes que tenés que saber hoy. Primero, ese día se sortearán las fases iniciales de la Copa Libertadores 2027, empezando a delinear el camino continental del equipo. Segundo, dos futbolistas con pasado xeneize disputarán la final de la MLS: Andrés Cubas avanzó con Vancouver Whitecaps y Luca Langoni hizo lo propio con New England Revolution. Y tercero, Marcelo Weigandt se encamina a cerrar su ciclo en la institución, ya que Liga de Quito negocia la adquisición de su pase definitivo tras su cesión. Para bancar la información del único grande, dale me gusta y suscribite.",
-      "topics": [
-        "La agenda de Boca en la Libertadores 2027: las fechas que tenés que saber",
-        "Los dos ex Boca que siguen en carrera por conquistar la MLS 2026",
-        "Boca hoy: homenaje a Arruabarrena, inminente venta de Weigandt, Max Verstappen y más"
-      ]
-    },
     {
       "ts": "2026-12-14T15:19:30.215035+00:00",
       "video": "QbdlnaFadFs",
@@ -382,6 +389,17 @@
       "topics": [
         "El uno por uno de Riquelme y los campeones de Boca: de \"Paredes no se vende\" a \"Merentiel tiene contrato...\"",
         "Valencia y el deseo de jugar con Plata en Boca: \"Ojalá que se dé\""
+      ]
+    },
+    {
+      "ts": "2026-12-16T09:05:31.241997+00:00",
+      "video": "tM-UCHK_p4M",
+      "title": "Messi en la despedida de Tevez y la frase picante de Román",
+      "script": "Lionel Messi estará en la Bombonera este domingo veinte de diciembre para la gran despedida de Carlos Tevez. Todo el show arrancará a las dieciocho y cuarenta y cinco, con apertura de puertas cuatro horas antes y televisación oficial por ESPN y Disney Premium, reuniendo a Carlitos junto a Juan Román Riquelme. En paralelo, el propio Riquelme habló sobre su continuidad hacia dos mil veintisiete y remarcó que estará en el club hasta que el hincha quiera, señalando que si otro club ganara tres títulos dirían que no hay elecciones. Por último, Darío Benedetto recordó la final de dos mil dieciocho y admitió que se durmieron en el recordado gol sacando del medio. Sumate para acompañar el día a día xeneize y suscribite.",
+      "topics": [
+        "Día, hora, invitados y TV de la despedida de Carlos Tevez",
+        "Las confesiones de Benedetto: de la brutal frase sobre el gol de River “sacando del medio” a los detalles de su pelea con Zambrano",
+        "“No hay elecciones”: la picante frase con la que Riquelme abandonó un móvil de TV"
       ]
     }
   ]
