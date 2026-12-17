@@ -326,15 +326,21 @@
       "title": "Ayrton Costa fue operado: de qué y cuándo podrá volver a entrenar",
       "ts": "2026-12-17T01:01:32.689093+00:00",
       "video": "wa9jW4hgJDI"
+    },
+    {
+      "id": "https://www.ole.com.ar/futbol-internacional/libertadores/copa-libertadores-2027-clasificados-bombos_0_Go3NC5uary.html",
+      "title": "Acá están, estos son... Los 47 clasificados a la Libertadores con River y Boca en el bombo 1",
+      "ts": "2026-12-17T09:10:30.367133+00:00",
+      "video": "AilajRh1CSM"
+    },
+    {
+      "id": "https://www.infobae.com/deportes/2026/12/17/fue-multicampeon-en-boca-juniors-jugo-un-mundial-y-regresa-al-futbol-argentino-como-agente-libre/",
+      "title": "Fue multicampeón en Boca Juniors, jugó un Mundial y regresa al fútbol argentino como agente libre",
+      "ts": "2026-12-17T09:10:30.367133+00:00",
+      "video": "AilajRh1CSM"
     }
   ],
   "recent_styles": [
-    {
-      "format": "a_fondo",
-      "hook": "contraste",
-      "opening": "Muchos hinchas miran el mercado esperando incorporaciones millonarias, pero la sorpresa para el mediocampo xeneize puede estar adentro de ca",
-      "ts": "2026-12-14T15:19:30.215035+00:00"
-    },
     {
       "format": "debate",
       "hook": "dato",
@@ -376,20 +382,15 @@
       "hook": "numero",
       "opening": "Treinta y seis años tiene Darío Benedetto y encabeza las tres noticias que tenés que saber de Boca.",
       "ts": "2026-12-17T01:01:32.689093+00:00"
+    },
+    {
+      "format": "a_fondo",
+      "hook": "si_te_perdiste",
+      "opening": "Te descuidaste un segundo y ya quedó totalmente definido el panorama internacional de Boca para dos mil veintisiete.",
+      "ts": "2026-12-17T09:10:30.367133+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-15T09:13:20.135242+00:00",
-      "video": "SBMclXDQiS8",
-      "title": "Plantel millonario, premio mundial y vacaciones en Miami",
-      "script": "¿Tenés idea de las tres novedades de Boca que están dando que hablar en plenas vacaciones? Primero, según el sitio Transfermarkt, el Xeneize ahora tiene el plantel más cotizado del país: superó los ciento cuarenta y nueve millones de euros y dejó atrás a River. Segundo, el club quedó nominado en los Globe Soccer Awards dos mil veintiséis al premio Fans Historic Club Award, donde compite contra gigantes de Europa por la historia y la pasión de su gente. Y tercero, la gran química del grupo se refleja afuera de la cancha: Leandro Paredes y Miguel Merentiel se fueron juntos de vacaciones a Miami para descansar tras la obtención del tricampeonato. Si querés estar al día con el Xeneize, unite a la comunidad y suscribite.",
-      "topics": [
-        "Paredes y Merentiel, de compinches en Boca a vacacionar juntos en Miami",
-        "El premio internacional por el que Boca competirá con River y las grandes potencias de Europa",
-        "Boca superó a River y ahora cuenta con el plantel más valioso del fútbol argentino"
-      ]
-    },
     {
       "ts": "2026-12-15T17:09:07.328802+00:00",
       "video": "9M4eti6_tP4",
@@ -442,6 +443,16 @@
         "Arruabarrena se metió en la polémica entre Boca y River por el valor de los títulos: “Los premios por la Sudamericana son mejores”",
         "Darío Benedetto reveló que habló con Riquelme para volver y retirarse en Boca",
         "Ayrton Costa fue operado: de qué y cuándo podrá volver a entrenar"
+      ]
+    },
+    {
+      "ts": "2026-12-17T09:10:30.367133+00:00",
+      "video": "AilajRh1CSM",
+      "title": "Boca en el bombo 1: definida la Copa Libertadores 2027",
+      "script": "Te descuidaste un segundo y ya quedó totalmente definido el panorama internacional de Boca para dos mil veintisiete. Con la clasificación de América de Cali en Colombia, se completaron los cuarenta y siete equipos de la próxima Copa Libertadores. El Xeneize tiene su lugar asegurado directamente en la fase de grupos y formará parte del bombo uno en el sorteo continental. En esa misma instancia también competirán River, Belgrano, Rosario Central, Platense y Argentinos Juniors, mientras que Independiente Rivadavia jugará las fases preliminares que se sortean este jueves en Luque, Paraguay. Por otro lado, un viejo conocido vuelve al fútbol argentino: Cristian Pavón acordó de palabra su llegada a Talleres en condición de libre tras salir de Gremio. Sumate a la mejor información xeneize y suscribite.",
+      "topics": [
+        "Acá están, estos son... Los 47 clasificados a la Libertadores con River y Boca en el bombo 1",
+        "Fue multicampeón en Boca Juniors, jugó un Mundial y regresa al fútbol argentino como agente libre"
       ]
     }
   ]
