@@ -338,15 +338,33 @@
       "title": "Fue multicampeón en Boca Juniors, jugó un Mundial y regresa al fútbol argentino como agente libre",
       "ts": "2026-12-17T09:10:30.367133+00:00",
       "video": "AilajRh1CSM"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/boca-declaraciones-salida-nicolas-valentini-defensor-arrepentido-riquelme_0_sSyYBSdKPD.html",
+      "title": "El ex Boca que lamentó su salida del club: \"Hoy hubiera buscado que sea de otra manera\"",
+      "ts": "2026-12-17T18:04:38.416655+00:00",
+      "video": "y9YcgPNH6aM"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/refuerzos-pidio-rodolfo-arruabarrena-juan-roman-riquelme-mercado-pases-boca_0_qbg7ZarUsQ.html",
+      "title": "Riquelme ya tiene la lista para el mercado de Boca: cuántos refuerzos le pidió el Vasco",
+      "ts": "2026-12-17T18:04:38.416655+00:00",
+      "video": "y9YcgPNH6aM"
+    },
+    {
+      "id": "https://www.ole.com.ar/futbol-primera/river-boca-jugadores-valiosos-futbol-argentino-caros-tomasaranda-thiagoalmada-transfermarkt_0_7FWiAwgTGs.html",
+      "title": "Con River y Boca protagonistas, cuáles son los jugadores más valiosos del fútbol argentino",
+      "ts": "2026-12-17T18:04:38.416655+00:00",
+      "video": "y9YcgPNH6aM"
+    },
+    {
+      "id": "https://bolavip.com/ar/boca/carlos-tevez-elogio-a-matias-galarza-el-volante-pretendido-por-boca-le-veo-condiciones",
+      "title": "Carlos Tevez elogió a Matías Galarza, el volante pretendido por Boca: “Le veo condiciones”",
+      "ts": "2026-12-17T18:04:38.416655+00:00",
+      "video": "y9YcgPNH6aM"
     }
   ],
   "recent_styles": [
-    {
-      "format": "debate",
-      "hook": "dato",
-      "opening": "Boca superó a River en el ranking de la Conmebol y quedó ubicado como el mejor equipo argentino del continente.",
-      "ts": "2026-12-14T22:53:47.904321+00:00"
-    },
     {
       "format": "tres_cosas",
       "hook": "pregunta",
@@ -388,19 +406,15 @@
       "hook": "si_te_perdiste",
       "opening": "Te descuidaste un segundo y ya quedó totalmente definido el panorama internacional de Boca para dos mil veintisiete.",
       "ts": "2026-12-17T09:10:30.367133+00:00"
+    },
+    {
+      "format": "resumen",
+      "hook": "pregunta",
+      "opening": "¿Te enteraste qué volante de lujo recomendó Carlos Tevez para sumarse al Boca de Rodolfo Arruabarrena?",
+      "ts": "2026-12-17T18:04:38.416655+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-15T17:09:07.328802+00:00",
-      "video": "9M4eti6_tP4",
-      "title": "Arruabarrena persigue a Tiago Palacios para 2027",
-      "script": "¡Atención, Xeneizes! Arruabarrena tiene la mira puesta en un delantero que podría reforzar al equipo. Según versiones, el técnico quiere sí o sí a Tiago Palacios, extremo derecho que juega en Estudiantes de La Plata, para que llegue en enero y se incorpore al plantel. Se habla de que el club ya habría puesto el nombre en la lista de prioridades y que la directiva está evaluando la oferta. Por otro lado, Planeta Boca advierte que el peor grupo que podría tocar al Xeneize en la Libertadores 2027 incluiría a los equipos del bombo 2, salvo Rosario Central, lo que complicaría la fase de grupos. Si te gustó la info, no te pierdas los próximos boletines, suscribite y seguí la pasión azul y oro.",
-      "topics": [
-        "El peor grupo que le podría tocar a Boca en la Copa Libertadores 2027",
-        "Rodolfo Arruabarrena quiere sí o sí en Boca a Tiago Palacios para 2027"
-      ]
-    },
     {
       "ts": "2026-12-16T01:05:48.839071+00:00",
       "video": "85Zj9ADOdt0",
@@ -453,6 +467,18 @@
       "topics": [
         "Acá están, estos son... Los 47 clasificados a la Libertadores con River y Boca en el bombo 1",
         "Fue multicampeón en Boca Juniors, jugó un Mundial y regresa al fútbol argentino como agente libre"
+      ]
+    },
+    {
+      "ts": "2026-12-17T18:04:38.416655+00:00",
+      "video": "y9YcgPNH6aM",
+      "title": "Tevez recomendó un volante y la joya récord de Boca",
+      "script": "¿Te enteraste qué volante de lujo recomendó Carlos Tevez para sumarse al Boca de Rodolfo Arruabarrena? El Apache elogió públicamente a Matías Galarza, el mediocampista de veinticuatro años que juega en Talleres y que está en la mira del club. El técnico y la directiva buscan incorporarlo para jerarquizar el equipo, que regresa a los entrenamientos el dos de enero. Además, un informe de Transfermarkt confirmó que la joya Tomás Aranda es el futbolista más cotizado del torneo local, alcanzando veinte millones de euros. Por último, Nicolás Valentini rompió el silencio sobre su conflictiva salida a fines de dos mil veinticuatro y admitió que hoy actuaría diferente. Si querés estar bien informado sobre todo lo que pasa en el Xeneize, suscribite y prendete a la comunidad.",
+      "topics": [
+        "El ex Boca que lamentó su salida del club: \"Hoy hubiera buscado que sea de otra manera\"",
+        "Riquelme ya tiene la lista para el mercado de Boca: cuántos refuerzos le pidió el Vasco",
+        "Con River y Boca protagonistas, cuáles son los jugadores más valiosos del fútbol argentino",
+        "Carlos Tevez elogió a Matías Galarza, el volante pretendido por Boca: “Le veo condiciones”"
       ]
     }
   ]
