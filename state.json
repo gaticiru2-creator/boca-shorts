@@ -414,12 +414,6 @@
   ],
   "recent_styles": [
     {
-      "format": "ultimo_momento",
-      "hook": "dato",
-      "opening": "Lionel Messi estará en la Bombonera este domingo veinte de diciembre para la gran despedida de Carlos Tevez.",
-      "ts": "2026-12-16T09:05:31.241997+00:00"
-    },
-    {
       "format": "resumen",
       "hook": "contraste",
       "opening": "Parecía una salida sin retorno, pero tras descender con Botafogo, Cristian Medina tiene chances de volver a Boca por pedido expreso de Rodol",
@@ -461,21 +455,16 @@
       "hook": "dato",
       "opening": "Boca podría tener dos nuevos Superclásicos por títulos oficiales contra River en el calendario.",
       "ts": "2026-12-18T10:08:39.095133+00:00"
+    },
+    {
+      "format": "debate",
+      "hook": "si_te_perdiste",
+      "opening": "¡Ojo en Boca!",
+      "ts": "2026-12-18T15:45:48.643359+00:00",
+      "manual": true
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-17T01:01:32.689093+00:00",
-      "video": "wa9jW4hgJDI",
-      "title": "Benedetto quiere volver, Costa al quirófano y dardo a River",
-      "script": "Treinta y seis años tiene Darío Benedetto y encabeza las tres noticias que tenés que saber de Boca. Primero, el delantero reveló que habló con Juan Román Riquelme para expresarle su deseo de retirarse en el club, asegurando que resignaría lo económico para tener una última etapa. Segundo, Ayrton Costa aprovechó las vacaciones para operarse de una pubalgia y demandará entre dos y tres semanas de recuperación antes del inicio de la pretemporada. Y tercero, Rodolfo Arruabarrena le respondió a Stefano Di Carlo por la polémica de los títulos: avisó que por contrato tiene mejores premios económicos por la Sudamericana que por el torneo local. Para enterarte de todo lo que pasa en el Xeneize, suscribite ahora mismo.",
-      "topics": [
-        "Arruabarrena, a lo Arruabarrena: \"Los premios que tengo son mejores por la Sudamericana que por el torneo local\"",
-        "Arruabarrena se metió en la polémica entre Boca y River por el valor de los títulos: “Los premios por la Sudamericana son mejores”",
-        "Darío Benedetto reveló que habló con Riquelme para volver y retirarse en Boca",
-        "Ayrton Costa fue operado: de qué y cuándo podrá volver a entrenar"
-      ]
-    },
     {
       "ts": "2026-12-17T09:10:30.367133+00:00",
       "video": "AilajRh1CSM",
@@ -529,6 +518,14 @@
         "Superclásicos a la vista: los dos títulos que podría definir River Plate ante Boca Juniors si gana el Trofeo de Campeones",
         "Boca hoy: Úbeda respaldó a Merentiel, volvió a hablar Riquelme y la lesión de Ayrton Costa"
       ]
+    },
+    {
+      "ts": "2026-12-18T15:45:48.643359+00:00",
+      "video": "Y7-n3NHs6Rc",
+      "title": "¿Alan Franco, la pieza clave para Boca en 2027?",
+      "script": "¡Ojo en Boca! El nombre de Alan Franco empezó a sonar fuerte en la Ribera y ya divide aguas antes de que abra el mercado. Viene de sumar rodaje, roce internacional y jerarquía en Brasil, un perfil que en los partidos chivos no te tiembla, justo lo que el cuerpo técnico pide para pelear arriba en 2027. Sin embargo, el pase no es simple: entre pretensiones salariales, tiempos de negociación y competencia del exterior, traerlo exige ingeniería fina y cero margen de error. Si Boca aprieta ahora, puede ganarle de mano a todos y armar una columna vertebral pesada; si se duerme, se le escapa como tantos otros. ¿Es el refuerzo que necesitaba o un gasto gigante que te tapa a los pibes? Te leo abajo, porque",
+      "topics": [],
+      "manual": true
     }
   ]
 }
