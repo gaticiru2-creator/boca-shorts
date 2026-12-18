@@ -362,15 +362,33 @@
       "title": "Carlos Tevez elogió a Matías Galarza, el volante pretendido por Boca: “Le veo condiciones”",
       "ts": "2026-12-17T18:04:38.416655+00:00",
       "video": "y9YcgPNH6aM"
+    },
+    {
+      "id": "https://www.ole.com.ar/futbol-internacional/america/oficial-fecha-dia-horario-recopa-sudamericana-boca-vs-palmeiras-febrero-2027_0_sB4qnTW7U0.html",
+      "title": "Oficial: día y horario para la Recopa Sudamericana 2027 entre Boca y Palmeiras",
+      "ts": "2026-12-18T02:08:27.703969+00:00",
+      "video": "oHDFR4l-uig"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/jugador-vasco-quiere-copa-boca-busca-renovar_0_v8qpNpkK1I.html",
+      "title": "El jugador que el Vasco quiere sí o sí para la Copa y Boca busca renovar",
+      "ts": "2026-12-18T02:08:27.703969+00:00",
+      "video": "oHDFR4l-uig"
+    },
+    {
+      "id": "https://www.infobae.com/deportes/2026/12/17/la-conmebol-confirmo-las-fechas-y-horarios-de-los-partidos-de-la-recopa-sudamericana-entre-boca-y-palmeiras/",
+      "title": "La Conmebol confirmó las fechas y horarios de los partidos de la Recopa Sudamericana entre Boca y Palmeiras",
+      "ts": "2026-12-18T02:08:27.703969+00:00",
+      "video": "oHDFR4l-uig"
+    },
+    {
+      "id": "https://planetabj.com/noticias/cambio-de-fecha-cuando-juega-boca-la-recopa-sudamericana-vs.-palmeiras-aSueK9t0Vp4q/",
+      "title": "Cambio de fecha: cuándo juega Boca la Recopa Sudamericana vs. Palmeiras",
+      "ts": "2026-12-18T02:08:27.703969+00:00",
+      "video": "oHDFR4l-uig"
     }
   ],
   "recent_styles": [
-    {
-      "format": "a_fondo",
-      "hook": "atencion",
-      "opening": "¡Atención, Xeneizes!",
-      "ts": "2026-12-15T17:09:07.328802+00:00"
-    },
     {
       "format": "debate",
       "hook": "si_te_perdiste",
@@ -413,20 +431,15 @@
       "opening": "¡Alerta en Boca!",
       "ts": "2026-12-18T00:00:11.858342+00:00",
       "manual": true
+    },
+    {
+      "format": "a_fondo",
+      "hook": "atencion",
+      "opening": "¡Atención xeneize, prepará el calendario porque Conmebol confirmó las fechas de la Recopa Sudamericana!",
+      "ts": "2026-12-18T02:08:27.703969+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-16T09:05:31.241997+00:00",
-      "video": "tM-UCHK_p4M",
-      "title": "Messi en la despedida de Tevez y la frase picante de Román",
-      "script": "Lionel Messi estará en la Bombonera este domingo veinte de diciembre para la gran despedida de Carlos Tevez. Todo el show arrancará a las dieciocho y cuarenta y cinco, con apertura de puertas cuatro horas antes y televisación oficial por ESPN y Disney Premium, reuniendo a Carlitos junto a Juan Román Riquelme. En paralelo, el propio Riquelme habló sobre su continuidad hacia dos mil veintisiete y remarcó que estará en el club hasta que el hincha quiera, señalando que si otro club ganara tres títulos dirían que no hay elecciones. Por último, Darío Benedetto recordó la final de dos mil dieciocho y admitió que se durmieron en el recordado gol sacando del medio. Sumate para acompañar el día a día xeneize y suscribite.",
-      "topics": [
-        "Día, hora, invitados y TV de la despedida de Carlos Tevez",
-        "Las confesiones de Benedetto: de la brutal frase sobre el gol de River “sacando del medio” a los detalles de su pelea con Zambrano",
-        "“No hay elecciones”: la picante frase con la que Riquelme abandonó un móvil de TV"
-      ]
-    },
     {
       "ts": "2026-12-16T17:06:45.253787+00:00",
       "video": "zXuDonTm_Z0",
@@ -479,6 +492,18 @@
       "script": "¡Alerta en Boca! Europa ya mira a Jagger Herrera… y el consejo de fútbol mueve fichas rápido. Con solo 20 años, pasó de la Reserva a campeón y figura en 2026, ganándose el respeto de los hinchas a base de quite, despliegue y personalidad en partidos calientes. Ahora suenan gigantes en Europa —PSG, Manchester United, Borussia Dortmund— preguntando condiciones y tirando sondeos que en la Ribera no quieren dejar pasar. Por eso Boca acelera para mejorarle el contrato ya, actualizarle el salario y blindarlo de cara a la Libertadores 2027, antes de que llegue una oferta formal imposible de frenar. Ya tiene vínculo hasta 2028 y una cláusula mínima de 20 millones de dólares, que puede escalar a 25 según objetivos y variables. ¡Una locura para un pibe que hace nada debutaba! ¿Lo blindan y lo disfrutan en 2027 o con esa cláusula ya está vendido? Te leo abajo.",
       "topics": [],
       "manual": true
+    },
+    {
+      "ts": "2026-12-18T02:08:27.703969+00:00",
+      "video": "oHDFR4l-uig",
+      "title": "Fechas confirmadas: Boca define la Recopa Sudamericana",
+      "script": "¡Atención xeneize, prepará el calendario porque Conmebol confirmó las fechas de la Recopa Sudamericana! Tras ganar la Copa Sudamericana frente a Atlético Mineiro, Boca se enfrentará a Palmeiras por una nueva estrella continental. La serie de ida y vuelta ya tiene días y horarios definidos: el primer choque será el jueves dieciocho de febrero a las veintiuna y treinta en la Bombonera, mientras que la revancha se jugará el jueves veinticinco en el Nubank Parque de San Pablo, a la misma hora. El Verdao viene de ser campeón de América ante Estudiantes y promete un cruce durísimo. Además, en el armado del plantel, Rodolfo Arruabarrena pidió retener a Rodrigo Battaglia y la dirigencia ya negocia para renovar su contrato por una temporada más. Si querés mantenerte al día con el club, suscribite ahora a nuestro canal.",
+      "topics": [
+        "Oficial: día y horario para la Recopa Sudamericana 2027 entre Boca y Palmeiras",
+        "El jugador que el Vasco quiere sí o sí para la Copa y Boca busca renovar",
+        "La Conmebol confirmó las fechas y horarios de los partidos de la Recopa Sudamericana entre Boca y Palmeiras",
+        "Cambio de fecha: cuándo juega Boca la Recopa Sudamericana vs. Palmeiras"
+      ]
     }
   ]
 }
