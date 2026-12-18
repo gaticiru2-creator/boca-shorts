@@ -366,12 +366,6 @@
   ],
   "recent_styles": [
     {
-      "format": "tres_cosas",
-      "hook": "pregunta",
-      "opening": "¿Tenés idea de las tres novedades de Boca que están dando que hablar en plenas vacaciones?",
-      "ts": "2026-12-15T09:13:20.135242+00:00"
-    },
-    {
       "format": "a_fondo",
       "hook": "atencion",
       "opening": "¡Atención, Xeneizes!",
@@ -412,19 +406,16 @@
       "hook": "pregunta",
       "opening": "¿Te enteraste qué volante de lujo recomendó Carlos Tevez para sumarse al Boca de Rodolfo Arruabarrena?",
       "ts": "2026-12-17T18:04:38.416655+00:00"
+    },
+    {
+      "format": "tres_cosas",
+      "hook": "contraste",
+      "opening": "¡Alerta en Boca!",
+      "ts": "2026-12-18T00:00:11.858342+00:00",
+      "manual": true
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-16T01:05:48.839071+00:00",
-      "video": "85Zj9ADOdt0",
-      "title": "Riquelme blindó a Paredes y Valencia pidió un refuerzo bomba",
-      "script": "Si estuviste desconectado en las últimas horas, te perdiste dos noticias bien fuertes que sacudieron la actualidad de Boca. Primero, Juan Román Riquelme habló sobre las figuras del plantel y fue contundente: avisó que Leandro Paredes no se vende ante ninguna oferta que pueda llegar desde el exterior. En paralelo, el delantero Enner Valencia reconoció su deseo de compartir vestuario con su compatriota Gonzalo Plata, atacante de Flamengo que suena como posible refuerzo para el próximo año. Con la Copa Libertadores como gran obsesión, ¿vos qué opinás: blindarías a los referentes cueste lo que cueste o harías el esfuerzo económico por sumar a Plata? Dejá tu postura abajo en los comentarios y suscribite para seguir bancando esta locura xeneize.",
-      "topics": [
-        "El uno por uno de Riquelme y los campeones de Boca: de \"Paredes no se vende\" a \"Merentiel tiene contrato...\"",
-        "Valencia y el deseo de jugar con Plata en Boca: \"Ojalá que se dé\""
-      ]
-    },
     {
       "ts": "2026-12-16T09:05:31.241997+00:00",
       "video": "tM-UCHK_p4M",
@@ -480,6 +471,14 @@
         "Con River y Boca protagonistas, cuáles son los jugadores más valiosos del fútbol argentino",
         "Carlos Tevez elogió a Matías Galarza, el volante pretendido por Boca: “Le veo condiciones”"
       ]
+    },
+    {
+      "ts": "2026-12-18T00:00:11.858342+00:00",
+      "video": "0VsJyDM7cmI",
+      "title": "¡Europa quiere a Jagger Herrera y Boca busca blindarlo!",
+      "script": "¡Alerta en Boca! Europa ya mira a Jagger Herrera… y el consejo de fútbol mueve fichas rápido. Con solo 20 años, pasó de la Reserva a campeón y figura en 2026, ganándose el respeto de los hinchas a base de quite, despliegue y personalidad en partidos calientes. Ahora suenan gigantes en Europa —PSG, Manchester United, Borussia Dortmund— preguntando condiciones y tirando sondeos que en la Ribera no quieren dejar pasar. Por eso Boca acelera para mejorarle el contrato ya, actualizarle el salario y blindarlo de cara a la Libertadores 2027, antes de que llegue una oferta formal imposible de frenar. Ya tiene vínculo hasta 2028 y una cláusula mínima de 20 millones de dólares, que puede escalar a 25 según objetivos y variables. ¡Una locura para un pibe que hace nada debutaba! ¿Lo blindan y lo disfrutan en 2027 o con esa cláusula ya está vendido? Te leo abajo.",
+      "topics": [],
+      "manual": true
     }
   ]
 }
