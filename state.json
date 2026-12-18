@@ -386,15 +386,33 @@
       "title": "Cambio de fecha: cuándo juega Boca la Recopa Sudamericana vs. Palmeiras",
       "ts": "2026-12-18T02:08:27.703969+00:00",
       "video": "oHDFR4l-uig"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/carlos-tevez-partido-despedida-dia-hora-tv-ver-tv-online-invitados-equipos_0_9bFcgGUZGQ.html",
+      "title": "Despedida de Carlos Tevez: hora, TV, lista de invitados y todos los detalles",
+      "ts": "2026-12-18T10:08:39.095133+00:00",
+      "video": "FIUI37x4cFA"
+    },
+    {
+      "id": "https://www.ole.com.ar/futbol-primera/carlos-tevez-entrevista-exclusiva-ole-despedida-boca-seleccion-riquelme-arruabarrena-scaloni-maradona-messi_0_v55nTxTpYs.html",
+      "title": "Tevez con Olé: el sueño de dirigir Boca, el fútbol potrero, “el tiempo de Román”, Maradona y los secretos de un carrerón",
+      "ts": "2026-12-18T10:08:39.095133+00:00",
+      "video": "FIUI37x4cFA"
+    },
+    {
+      "id": "https://www.infobae.com/deportes/2026/12/18/superclasicos-a-la-vista-los-dos-titulos-que-podria-definir-river-plate-ante-boca-juniors-si-gana-el-trofeo-de-campeones/",
+      "title": "Superclásicos a la vista: los dos títulos que podría definir River Plate ante Boca Juniors si gana el Trofeo de Campeones",
+      "ts": "2026-12-18T10:08:39.095133+00:00",
+      "video": "FIUI37x4cFA"
+    },
+    {
+      "id": "https://bolavip.com/ar/boca/boca-hoy-ubeda-respaldo-a-merentiel-volvio-a-hablar-riquelme-y-la-lesion-de-ayrton-costa",
+      "title": "Boca hoy: Úbeda respaldó a Merentiel, volvió a hablar Riquelme y la lesión de Ayrton Costa",
+      "ts": "2026-12-18T10:08:39.095133+00:00",
+      "video": "FIUI37x4cFA"
     }
   ],
   "recent_styles": [
-    {
-      "format": "debate",
-      "hook": "si_te_perdiste",
-      "opening": "Si estuviste desconectado en las últimas horas, te perdiste dos noticias bien fuertes que sacudieron la actualidad de Boca.",
-      "ts": "2026-12-16T01:05:48.839071+00:00"
-    },
     {
       "format": "ultimo_momento",
       "hook": "dato",
@@ -437,20 +455,15 @@
       "hook": "atencion",
       "opening": "¡Atención xeneize, prepará el calendario porque Conmebol confirmó las fechas de la Recopa Sudamericana!",
       "ts": "2026-12-18T02:08:27.703969+00:00"
+    },
+    {
+      "format": "resumen",
+      "hook": "dato",
+      "opening": "Boca podría tener dos nuevos Superclásicos por títulos oficiales contra River en el calendario.",
+      "ts": "2026-12-18T10:08:39.095133+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-16T17:06:45.253787+00:00",
-      "video": "zXuDonTm_Z0",
-      "title": "El pedido del Vasco por Medina y final clave en el femenino",
-      "script": "Parecía una salida sin retorno, pero tras descender con Botafogo, Cristian Medina tiene chances de volver a Boca por pedido expreso de Rodolfo Arruabarrena. El volante debe resolver su futuro y el Vasco lo pretende como refuerzo para el plantel xeneize de cara al próximo año. Al mismo tiempo, Argentinos Juniors tiene en la mira a Nicolás Figal y Lucas Blondel, dos defensores que no serán tenidos en cuenta por el cuerpo técnico. Por otro lado, en el fútbol femenino se viene una definición clave: este sábado Boca enfrenta a Racing en Quilmes por el Trofeo de Campeonas, con el boleto a la Copa Libertadores en juego. Para acompañar al club todos los días, sumate a la comunidad y suscribite.",
-      "topics": [
-        "La vuelta de Cristian Medina a Boca: el pedido del Vasco y qué chances hay",
-        "Racing y Boca definen el Trofeo de Campeonas: cuándo se juega, cómo ver y dónde comprar las entradas",
-        "Argentinos quiere a Figal y Blondel: por qué no serán parte de pago por Álvarez"
-      ]
-    },
     {
       "ts": "2026-12-17T01:01:32.689093+00:00",
       "video": "wa9jW4hgJDI",
@@ -503,6 +516,18 @@
         "El jugador que el Vasco quiere sí o sí para la Copa y Boca busca renovar",
         "La Conmebol confirmó las fechas y horarios de los partidos de la Recopa Sudamericana entre Boca y Palmeiras",
         "Cambio de fecha: cuándo juega Boca la Recopa Sudamericana vs. Palmeiras"
+      ]
+    },
+    {
+      "ts": "2026-12-18T10:08:39.095133+00:00",
+      "video": "FIUI37x4cFA",
+      "title": "¿Dos Superclásicos en puerta y novedades con Tevez y Merentiel?",
+      "script": "Boca podría tener dos nuevos Superclásicos por títulos oficiales contra River en el calendario. Si el conjunto de Núñez le gana este sábado la final del Trofeo de Campeones a Belgrano en Córdoba, obtendrá el boleto a la Supercopa Argentina y a la Supercopa Internacional, abriendo dos finales directas frente al Xeneize. Por otro lado, la despedida de Carlos Tevez de este domingo en la Bombonera confirmó a Carlos Bianchi y Roberto Mancini como técnicos de los equipos, con Lionel Messi y Juan Román Riquelme en la cancha. Además, Carlitos confesó que sueña con dirigir al club. Por último, Claudio Úbeda respaldó públicamente a Miguel Merentiel en plena negociación por su renovación de contrato. Para estar al tanto de toda la actualidad azul y oro, suscribite.",
+      "topics": [
+        "Despedida de Carlos Tevez: hora, TV, lista de invitados y todos los detalles",
+        "Tevez con Olé: el sueño de dirigir Boca, el fútbol potrero, “el tiempo de Román”, Maradona y los secretos de un carrerón",
+        "Superclásicos a la vista: los dos títulos que podría definir River Plate ante Boca Juniors si gana el Trofeo de Campeones",
+        "Boca hoy: Úbeda respaldó a Merentiel, volvió a hablar Riquelme y la lesión de Ayrton Costa"
       ]
     }
   ]
