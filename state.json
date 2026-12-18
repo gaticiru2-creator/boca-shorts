@@ -410,15 +410,21 @@
       "title": "Boca hoy: Úbeda respaldó a Merentiel, volvió a hablar Riquelme y la lesión de Ayrton Costa",
       "ts": "2026-12-18T10:08:39.095133+00:00",
       "video": "FIUI37x4cFA"
+    },
+    {
+      "id": "https://lanumero12.com.ar/boca-contrato-ignacio-moroni-y-leon-astrada/",
+      "title": "Boca blindó a dos juveniles que Arruabarrena convocó para la pretemporada",
+      "ts": "2026-12-18T18:07:44.854573+00:00",
+      "video": "2EAv1RVjy_o"
+    },
+    {
+      "id": "https://bolavip.com/ar/boca/boca-hoy-fechas-de-la-recopa-el-interes-por-tiago-palacios-y-varias-mejoras-de-contrato",
+      "title": "Boca hoy: fechas de la Recopa, el interés por Tiago Palacios y varias mejoras de contrato",
+      "ts": "2026-12-18T18:07:44.854573+00:00",
+      "video": "2EAv1RVjy_o"
     }
   ],
   "recent_styles": [
-    {
-      "format": "resumen",
-      "hook": "contraste",
-      "opening": "Parecía una salida sin retorno, pero tras descender con Botafogo, Cristian Medina tiene chances de volver a Boca por pedido expreso de Rodol",
-      "ts": "2026-12-16T17:06:45.253787+00:00"
-    },
     {
       "format": "tres_cosas",
       "hook": "numero",
@@ -462,19 +468,15 @@
       "opening": "¡Ojo en Boca!",
       "ts": "2026-12-18T15:45:48.643359+00:00",
       "manual": true
+    },
+    {
+      "format": "a_fondo",
+      "hook": "pregunta",
+      "opening": "¿Conocés a las dos joyas de las inferiores que Boca acaba de blindar a largo plazo?",
+      "ts": "2026-12-18T18:07:44.854573+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-17T09:10:30.367133+00:00",
-      "video": "AilajRh1CSM",
-      "title": "Boca en el bombo 1: definida la Copa Libertadores 2027",
-      "script": "Te descuidaste un segundo y ya quedó totalmente definido el panorama internacional de Boca para dos mil veintisiete. Con la clasificación de América de Cali en Colombia, se completaron los cuarenta y siete equipos de la próxima Copa Libertadores. El Xeneize tiene su lugar asegurado directamente en la fase de grupos y formará parte del bombo uno en el sorteo continental. En esa misma instancia también competirán River, Belgrano, Rosario Central, Platense y Argentinos Juniors, mientras que Independiente Rivadavia jugará las fases preliminares que se sortean este jueves en Luque, Paraguay. Por otro lado, un viejo conocido vuelve al fútbol argentino: Cristian Pavón acordó de palabra su llegada a Talleres en condición de libre tras salir de Gremio. Sumate a la mejor información xeneize y suscribite.",
-      "topics": [
-        "Acá están, estos son... Los 47 clasificados a la Libertadores con River y Boca en el bombo 1",
-        "Fue multicampeón en Boca Juniors, jugó un Mundial y regresa al fútbol argentino como agente libre"
-      ]
-    },
     {
       "ts": "2026-12-17T18:04:38.416655+00:00",
       "video": "y9YcgPNH6aM",
@@ -526,6 +528,16 @@
       "script": "¡Ojo en Boca! El nombre de Alan Franco empezó a sonar fuerte en la Ribera y ya divide aguas antes de que abra el mercado. Viene de sumar rodaje, roce internacional y jerarquía en Brasil, un perfil que en los partidos chivos no te tiembla, justo lo que el cuerpo técnico pide para pelear arriba en 2027. Sin embargo, el pase no es simple: entre pretensiones salariales, tiempos de negociación y competencia del exterior, traerlo exige ingeniería fina y cero margen de error. Si Boca aprieta ahora, puede ganarle de mano a todos y armar una columna vertebral pesada; si se duerme, se le escapa como tantos otros. ¿Es el refuerzo que necesitaba o un gasto gigante que te tapa a los pibes? Te leo abajo, porque",
       "topics": [],
       "manual": true
+    },
+    {
+      "ts": "2026-12-18T18:07:44.854573+00:00",
+      "video": "2EAv1RVjy_o",
+      "title": "Boca blindó a dos joyas de inferiores hasta 2029",
+      "script": "¿Conocés a las dos joyas de las inferiores que Boca acaba de blindar a largo plazo? La dirigencia le firmó el primer contrato profesional hasta el treinta y uno de diciembre de dos mil veintinueve a Ignacio Moroni y León Astrada, dos mediocampistas de la categoría dos mil nueve. Moroni juega como volante derecho y Astrada es zurdo, aportando variantes distintas en la mitad de la cancha. La gran novedad es que Rodolfo Arruabarrena los convocó formalmente para arrancar la pretemporada con el plantel profesional el próximo dos de enero en el predio de Ezeiza. Además, en el mercado de pases surgió un interés concreto por Tiago Palacios. Si bancás a los pibes de la cantera, unite a la comunidad y suscribite.",
+      "topics": [
+        "Boca blindó a dos juveniles que Arruabarrena convocó para la pretemporada",
+        "Boca hoy: fechas de la Recopa, el interés por Tiago Palacios y varias mejoras de contrato"
+      ]
     }
   ]
 }
