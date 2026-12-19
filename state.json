@@ -446,15 +446,27 @@
       "title": "Video: Carlos Tevez se subió al Obelisco y pateó penales con Patrice Evra, Park-Ji sung y Wanchope Ábila",
       "ts": "2026-12-19T01:30:43.708286+00:00",
       "video": "0dg3WFheSvg"
+    },
+    {
+      "id": "https://lanumero12.com.ar/rodrigo-battaglia-renovacion-contrato-boca/",
+      "title": "Rodrigo Battaglia acordó la renovación de su contrato con Boca",
+      "ts": "2026-12-19T09:05:36.974728+00:00",
+      "video": "IjN2HAWbpl0"
+    },
+    {
+      "id": "https://lanumero12.com.ar/toma-fuerza-final-boca-vs-nacional-uruguay/",
+      "title": "Toma fuerza la final entre Boca y Nacional por un título internacional: cuándo y dónde se jugaría",
+      "ts": "2026-12-19T09:05:36.974728+00:00",
+      "video": "IjN2HAWbpl0"
+    },
+    {
+      "id": "https://bolavip.com/ar/mls/inter-miami-corre-con-ventaja-para-quedarse-con-el-pase-de-cristian-medina-por-que-river-no-es-opcion",
+      "title": "Inter Miami corre con ventaja para quedarse con el pase de Cristian Medina: por qué River no es opción",
+      "ts": "2026-12-19T09:05:36.974728+00:00",
+      "video": "IjN2HAWbpl0"
     }
   ],
   "recent_styles": [
-    {
-      "format": "a_fondo",
-      "hook": "si_te_perdiste",
-      "opening": "Te descuidaste un segundo y ya quedó totalmente definido el panorama internacional de Boca para dos mil veintisiete.",
-      "ts": "2026-12-17T09:10:30.367133+00:00"
-    },
     {
       "format": "resumen",
       "hook": "pregunta",
@@ -498,17 +510,15 @@
       "hook": "numero",
       "opening": "Dos años de suspensión recibió Jefté, marcador de punta de Palmeiras, y acá van tres cosas que tenés que saber del mundo xeneize.",
       "ts": "2026-12-19T01:30:43.708286+00:00"
+    },
+    {
+      "format": "resumen",
+      "hook": "dato",
+      "opening": "Boca y Nacional están a un paso de disputar una final internacional en enero por la Supercopa Río de la Plata.",
+      "ts": "2026-12-19T09:05:36.974728+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-18T00:00:11.858342+00:00",
-      "video": "0VsJyDM7cmI",
-      "title": "¡Europa quiere a Jagger Herrera y Boca busca blindarlo!",
-      "script": "¡Alerta en Boca! Europa ya mira a Jagger Herrera… y el consejo de fútbol mueve fichas rápido. Con solo 20 años, pasó de la Reserva a campeón y figura en 2026, ganándose el respeto de los hinchas a base de quite, despliegue y personalidad en partidos calientes. Ahora suenan gigantes en Europa —PSG, Manchester United, Borussia Dortmund— preguntando condiciones y tirando sondeos que en la Ribera no quieren dejar pasar. Por eso Boca acelera para mejorarle el contrato ya, actualizarle el salario y blindarlo de cara a la Libertadores 2027, antes de que llegue una oferta formal imposible de frenar. Ya tiene vínculo hasta 2028 y una cláusula mínima de 20 millones de dólares, que puede escalar a 25 según objetivos y variables. ¡Una locura para un pibe que hace nada debutaba! ¿Lo blindan y lo disfrutan en 2027 o con esa cláusula ya está vendido? Te leo abajo.",
-      "topics": [],
-      "manual": true
-    },
     {
       "ts": "2026-12-18T02:08:27.703969+00:00",
       "video": "oHDFR4l-uig",
@@ -561,6 +571,17 @@
         "Dos años de suspensión por doping para un jugador de Palmeiras",
         "El invitado europeo a la despedida de Tevez que cumplirá el sueño de jugar en la Bombonera",
         "Video: Carlos Tevez se subió al Obelisco y pateó penales con Patrice Evra, Park-Ji sung y Wanchope Ábila"
+      ]
+    },
+    {
+      "ts": "2026-12-19T09:05:36.974728+00:00",
+      "video": "IjN2HAWbpl0",
+      "title": "Boca define una nueva final y novedades claves del mercado",
+      "script": "Boca y Nacional están a un paso de disputar una final internacional en enero por la Supercopa Río de la Plata. La AFA y la federación uruguaya negocian para que este choque oficial entre campeones sea a partido único en el mítico Estadio Centenario de Montevideo, con el dieciséis de enero como fecha más firme en el borrador. Por otro lado, Cristian Medina tendría su futuro en el Inter Miami junto a Lionel Messi: tras descender con Botafogo a la Serie B de Brasil, el volante surgido del club descartó de plano cualquier oferta de River. Además, hay acuerdo cerrado para que Rodrigo Battaglia siga en el plantel y extienda su contrato formalmente hasta diciembre de dos mil veintisiete. Para sumarte a esta pasión azul y oro todos los días, no dudes en suscribirte.",
+      "topics": [
+        "Rodrigo Battaglia acordó la renovación de su contrato con Boca",
+        "Toma fuerza la final entre Boca y Nacional por un título internacional: cuándo y dónde se jugaría",
+        "Inter Miami corre con ventaja para quedarse con el pase de Cristian Medina: por qué River no es opción"
       ]
     }
   ]
