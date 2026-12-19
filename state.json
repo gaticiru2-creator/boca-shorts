@@ -422,15 +422,33 @@
       "title": "Boca hoy: fechas de la Recopa, el interés por Tiago Palacios y varias mejoras de contrato",
       "ts": "2026-12-18T18:07:44.854573+00:00",
       "video": "2EAv1RVjy_o"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/nueva-vida-negro-ibarra-lejos-bombonera_0_OOsISwwqnj.html",
+      "title": "La nueva vida del Negro Ibarra lejos de la Bombonera",
+      "ts": "2026-12-19T01:30:43.708286+00:00",
+      "video": "0dg3WFheSvg"
+    },
+    {
+      "id": "https://www.ole.com.ar/futbol-internacional/palmeiras-jefte-doping-furosemida-wada-boca_0_FSr5sci7kX.html",
+      "title": "Dos años de suspensión por doping para un jugador de Palmeiras",
+      "ts": "2026-12-19T01:30:43.708286+00:00",
+      "video": "0dg3WFheSvg"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/invitado-boca-evraapache-europeo-despedida-tevez-cumplira-sueno-jugar-bombonera_0_MBJlDMO1j1.html",
+      "title": "El invitado europeo a la despedida de Tevez que cumplirá el sueño de jugar en la Bombonera",
+      "ts": "2026-12-19T01:30:43.708286+00:00",
+      "video": "0dg3WFheSvg"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/video-carlos-tevez-subio-obelisco-pateo-penales-evra-park-ji-sung-wanchope-abila_0_PKbgGfWm17.html",
+      "title": "Video: Carlos Tevez se subió al Obelisco y pateó penales con Patrice Evra, Park-Ji sung y Wanchope Ábila",
+      "ts": "2026-12-19T01:30:43.708286+00:00",
+      "video": "0dg3WFheSvg"
     }
   ],
   "recent_styles": [
-    {
-      "format": "tres_cosas",
-      "hook": "numero",
-      "opening": "Treinta y seis años tiene Darío Benedetto y encabeza las tres noticias que tenés que saber de Boca.",
-      "ts": "2026-12-17T01:01:32.689093+00:00"
-    },
     {
       "format": "a_fondo",
       "hook": "si_te_perdiste",
@@ -474,21 +492,15 @@
       "hook": "pregunta",
       "opening": "¿Conocés a las dos joyas de las inferiores que Boca acaba de blindar a largo plazo?",
       "ts": "2026-12-18T18:07:44.854573+00:00"
+    },
+    {
+      "format": "tres_cosas",
+      "hook": "numero",
+      "opening": "Dos años de suspensión recibió Jefté, marcador de punta de Palmeiras, y acá van tres cosas que tenés que saber del mundo xeneize.",
+      "ts": "2026-12-19T01:30:43.708286+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-17T18:04:38.416655+00:00",
-      "video": "y9YcgPNH6aM",
-      "title": "Tevez recomendó un volante y la joya récord de Boca",
-      "script": "¿Te enteraste qué volante de lujo recomendó Carlos Tevez para sumarse al Boca de Rodolfo Arruabarrena? El Apache elogió públicamente a Matías Galarza, el mediocampista de veinticuatro años que juega en Talleres y que está en la mira del club. El técnico y la directiva buscan incorporarlo para jerarquizar el equipo, que regresa a los entrenamientos el dos de enero. Además, un informe de Transfermarkt confirmó que la joya Tomás Aranda es el futbolista más cotizado del torneo local, alcanzando veinte millones de euros. Por último, Nicolás Valentini rompió el silencio sobre su conflictiva salida a fines de dos mil veinticuatro y admitió que hoy actuaría diferente. Si querés estar bien informado sobre todo lo que pasa en el Xeneize, suscribite y prendete a la comunidad.",
-      "topics": [
-        "El ex Boca que lamentó su salida del club: \"Hoy hubiera buscado que sea de otra manera\"",
-        "Riquelme ya tiene la lista para el mercado de Boca: cuántos refuerzos le pidió el Vasco",
-        "Con River y Boca protagonistas, cuáles son los jugadores más valiosos del fútbol argentino",
-        "Carlos Tevez elogió a Matías Galarza, el volante pretendido por Boca: “Le veo condiciones”"
-      ]
-    },
     {
       "ts": "2026-12-18T00:00:11.858342+00:00",
       "video": "0VsJyDM7cmI",
@@ -537,6 +549,18 @@
       "topics": [
         "Boca blindó a dos juveniles que Arruabarrena convocó para la pretemporada",
         "Boca hoy: fechas de la Recopa, el interés por Tiago Palacios y varias mejoras de contrato"
+      ]
+    },
+    {
+      "ts": "2026-12-19T01:30:43.708286+00:00",
+      "video": "0dg3WFheSvg",
+      "title": "Tres noticias clave: sanción en Brasil, Ibarra y fiesta con Tevez",
+      "script": "Dos años de suspensión recibió Jefté, marcador de punta de Palmeiras, y acá van tres cosas que tenés que saber del mundo xeneize. Primero, la Agencia Mundial Antidopaje castigó al defensor del club brasileño por consumo de furosemida, dejándolo inhabilitado por veinticuatro meses justo antes de la serie continental contra Boca. Segundo, Hugo Ibarra volvió a correr en una cancha durante una clínica de entrenamiento en Oberá, compartiendo sus vivencias con jóvenes futbolistas misioneros a sus cincuenta y dos años. Y tercero, el francés Patrice Evra llegó a la Argentina para acompañar a Carlos Tevez y se animó a patear disparos frente al Obelisco antes de pisar el césped de la Bombonera. Si querés bancar este proyecto bien bostero, suscribite para enterarte de cada novedad al instante.",
+      "topics": [
+        "La nueva vida del Negro Ibarra lejos de la Bombonera",
+        "Dos años de suspensión por doping para un jugador de Palmeiras",
+        "El invitado europeo a la despedida de Tevez que cumplirá el sueño de jugar en la Bombonera",
+        "Video: Carlos Tevez se subió al Obelisco y pateó penales con Patrice Evra, Park-Ji sung y Wanchope Ábila"
       ]
     }
   ]
