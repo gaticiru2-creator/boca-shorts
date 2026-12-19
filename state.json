@@ -464,15 +464,27 @@
       "title": "Inter Miami corre con ventaja para quedarse con el pase de Cristian Medina: por qué River no es opción",
       "ts": "2026-12-19T09:05:36.974728+00:00",
       "video": "IjN2HAWbpl0"
+    },
+    {
+      "id": "https://bolavip.com/ar/boca/boca-hoy-la-traba-por-matias-galarza-renovaciones-y-posibles-salidas",
+      "title": "Boca hoy: la traba por Matías Galarza, renovaciones y posible salida de Rey Domenech",
+      "ts": "2026-12-19T17:05:43.318725+00:00",
+      "video": "W1cb0NAdsuw"
+    },
+    {
+      "id": "https://planetabj.com/noticias/conflicto-por-galarza-el-pedido-de-talleres-que-boca-no-aceptara-aBcew2W6xlIL/",
+      "title": "Conflicto por Galarza: el pedido de Talleres que Boca no aceptará",
+      "ts": "2026-12-19T17:05:43.318725+00:00",
+      "video": "W1cb0NAdsuw"
+    },
+    {
+      "id": "https://planetabj.com/noticias/oferta-a-boca-por-camilo-rey-domenech-se-acerca-su-salida-aLHtg6E1LlRa/",
+      "title": "Oferta a Boca por Camilo Rey Domenech: se acerca su salida",
+      "ts": "2026-12-19T17:05:43.318725+00:00",
+      "video": "W1cb0NAdsuw"
     }
   ],
   "recent_styles": [
-    {
-      "format": "resumen",
-      "hook": "pregunta",
-      "opening": "¿Te enteraste qué volante de lujo recomendó Carlos Tevez para sumarse al Boca de Rodolfo Arruabarrena?",
-      "ts": "2026-12-17T18:04:38.416655+00:00"
-    },
     {
       "format": "tres_cosas",
       "hook": "contraste",
@@ -516,21 +528,15 @@
       "hook": "dato",
       "opening": "Boca y Nacional están a un paso de disputar una final internacional en enero por la Supercopa Río de la Plata.",
       "ts": "2026-12-19T09:05:36.974728+00:00"
+    },
+    {
+      "format": "a_fondo",
+      "hook": "contraste",
+      "opening": "Boca tenía a Matías Galarza como el gran elegido para el mediocampo, pero la negociación quedó totalmente frenada por una condición inespera",
+      "ts": "2026-12-19T17:05:43.318725+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-18T02:08:27.703969+00:00",
-      "video": "oHDFR4l-uig",
-      "title": "Fechas confirmadas: Boca define la Recopa Sudamericana",
-      "script": "¡Atención xeneize, prepará el calendario porque Conmebol confirmó las fechas de la Recopa Sudamericana! Tras ganar la Copa Sudamericana frente a Atlético Mineiro, Boca se enfrentará a Palmeiras por una nueva estrella continental. La serie de ida y vuelta ya tiene días y horarios definidos: el primer choque será el jueves dieciocho de febrero a las veintiuna y treinta en la Bombonera, mientras que la revancha se jugará el jueves veinticinco en el Nubank Parque de San Pablo, a la misma hora. El Verdao viene de ser campeón de América ante Estudiantes y promete un cruce durísimo. Además, en el armado del plantel, Rodolfo Arruabarrena pidió retener a Rodrigo Battaglia y la dirigencia ya negocia para renovar su contrato por una temporada más. Si querés mantenerte al día con el club, suscribite ahora a nuestro canal.",
-      "topics": [
-        "Oficial: día y horario para la Recopa Sudamericana 2027 entre Boca y Palmeiras",
-        "El jugador que el Vasco quiere sí o sí para la Copa y Boca busca renovar",
-        "La Conmebol confirmó las fechas y horarios de los partidos de la Recopa Sudamericana entre Boca y Palmeiras",
-        "Cambio de fecha: cuándo juega Boca la Recopa Sudamericana vs. Palmeiras"
-      ]
-    },
     {
       "ts": "2026-12-18T10:08:39.095133+00:00",
       "video": "FIUI37x4cFA",
@@ -582,6 +588,17 @@
         "Rodrigo Battaglia acordó la renovación de su contrato con Boca",
         "Toma fuerza la final entre Boca y Nacional por un título internacional: cuándo y dónde se jugaría",
         "Inter Miami corre con ventaja para quedarse con el pase de Cristian Medina: por qué River no es opción"
+      ]
+    },
+    {
+      "ts": "2026-12-19T17:05:43.318725+00:00",
+      "video": "W1cb0NAdsuw",
+      "title": "Se traba la llegada de Matías Galarza a Boca",
+      "script": "Boca tenía a Matías Galarza como el gran elegido para el mediocampo, pero la negociación quedó totalmente frenada por una condición inesperada de Talleres. El club cordobés pretende que el Xeneize retire la demanda judicial por el caso de Cristian Pavón y resigne la totalidad del dinero reclamado para recién ahí sentarse a negociar por el volante. En la Ribera ya tienen una postura firme y no piensan aceptar semejante exigencia, lo que pone en serio peligro su llegada para el armado del equipo. Además, Universidad de Chile, dirigida por Fernando Gago, presentó una oferta para llevarse a préstamo al mediocampista Camilo Rey Domenech con una opción de compra por el cincuenta por ciento del pase. Si querés enterarte de cada novedad del mercado de pases, hacé click y animate a suscribirte.",
+      "topics": [
+        "Boca hoy: la traba por Matías Galarza, renovaciones y posible salida de Rey Domenech",
+        "Conflicto por Galarza: el pedido de Talleres que Boca no aceptará",
+        "Oferta a Boca por Camilo Rey Domenech: se acerca su salida"
       ]
     }
   ]
