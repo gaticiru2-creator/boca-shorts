@@ -518,15 +518,21 @@
       "title": "Racing conquistó el Trofeo de Campeonas ante Boca por penales y accedió por primera vez a la Copa Libertadores Femenina",
       "ts": "2026-12-20T09:08:41.906534+00:00",
       "video": "LWADU6Pn2xc"
+    },
+    {
+      "id": "https://www.ole.com.ar/copa-argentina/copa-argentina-2027-64-equipos-clasificados-sorteo-cuadro-completo_0_6DiTpTpsjb.html",
+      "title": "Copa Argentina 2027: los 64 equipos clasificados y cuándo es el sorteo",
+      "ts": "2026-12-20T17:07:55.010230+00:00",
+      "video": "9-XD0uFA8mY"
+    },
+    {
+      "id": "https://planetabj.com/noticias/atento-boca-la-final-de-la-supercopa-internacional-ante-river-se-juega-en-dubai-a7uV51T6S6jK/",
+      "title": "Atento, Boca: ¿la final de la Supercopa Internacional ante River se juega en Dubái?",
+      "ts": "2026-12-20T17:07:55.010230+00:00",
+      "video": "9-XD0uFA8mY"
     }
   ],
   "recent_styles": [
-    {
-      "format": "resumen",
-      "hook": "dato",
-      "opening": "Boca podría tener dos nuevos Superclásicos por títulos oficiales contra River en el calendario.",
-      "ts": "2026-12-18T10:08:39.095133+00:00"
-    },
     {
       "format": "debate",
       "hook": "si_te_perdiste",
@@ -569,19 +575,15 @@
       "hook": "si_te_perdiste",
       "opening": "Si estuviste desconectado en las últimas horas, prestá mucha atención a todo lo que pasó en el mundo Boca.",
       "ts": "2026-12-20T09:08:41.906534+00:00"
+    },
+    {
+      "format": "debate",
+      "hook": "dato",
+      "opening": "¡La Supercopa Internacional 2027 entre Boca y River podría disputarse en Dubái!",
+      "ts": "2026-12-20T17:07:55.010230+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-18T18:07:44.854573+00:00",
-      "video": "2EAv1RVjy_o",
-      "title": "Boca blindó a dos joyas de inferiores hasta 2029",
-      "script": "¿Conocés a las dos joyas de las inferiores que Boca acaba de blindar a largo plazo? La dirigencia le firmó el primer contrato profesional hasta el treinta y uno de diciembre de dos mil veintinueve a Ignacio Moroni y León Astrada, dos mediocampistas de la categoría dos mil nueve. Moroni juega como volante derecho y Astrada es zurdo, aportando variantes distintas en la mitad de la cancha. La gran novedad es que Rodolfo Arruabarrena los convocó formalmente para arrancar la pretemporada con el plantel profesional el próximo dos de enero en el predio de Ezeiza. Además, en el mercado de pases surgió un interés concreto por Tiago Palacios. Si bancás a los pibes de la cantera, unite a la comunidad y suscribite.",
-      "topics": [
-        "Boca blindó a dos juveniles que Arruabarrena convocó para la pretemporada",
-        "Boca hoy: fechas de la Recopa, el interés por Tiago Palacios y varias mejoras de contrato"
-      ]
-    },
     {
       "ts": "2026-12-19T01:30:43.708286+00:00",
       "video": "0dg3WFheSvg",
@@ -636,6 +638,16 @@
         "Racing venció a Boca en una definición infartante en los penales, ganó el Trofeo de Campeones y jugará la Libertadores de 2027",
         "Boca lo dio ocho veces a préstamo en diez años, quedó libre este año y se convirtió en héroe del ascenso de Deportivo Madryn a Primera",
         "Racing conquistó el Trofeo de Campeonas ante Boca por penales y accedió por primera vez a la Copa Libertadores Femenina"
+      ]
+    },
+    {
+      "ts": "2026-12-20T17:07:55.010230+00:00",
+      "video": "9-XD0uFA8mY",
+      "title": "¿Dubái para la Supercopa? y la Copa Argentina con 64 equipos",
+      "script": "¡La Supercopa Internacional 2027 entre Boca y River podría disputarse en Dubái! Según informó Planeta Boca Juniors, la AFA está evaluando que el duelo se juegue en la ciudad de los rascacielos, aunque todavía no hay confirmación oficial. Mientras tanto, la Copa Argentina 2027 ya tiene definidos sus 64 participantes. El torneo reunirá a los 30 equipos de la Liga Profesional 2026, los 15 mejores de la Primera Nacional, cinco de la Primera B Metropolitana, cuatro de la Primera C y diez del Torneo Federal, sin equipos debutantes, y se jugará en 63 partidos entre enero y diciembre. ¿Creés que jugar la Supercopa en Dubái le da un plus al clásico o preferís que siga en Argentina? Si te copa estar al día con todo lo xeneize, animate y suscribite al canal.",
+      "topics": [
+        "Copa Argentina 2027: los 64 equipos clasificados y cuándo es el sorteo",
+        "Atento, Boca: ¿la final de la Supercopa Internacional ante River se juega en Dubái?"
       ]
     }
   ]
