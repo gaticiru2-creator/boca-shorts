@@ -482,16 +482,27 @@
       "title": "Oferta a Boca por Camilo Rey Domenech: se acerca su salida",
       "ts": "2026-12-19T17:05:43.318725+00:00",
       "video": "W1cb0NAdsuw"
+    },
+    {
+      "id": "https://www.ole.com.ar/futbol-primera/river-campeon-trofeodecampeones-finales-boca-supercopaargentina-supercopainternacional_0_k39fAeyIt7.html",
+      "title": "Tras el Trofeo de Campeones, todas las finales en las que se enfrentarán River y Boca",
+      "ts": "2026-12-20T01:04:36.813867+00:00",
+      "video": "X5qFkln8-eg"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/carlospalacios-colocolo-fernandoortiz-boca-blancoynegro-anibalmosa-copalibertadores-pablolecler-estadiomonumental-juanromanriquelme-chile-xeneize-gimnasiadelaplata-mercadodepases_0_RjLOk9DbYX.html",
+      "title": "Qué dicen en Chile sobre el pase de Carlos Palacios de Boca a Colo Colo",
+      "ts": "2026-12-20T01:04:36.813867+00:00",
+      "video": "X5qFkln8-eg"
+    },
+    {
+      "id": "https://www.ole.com.ar/fuera-de-juego/bonucci-chiellini-buffon-tevez-bombonera-despedida-foto_0_SmJsTCfHob.html",
+      "title": "Visita de lujo: Buffon, Bonucci y Chiellini fueron a la Bombonera antes de la despedida de Tevez",
+      "ts": "2026-12-20T01:04:36.813867+00:00",
+      "video": "X5qFkln8-eg"
     }
   ],
   "recent_styles": [
-    {
-      "format": "tres_cosas",
-      "hook": "contraste",
-      "opening": "¡Alerta en Boca!",
-      "ts": "2026-12-18T00:00:11.858342+00:00",
-      "manual": true
-    },
     {
       "format": "a_fondo",
       "hook": "atencion",
@@ -534,21 +545,15 @@
       "hook": "contraste",
       "opening": "Boca tenía a Matías Galarza como el gran elegido para el mediocampo, pero la negociación quedó totalmente frenada por una condición inespera",
       "ts": "2026-12-19T17:05:43.318725+00:00"
+    },
+    {
+      "format": "tres_cosas",
+      "hook": "pregunta",
+      "opening": "¿Te enteraste de las novedades que sacudieron la actualidad azul y oro?",
+      "ts": "2026-12-20T01:04:36.813867+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-18T10:08:39.095133+00:00",
-      "video": "FIUI37x4cFA",
-      "title": "¿Dos Superclásicos en puerta y novedades con Tevez y Merentiel?",
-      "script": "Boca podría tener dos nuevos Superclásicos por títulos oficiales contra River en el calendario. Si el conjunto de Núñez le gana este sábado la final del Trofeo de Campeones a Belgrano en Córdoba, obtendrá el boleto a la Supercopa Argentina y a la Supercopa Internacional, abriendo dos finales directas frente al Xeneize. Por otro lado, la despedida de Carlos Tevez de este domingo en la Bombonera confirmó a Carlos Bianchi y Roberto Mancini como técnicos de los equipos, con Lionel Messi y Juan Román Riquelme en la cancha. Además, Carlitos confesó que sueña con dirigir al club. Por último, Claudio Úbeda respaldó públicamente a Miguel Merentiel en plena negociación por su renovación de contrato. Para estar al tanto de toda la actualidad azul y oro, suscribite.",
-      "topics": [
-        "Despedida de Carlos Tevez: hora, TV, lista de invitados y todos los detalles",
-        "Tevez con Olé: el sueño de dirigir Boca, el fútbol potrero, “el tiempo de Román”, Maradona y los secretos de un carrerón",
-        "Superclásicos a la vista: los dos títulos que podría definir River Plate ante Boca Juniors si gana el Trofeo de Campeones",
-        "Boca hoy: Úbeda respaldó a Merentiel, volvió a hablar Riquelme y la lesión de Ayrton Costa"
-      ]
-    },
     {
       "ts": "2026-12-18T15:45:48.643359+00:00",
       "video": "Y7-n3NHs6Rc",
@@ -599,6 +604,17 @@
         "Boca hoy: la traba por Matías Galarza, renovaciones y posible salida de Rey Domenech",
         "Conflicto por Galarza: el pedido de Talleres que Boca no aceptará",
         "Oferta a Boca por Camilo Rey Domenech: se acerca su salida"
+      ]
+    },
+    {
+      "ts": "2026-12-20T01:04:36.813867+00:00",
+      "video": "X5qFkln8-eg",
+      "title": "Tres noticias clave: dos finales confirmadas, Palacios y visitas top",
+      "script": "¿Te enteraste de las novedades que sacudieron la actualidad azul y oro? Acá tenés tres cosas fundamentales que tenés que saber. Primero, hay actualización clave sobre las finales: con la goleada de River a Belgrano, quedaron confirmados dos nuevos Superclásicos oficiales para dos mil veintisiete por la Supercopa Argentina y la Supercopa Internacional. Segundo, según versiones que llegan desde Chile, Carlos Palacios estuvo en el estadio de Colo Colo reunido con el presidente Aníbal Mosa y el entrenador Fernando Ortiz para evaluar un posible regreso. Y tercero, una visita de lujo: Gianluigi Buffon, Leonardo Bonucci y Giorgio Chiellini recorrieron la Bombonera y posaron felices en la previa de la fiesta homenaje a Carlos Tevez. Si llevás estos colores en el corazón, no dejes de suscribirte a nuestro canal.",
+      "topics": [
+        "Tras el Trofeo de Campeones, todas las finales en las que se enfrentarán River y Boca",
+        "Qué dicen en Chile sobre el pase de Carlos Palacios de Boca a Colo Colo",
+        "Visita de lujo: Buffon, Bonucci y Chiellini fueron a la Bombonera antes de la despedida de Tevez"
       ]
     }
   ]
