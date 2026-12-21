@@ -566,15 +566,21 @@
       "title": "Boca hoy: la despedida de Tevez, Ángel Romero tiene nuevo club y finales con River",
       "ts": "2026-12-21T09:03:57.199381+00:00",
       "video": "xKgq4r2qymA"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/paredes-bianchi-papelito-bombonera_0_5KcjkpowGq.html",
+      "title": "Se supo: qué le anotó Bianchi a Paredes en un papelito en medio de la Bombonera",
+      "ts": "2026-12-21T17:08:28.553552+00:00",
+      "video": "Tn_0m9L_1M8"
+    },
+    {
+      "id": "https://www.ole.com.ar/maradona/diegoarmandomaradona-carlitostevez-bombonera-rioferdinand_0_2GfaGdlxFx.html",
+      "title": "La reacción de Rio Ferdinand al video de su beso a la camiseta de Maradona que usó Tevez en su despedida",
+      "ts": "2026-12-21T17:08:28.553552+00:00",
+      "video": "Tn_0m9L_1M8"
     }
   ],
   "recent_styles": [
-    {
-      "format": "tres_cosas",
-      "hook": "numero",
-      "opening": "Dos años de suspensión recibió Jefté, marcador de punta de Palmeiras, y acá van tres cosas que tenés que saber del mundo xeneize.",
-      "ts": "2026-12-19T01:30:43.708286+00:00"
-    },
     {
       "format": "resumen",
       "hook": "dato",
@@ -616,20 +622,15 @@
       "hook": "contraste",
       "opening": "Se hablaba de una Bombonera de 80 mil, pero Boca la dejó en pausa y ya anunció el sorteo del fixture 2027.",
       "ts": "2026-12-21T09:03:57.199381+00:00"
+    },
+    {
+      "format": "a_fondo",
+      "hook": "pregunta",
+      "opening": "¿Querés saber qué decía realmente el papelito que Carlos Bianchi le mostró a Leandro Paredes?",
+      "ts": "2026-12-21T17:08:28.553552+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-19T17:05:43.318725+00:00",
-      "video": "W1cb0NAdsuw",
-      "title": "Se traba la llegada de Matías Galarza a Boca",
-      "script": "Boca tenía a Matías Galarza como el gran elegido para el mediocampo, pero la negociación quedó totalmente frenada por una condición inesperada de Talleres. El club cordobés pretende que el Xeneize retire la demanda judicial por el caso de Cristian Pavón y resigne la totalidad del dinero reclamado para recién ahí sentarse a negociar por el volante. En la Ribera ya tienen una postura firme y no piensan aceptar semejante exigencia, lo que pone en serio peligro su llegada para el armado del equipo. Además, Universidad de Chile, dirigida por Fernando Gago, presentó una oferta para llevarse a préstamo al mediocampista Camilo Rey Domenech con una opción de compra por el cincuenta por ciento del pase. Si querés enterarte de cada novedad del mercado de pases, hacé click y animate a suscribirte.",
-      "topics": [
-        "Boca hoy: la traba por Matías Galarza, renovaciones y posible salida de Rey Domenech",
-        "Conflicto por Galarza: el pedido de Talleres que Boca no aceptará",
-        "Oferta a Boca por Camilo Rey Domenech: se acerca su salida"
-      ]
-    },
     {
       "ts": "2026-12-20T01:04:36.813867+00:00",
       "video": "X5qFkln8-eg",
@@ -682,6 +683,16 @@
         "Sorteos de la Liga Profesional y de la Copa Argentina: día, horario y todos los participantes",
         "La decisión que tomó Boca Juniors sobre el anuncio de la ampliación de la Bombonera",
         "Boca hoy: la despedida de Tevez, Ángel Romero tiene nuevo club y finales con River"
+      ]
+    },
+    {
+      "ts": "2026-12-21T17:08:28.553552+00:00",
+      "video": "Tn_0m9L_1M8",
+      "title": "El misterio del papelito de Bianchi a Paredes en la Bombonera",
+      "script": "¿Querés saber qué decía realmente el papelito que Carlos Bianchi le mostró a Leandro Paredes? Durante el homenaje de Carlos Tevez en el Templo, una imagen en la mitad de la cancha captó la atención de todos: el Virrey anotaba concentrado en una pequeña hoja y se la compartía al volante xeneize, despertando todo tipo de teorías entre los hinchas. Finalmente se develó el misterio: el histórico entrenador redactó a mano nada menos que la alineación del equipo para el partido. Además, en esa misma fiesta, el inglés Rio Ferdinand conmovió a la gente al besar la mítica camiseta de Diego Maradona de 1981, luego de que Carlitos se la pusiera pasados los diez minutos. Si te apasiona estar enterado de cada detalle del club de tus amores, no dudes en suscribirte.",
+      "topics": [
+        "Se supo: qué le anotó Bianchi a Paredes en un papelito en medio de la Bombonera",
+        "La reacción de Rio Ferdinand al video de su beso a la camiseta de Maradona que usó Tevez en su despedida"
       ]
     }
   ]
