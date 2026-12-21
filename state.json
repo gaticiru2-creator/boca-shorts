@@ -530,16 +530,27 @@
       "title": "Atento, Boca: ¿la final de la Supercopa Internacional ante River se juega en Dubái?",
       "ts": "2026-12-20T17:07:55.010230+00:00",
       "video": "9-XD0uFA8mY"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/riquelme-jugo-despedida-tevez-vio-palco_0_Z650n6K2Qd.html",
+      "title": "Riquelme no jugó en la despedida de Tevez pero lo vio desde el palco",
+      "ts": "2026-12-21T01:03:58.014880+00:00",
+      "video": "oYEKUmAHAL4"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/martin-palermo-video-penales-errados-buffon-despedida-tevez-boca_0_EErc2ocCPg.html",
+      "title": "Palermo y un momentazo en la despedida de Tevez: Buffon le atajó dos penales y metió el tercero",
+      "ts": "2026-12-21T01:03:58.014880+00:00",
+      "video": "oYEKUmAHAL4"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/perlas-messi-zurdazo-gol-cabeza-asistencia-dt_0_cQNpxWIKOA.html",
+      "title": "Las perlas de Messi: gol de cabeza, picándola y hasta una asistencia ¡a su DT!",
+      "ts": "2026-12-21T01:03:58.014880+00:00",
+      "video": "oYEKUmAHAL4"
     }
   ],
   "recent_styles": [
-    {
-      "format": "debate",
-      "hook": "si_te_perdiste",
-      "opening": "¡Ojo en Boca!",
-      "ts": "2026-12-18T15:45:48.643359+00:00",
-      "manual": true
-    },
     {
       "format": "a_fondo",
       "hook": "pregunta",
@@ -581,21 +592,15 @@
       "hook": "dato",
       "opening": "¡La Supercopa Internacional 2027 entre Boca y River podría disputarse en Dubái!",
       "ts": "2026-12-20T17:07:55.010230+00:00"
+    },
+    {
+      "format": "tres_cosas",
+      "hook": "atencion",
+      "opening": "¡Paren los oídos, Boca!",
+      "ts": "2026-12-21T01:03:58.014880+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-19T01:30:43.708286+00:00",
-      "video": "0dg3WFheSvg",
-      "title": "Tres noticias clave: sanción en Brasil, Ibarra y fiesta con Tevez",
-      "script": "Dos años de suspensión recibió Jefté, marcador de punta de Palmeiras, y acá van tres cosas que tenés que saber del mundo xeneize. Primero, la Agencia Mundial Antidopaje castigó al defensor del club brasileño por consumo de furosemida, dejándolo inhabilitado por veinticuatro meses justo antes de la serie continental contra Boca. Segundo, Hugo Ibarra volvió a correr en una cancha durante una clínica de entrenamiento en Oberá, compartiendo sus vivencias con jóvenes futbolistas misioneros a sus cincuenta y dos años. Y tercero, el francés Patrice Evra llegó a la Argentina para acompañar a Carlos Tevez y se animó a patear disparos frente al Obelisco antes de pisar el césped de la Bombonera. Si querés bancar este proyecto bien bostero, suscribite para enterarte de cada novedad al instante.",
-      "topics": [
-        "La nueva vida del Negro Ibarra lejos de la Bombonera",
-        "Dos años de suspensión por doping para un jugador de Palmeiras",
-        "El invitado europeo a la despedida de Tevez que cumplirá el sueño de jugar en la Bombonera",
-        "Video: Carlos Tevez se subió al Obelisco y pateó penales con Patrice Evra, Park-Ji sung y Wanchope Ábila"
-      ]
-    },
     {
       "ts": "2026-12-19T09:05:36.974728+00:00",
       "video": "IjN2HAWbpl0",
@@ -648,6 +653,17 @@
       "topics": [
         "Copa Argentina 2027: los 64 equipos clasificados y cuándo es el sorteo",
         "Atento, Boca: ¿la final de la Supercopa Internacional ante River se juega en Dubái?"
+      ]
+    },
+    {
+      "ts": "2026-12-21T01:03:58.014880+00:00",
+      "video": "oYEKUmAHAL4",
+      "title": "Riquelme en el palco, Palermo vs Buffón y Messi en la despedida",
+      "script": "¡Paren los oídos, Boca! Primero, el presidente Juan Román Riquelme estuvo en la despedida de Carlos Tevez, pero no jugó porque su operación de rodilla aún le causa molestias, así que lo vio desde el palco de la Bombonera. Segundo, Martín Palermo protagonizó un duelo de penales contra Gianluigi Buffón: falló dos disparos y tuvo que lanzar un tercero para vencer al arquero italiano. Tercero, Lionel Messi se lució en el partido, anotó el primer gol a los ocho minutos y, después, dio una asistencia al técnico, cerrando la victoria del equipo de Tevez. Eso fue todo por hoy, quedate al tanto y suscribite al canal para no perderte nada.",
+      "topics": [
+        "Riquelme no jugó en la despedida de Tevez pero lo vio desde el palco",
+        "Palermo y un momentazo en la despedida de Tevez: Buffon le atajó dos penales y metió el tercero",
+        "Las perlas de Messi: gol de cabeza, picándola y hasta una asistencia ¡a su DT!"
       ]
     }
   ]
