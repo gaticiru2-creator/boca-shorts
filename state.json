@@ -548,15 +548,27 @@
       "title": "Las perlas de Messi: gol de cabeza, picándola y hasta una asistencia ¡a su DT!",
       "ts": "2026-12-21T01:03:58.014880+00:00",
       "video": "oYEKUmAHAL4"
+    },
+    {
+      "id": "https://www.ole.com.ar/futbol-primera/sorteos-liga-profesional-copa-argentina-dia-hora-tv-ver-equipos-participantes_0_vm2rTx94jV.html",
+      "title": "Sorteos de la Liga Profesional y de la Copa Argentina: día, horario y todos los participantes",
+      "ts": "2026-12-21T09:03:57.199381+00:00",
+      "video": "xKgq4r2qymA"
+    },
+    {
+      "id": "https://www.infobae.com/deportes/2026/12/21/la-decision-que-tomo-boca-juniors-sobre-el-anuncio-de-la-ampliacion-de-la-bombonera/",
+      "title": "La decisión que tomó Boca Juniors sobre el anuncio de la ampliación de la Bombonera",
+      "ts": "2026-12-21T09:03:57.199381+00:00",
+      "video": "xKgq4r2qymA"
+    },
+    {
+      "id": "https://bolavip.com/ar/boca/boca-hoy-la-despedida-de-tevez-angel-romero-tiene-nuevo-club-y-finales-con-river",
+      "title": "Boca hoy: la despedida de Tevez, Ángel Romero tiene nuevo club y finales con River",
+      "ts": "2026-12-21T09:03:57.199381+00:00",
+      "video": "xKgq4r2qymA"
     }
   ],
   "recent_styles": [
-    {
-      "format": "a_fondo",
-      "hook": "pregunta",
-      "opening": "¿Conocés a las dos joyas de las inferiores que Boca acaba de blindar a largo plazo?",
-      "ts": "2026-12-18T18:07:44.854573+00:00"
-    },
     {
       "format": "tres_cosas",
       "hook": "numero",
@@ -598,20 +610,15 @@
       "hook": "atencion",
       "opening": "¡Paren los oídos, Boca!",
       "ts": "2026-12-21T01:03:58.014880+00:00"
+    },
+    {
+      "format": "ultimo_momento",
+      "hook": "contraste",
+      "opening": "Se hablaba de una Bombonera de 80 mil, pero Boca la dejó en pausa y ya anunció el sorteo del fixture 2027.",
+      "ts": "2026-12-21T09:03:57.199381+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-19T09:05:36.974728+00:00",
-      "video": "IjN2HAWbpl0",
-      "title": "Boca define una nueva final y novedades claves del mercado",
-      "script": "Boca y Nacional están a un paso de disputar una final internacional en enero por la Supercopa Río de la Plata. La AFA y la federación uruguaya negocian para que este choque oficial entre campeones sea a partido único en el mítico Estadio Centenario de Montevideo, con el dieciséis de enero como fecha más firme en el borrador. Por otro lado, Cristian Medina tendría su futuro en el Inter Miami junto a Lionel Messi: tras descender con Botafogo a la Serie B de Brasil, el volante surgido del club descartó de plano cualquier oferta de River. Además, hay acuerdo cerrado para que Rodrigo Battaglia siga en el plantel y extienda su contrato formalmente hasta diciembre de dos mil veintisiete. Para sumarte a esta pasión azul y oro todos los días, no dudes en suscribirte.",
-      "topics": [
-        "Rodrigo Battaglia acordó la renovación de su contrato con Boca",
-        "Toma fuerza la final entre Boca y Nacional por un título internacional: cuándo y dónde se jugaría",
-        "Inter Miami corre con ventaja para quedarse con el pase de Cristian Medina: por qué River no es opción"
-      ]
-    },
     {
       "ts": "2026-12-19T17:05:43.318725+00:00",
       "video": "W1cb0NAdsuw",
@@ -664,6 +671,17 @@
         "Riquelme no jugó en la despedida de Tevez pero lo vio desde el palco",
         "Palermo y un momentazo en la despedida de Tevez: Buffon le atajó dos penales y metió el tercero",
         "Las perlas de Messi: gol de cabeza, picándola y hasta una asistencia ¡a su DT!"
+      ]
+    },
+    {
+      "ts": "2026-12-21T09:03:57.199381+00:00",
+      "video": "xKgq4r2qymA",
+      "title": "Bombonera en pausa y ya se define el fixture 2027",
+      "script": "Se hablaba de una Bombonera de 80 mil, pero Boca la dejó en pausa y ya anunció el sorteo del fixture 2027. El martes se realizará el sorteo de la Liga Profesional y de la Copa Argentina, definiendo los partidos y horarios de los 30 equipos de la máxima categoría y los 64 participantes del torneo nacional. En la última reunión del club se decidió postergar el anuncio oficial de la ampliación del estadio, pese a la aprobación de la CNRT para las torres y puentes. Por otro lado, Ángel Romero confirmó que ya tiene nuevo club, aunque aún no se reveló el equipo. Si querés estar al día con todo lo xeneíz, animate a suscribirte.",
+      "topics": [
+        "Sorteos de la Liga Profesional y de la Copa Argentina: día, horario y todos los participantes",
+        "La decisión que tomó Boca Juniors sobre el anuncio de la ampliación de la Bombonera",
+        "Boca hoy: la despedida de Tevez, Ángel Romero tiene nuevo club y finales con River"
       ]
     }
   ]
