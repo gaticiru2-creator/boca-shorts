@@ -596,15 +596,44 @@
       "title": "Boca preguntó por Ignacio Ovando y River también lo quiere",
       "ts": "2026-12-22T02:05:07.964184+00:00",
       "video": "u8JDKTndXX8"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM0owcXE0YmZvU0h4QXNUUVJ6WTFobGNOdnJxUUJGQlRtQ080OWE2QmliLVU3M0VpeFhhY2hpLWIyZVBwQVhUdFU5ODUtWjZRX0FZN3lmcDRuVl95ZUdObHNpdVV1VzhTcGF0NzRKRHVBX1hTeV8tVUdVWHE1djV4MzIzZ3hyVzJlV2hZVDlIeFFqZ3lSMkJFY3JUbkVoY2ZnYWI1LVhjaFptWHB1MGc?oc=5",
+      "title": "Juan Román Riquelme recibió el Olimpia de Brillante 2026 por su trayectoria",
+      "ts": "2026-12-22T04:59:20.394133+00:00",
+      "video": "_31VSjgZnhs",
+      "manual": true
+    },
+    {
+      "id": "https://www.ole.com.ar/poli/leandro-paredes-olimpia-oro-premios_0_KlHKxLUFMf.html",
+      "title": "Leandro Paredes ganó el Olimpia de Oro que lo consagró como el mejor deportista argentino del 2026",
+      "ts": "2026-12-22T04:59:20.394133+00:00",
+      "video": "_31VSjgZnhs",
+      "manual": true
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxObmR2SmY2NnNNNVRJSFJQdkJYU2J5d0I0NDlYbjlHdTYzU3RXZjdSMVE1V056QWFIdHdoUnR1MlZNUGtGekxDYkxsandFTHlvYlE5UHhHQWplWEYtY2pJdkswVE1mV2QtSGdWMUk2QV9tMGZ5TGpRN2plekV5MGRrSzhuWktJSXl6Z0tJRkZsU0lhTjEyYXJlNHZQTXhoa3YzelRRMzNfT1pmVkZqMDY2cmJrQXJJdklfd2trUDJ5MWhvM3dYbV9LM1RYbUYwOUpoRHAwTEJtblo3YTlSbXNrWG5yOUx3RkJhTEk5dm1pSW91enVxR1d6Rl8zZG9Qd0lNOUFWTW5veV9icWc?oc=5",
+      "title": "Leandro Paredes hizo historia en Boca: segundo Olimpia de Oro xeneize y fin a una espera de nueve años en el de Plata",
+      "ts": "2026-12-22T04:59:20.394133+00:00",
+      "video": "_31VSjgZnhs",
+      "manual": true
+    },
+    {
+      "id": "https://bolavip.com/ar/futbolargentino/lionel-messi-y-leandro-paredes-ganadores-del-olimpia-de-plata-en-futbol",
+      "title": "Leandro Paredes, ganador del Olimpia de Oro 2026",
+      "ts": "2026-12-22T04:59:20.394133+00:00",
+      "video": "_31VSjgZnhs",
+      "manual": true
+    },
+    {
+      "id": "https://www.infobae.com/deportes/2026/12/22/leandro-paredes-logro-el-olimpia-de-oro-los-premios-para-messi-colapinto-faustino-oro-y-todos-los-ganadores/",
+      "title": "Leandro Paredes logró el Olimpia de Oro: los premios para Messi, Colapinto, Faustino Oro y todos los ganadores",
+      "ts": "2026-12-22T04:59:20.394133+00:00",
+      "video": "_31VSjgZnhs",
+      "manual": true
     }
   ],
   "recent_styles": [
-    {
-      "format": "a_fondo",
-      "hook": "contraste",
-      "opening": "Boca tenía a Matías Galarza como el gran elegido para el mediocampo, pero la negociación quedó totalmente frenada por una condición inespera",
-      "ts": "2026-12-19T17:05:43.318725+00:00"
-    },
     {
       "format": "tres_cosas",
       "hook": "pregunta",
@@ -646,20 +675,16 @@
       "hook": "si_te_perdiste",
       "opening": "Si anduviste colgado con la rutina y no miraste las noticias de Boca, acá te resumo tres temas clave del día.",
       "ts": "2026-12-22T02:05:07.964184+00:00"
+    },
+    {
+      "format": "a_fondo",
+      "hook": "atencion",
+      "opening": "¡Atención bosteros, noche histórica para el orgullo xeneize!",
+      "ts": "2026-12-22T04:59:20.394133+00:00",
+      "manual": true
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-20T09:08:41.906534+00:00",
-      "video": "LWADU6Pn2xc",
-      "title": "Final femenina por penales y el festejo de un ex Boca",
-      "script": "Si estuviste desconectado en las últimas horas, prestá mucha atención a todo lo que pasó en el mundo Boca. En el fútbol femenino, las Gladiadoras cayeron en la final del Trofeo de Campeonas frente a Racing en el estadio Centenario de Quilmes. Después de igualar sin goles en el tiempo regular, la definición terminó siete a seis en una tanda de penales infartante, y el conjunto de Avellaneda se quedó con la clasificación a la Copa Libertadores. Por otro lado, Nazareno Solís, que perteneció una década a la institución con ocho préstamos y quedó libre recientemente, marcó un doblete histórico con Deportivo Madryn frente a Colón para lograr el ascenso a Primera División. Para seguir bien de cerca el día a día xeneize, sumate ahora mismo y suscribite al canal.",
-      "topics": [
-        "Racing venció a Boca en una definición infartante en los penales, ganó el Trofeo de Campeones y jugará la Libertadores de 2027",
-        "Boca lo dio ocho veces a préstamo en diez años, quedó libre este año y se convirtió en héroe del ascenso de Deportivo Madryn a Primera",
-        "Racing conquistó el Trofeo de Campeonas ante Boca por penales y accedió por primera vez a la Copa Libertadores Femenina"
-      ]
-    },
     {
       "ts": "2026-12-20T17:07:55.010230+00:00",
       "video": "9-XD0uFA8mY",
@@ -712,6 +737,20 @@
         "Boca, más cerca de perder a Betsson: entra en vigencia la ley contra la ludopatía",
         "Boca preguntó por Ignacio Ovando y River también lo quiere"
       ]
+    },
+    {
+      "ts": "2026-12-22T04:59:20.394133+00:00",
+      "video": "_31VSjgZnhs",
+      "title": "¡Leandro Paredes ganó el Olimpia de Oro 2026!",
+      "script": "¡Atención bosteros, noche histórica para el orgullo xeneize! Leandro Paredes fue consagrado con el Olimpia de Oro como el mejor deportista argentino de 2026. En la tradicional gala en Tango Porteño, el volante y capitán de Boca se llevó todos los aplausos. Primero alzó la estatuilla de Plata en fútbol compartida con Lionel Messi, y para coronar la ceremonia recibió la distinción dorada. Con este reconocimiento histórico, Paredes se convirtió en el segundo jugador en la historia del club en quedarse con el Olimpia de Oro, cortando una racha de nueve años sin el de Plata para el Xeneize. En la misma velada, Juan Román Riquelme fue distinguido con el Olimpia de Brillante por su trayectoria. Si llevás estos colores en el pecho, suscribite al canal para bancar este espacio.",
+      "topics": [
+        "Juan Román Riquelme recibió el Olimpia de Brillante 2026 por su trayectoria",
+        "Leandro Paredes ganó el Olimpia de Oro que lo consagró como el mejor deportista argentino del 2026",
+        "Leandro Paredes hizo historia en Boca: segundo Olimpia de Oro xeneize y fin a una espera de nueve años en el de Plata",
+        "Leandro Paredes, ganador del Olimpia de Oro 2026",
+        "Leandro Paredes logró el Olimpia de Oro: los premios para Messi, Colapinto, Faustino Oro y todos los ganadores"
+      ],
+      "manual": true
     }
   ]
 }
