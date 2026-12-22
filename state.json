@@ -655,15 +655,45 @@
       "title": "Las sedes que podrían albergar el Boca vs. River de la Supercopa Internacional",
       "ts": "2026-12-22T10:14:16.608411+00:00",
       "video": "-NL7BDoaRbs"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/boca-copa-argentina-debuta-campeon_0_YQYqbERT6x.html",
+      "title": "Boca ya tiene rival en la Copa Argentina: contra quién debuta el campeón",
+      "ts": "2026-12-22T18:58:46.074329+00:00",
+      "video": "4H7K5F0XFTU"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/pedido-vasco-primera-renovacion-contrato-boca-2027_0_4jWjykIuZI.html",
+      "title": "Boca renovó el contrato a un jugador que el Vasco considera importante para 2027",
+      "ts": "2026-12-22T18:58:46.074329+00:00",
+      "video": "4H7K5F0XFTU"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/boca-camiseta-foto-viral-tendencia-lamine-yamal-barcelona-redes-sociales_0_bd7uS60DXj.html",
+      "title": "Lamine Yamal, con la camiseta de Boca: la lista de figuras mundiales seducida por el azul y oro",
+      "ts": "2026-12-22T18:58:46.074329+00:00",
+      "video": "4H7K5F0XFTU"
+    },
+    {
+      "id": "https://www.infobae.com/deportes/2026/12/22/se-sortea-el-fixture-de-los-torneos-de-primera-division-de-2027-todo-lo-que-hay-que-saber/",
+      "title": "Se sorteó el fixture de los torneos de Primera División de 2027: el Superclásico entre Boca y River será en la fecha 10",
+      "ts": "2026-12-22T18:58:46.074329+00:00",
+      "video": "4H7K5F0XFTU"
+    },
+    {
+      "id": "https://lanumero12.com.ar/boca-atenas-de-rio-cuarto-copa-argentina-2027/",
+      "title": "Boca debutará ante Atenas de Río Cuarto en la Copa Argentina 2027",
+      "ts": "2026-12-22T18:58:46.074329+00:00",
+      "video": "4H7K5F0XFTU"
+    },
+    {
+      "id": "https://lanumero12.com.ar/cuando-debuta-boca-apertura-2027/",
+      "title": "Cuándo debuta Boca en el Torneo Apertura 2027: fecha y rival",
+      "ts": "2026-12-22T18:58:46.074329+00:00",
+      "video": "4H7K5F0XFTU"
     }
   ],
   "recent_styles": [
-    {
-      "format": "ultimo_momento",
-      "hook": "si_te_perdiste",
-      "opening": "Si estuviste desconectado en las últimas horas, prestá mucha atención a todo lo que pasó en el mundo Boca.",
-      "ts": "2026-12-20T09:08:41.906534+00:00"
-    },
     {
       "format": "debate",
       "hook": "dato",
@@ -706,20 +736,15 @@
       "hook": "numero",
       "opening": "Diez fue el número que Carlos Tevez llevó en la espalda y desató un guiño inesperado de Vinicius Jr hacia Boca.",
       "ts": "2026-12-22T10:14:16.608411+00:00"
+    },
+    {
+      "format": "tres_cosas",
+      "hook": "pregunta",
+      "opening": "¿Ya sabés cómo arranca la agenda xeneize para el comienzo del próximo año?",
+      "ts": "2026-12-22T18:58:46.074329+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-21T01:03:58.014880+00:00",
-      "video": "oYEKUmAHAL4",
-      "title": "Riquelme en el palco, Palermo vs Buffón y Messi en la despedida",
-      "script": "¡Paren los oídos, Boca! Primero, el presidente Juan Román Riquelme estuvo en la despedida de Carlos Tevez, pero no jugó porque su operación de rodilla aún le causa molestias, así que lo vio desde el palco de la Bombonera. Segundo, Martín Palermo protagonizó un duelo de penales contra Gianluigi Buffón: falló dos disparos y tuvo que lanzar un tercero para vencer al arquero italiano. Tercero, Lionel Messi se lució en el partido, anotó el primer gol a los ocho minutos y, después, dio una asistencia al técnico, cerrando la victoria del equipo de Tevez. Eso fue todo por hoy, quedate al tanto y suscribite al canal para no perderte nada.",
-      "topics": [
-        "Riquelme no jugó en la despedida de Tevez pero lo vio desde el palco",
-        "Palermo y un momentazo en la despedida de Tevez: Buffon le atajó dos penales y metió el tercero",
-        "Las perlas de Messi: gol de cabeza, picándola y hasta una asistencia ¡a su DT!"
-      ]
-    },
     {
       "ts": "2026-12-21T09:03:57.199381+00:00",
       "video": "xKgq4r2qymA",
@@ -776,6 +801,20 @@
         "El video de la intimidad de la despedida de Tevez, con Riquelme y Messi como protagonistas",
         "El video inédito de Boca con la intimidad del reencuentro entre Riquelme y las leyendas del fútbol mundial en la despedida de Tevez",
         "Las sedes que podrían albergar el Boca vs. River de la Supercopa Internacional"
+      ]
+    },
+    {
+      "ts": "2026-12-22T18:58:46.074329+00:00",
+      "video": "4H7K5F0XFTU",
+      "title": "Rivales definidos para 2027, firma clave y el guiño de Yamal",
+      "script": "¿Ya sabés cómo arranca la agenda xeneize para el comienzo del próximo año? Acá te resumo tres novedades clave. Primero, quedó confirmado el calendario oficial: Boca debutará el 20 de enero contra Atenas de Río Cuarto por la Copa Argentina, visitará a Estudiantes de La Plata el 24 por el Torneo Apertura y recibirá a River en la fecha diez en la Bombonera. Segundo, Rodolfo Arruabarrena pidió la continuidad de Rodrigo Battaglia y el mediocampista ya tiene encaminada su renovación de contrato para la temporada 2027. Y tercero, el joven crack español Lamine Yamal revolucionó las redes sociales al mostrarse en Dubái con la camiseta azul y oro. Para acompañar la pasión de estos colores, acordate de suscribirte.",
+      "topics": [
+        "Boca ya tiene rival en la Copa Argentina: contra quién debuta el campeón",
+        "Boca renovó el contrato a un jugador que el Vasco considera importante para 2027",
+        "Lamine Yamal, con la camiseta de Boca: la lista de figuras mundiales seducida por el azul y oro",
+        "Se sorteó el fixture de los torneos de Primera División de 2027: el Superclásico entre Boca y River será en la fecha 10",
+        "Boca debutará ante Atenas de Río Cuarto en la Copa Argentina 2027",
+        "Cuándo debuta Boca en el Torneo Apertura 2027: fecha y rival"
       ]
     }
   ]
