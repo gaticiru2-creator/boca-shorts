@@ -578,15 +578,27 @@
       "title": "La reacción de Rio Ferdinand al video de su beso a la camiseta de Maradona que usó Tevez en su despedida",
       "ts": "2026-12-21T17:08:28.553552+00:00",
       "video": "Tn_0m9L_1M8"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/buena-noticia-boca-interes-tiago-palacios-formula-ascacibar_0_cee7lwRVjt.html",
+      "title": "El método Ascacibar que puede repetirse entre Boca y Estudiantes en la operación por Tiago Palacios",
+      "ts": "2026-12-22T02:05:07.964184+00:00",
+      "video": "u8JDKTndXX8"
+    },
+    {
+      "id": "https://lanumero12.com.ar/boca-mas-cerca-perder-betsson/",
+      "title": "Boca, más cerca de perder a Betsson: entra en vigencia la ley contra la ludopatía",
+      "ts": "2026-12-22T02:05:07.964184+00:00",
+      "video": "u8JDKTndXX8"
+    },
+    {
+      "id": "https://bolavip.com/ar/futbolargentino/boca-pregunto-por-ignacio-ovando-y-river-tambien-lo-quiere",
+      "title": "Boca preguntó por Ignacio Ovando y River también lo quiere",
+      "ts": "2026-12-22T02:05:07.964184+00:00",
+      "video": "u8JDKTndXX8"
     }
   ],
   "recent_styles": [
-    {
-      "format": "resumen",
-      "hook": "dato",
-      "opening": "Boca y Nacional están a un paso de disputar una final internacional en enero por la Supercopa Río de la Plata.",
-      "ts": "2026-12-19T09:05:36.974728+00:00"
-    },
     {
       "format": "a_fondo",
       "hook": "contraste",
@@ -628,20 +640,15 @@
       "hook": "pregunta",
       "opening": "¿Querés saber qué decía realmente el papelito que Carlos Bianchi le mostró a Leandro Paredes?",
       "ts": "2026-12-21T17:08:28.553552+00:00"
+    },
+    {
+      "format": "tres_cosas",
+      "hook": "si_te_perdiste",
+      "opening": "Si anduviste colgado con la rutina y no miraste las noticias de Boca, acá te resumo tres temas clave del día.",
+      "ts": "2026-12-22T02:05:07.964184+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-20T01:04:36.813867+00:00",
-      "video": "X5qFkln8-eg",
-      "title": "Tres noticias clave: dos finales confirmadas, Palacios y visitas top",
-      "script": "¿Te enteraste de las novedades que sacudieron la actualidad azul y oro? Acá tenés tres cosas fundamentales que tenés que saber. Primero, hay actualización clave sobre las finales: con la goleada de River a Belgrano, quedaron confirmados dos nuevos Superclásicos oficiales para dos mil veintisiete por la Supercopa Argentina y la Supercopa Internacional. Segundo, según versiones que llegan desde Chile, Carlos Palacios estuvo en el estadio de Colo Colo reunido con el presidente Aníbal Mosa y el entrenador Fernando Ortiz para evaluar un posible regreso. Y tercero, una visita de lujo: Gianluigi Buffon, Leonardo Bonucci y Giorgio Chiellini recorrieron la Bombonera y posaron felices en la previa de la fiesta homenaje a Carlos Tevez. Si llevás estos colores en el corazón, no dejes de suscribirte a nuestro canal.",
-      "topics": [
-        "Tras el Trofeo de Campeones, todas las finales en las que se enfrentarán River y Boca",
-        "Qué dicen en Chile sobre el pase de Carlos Palacios de Boca a Colo Colo",
-        "Visita de lujo: Buffon, Bonucci y Chiellini fueron a la Bombonera antes de la despedida de Tevez"
-      ]
-    },
     {
       "ts": "2026-12-20T09:08:41.906534+00:00",
       "video": "LWADU6Pn2xc",
@@ -693,6 +700,17 @@
       "topics": [
         "Se supo: qué le anotó Bianchi a Paredes en un papelito en medio de la Bombonera",
         "La reacción de Rio Ferdinand al video de su beso a la camiseta de Maradona que usó Tevez en su despedida"
+      ]
+    },
+    {
+      "ts": "2026-12-22T02:05:07.964184+00:00",
+      "video": "u8JDKTndXX8",
+      "title": "Boca negocia por Tiago Palacios, sondea a Ovando y Betsson en duda",
+      "script": "Si anduviste colgado con la rutina y no miraste las noticias de Boca, acá te resumo tres temas clave del día. Primero, en el mercado de pases, el club inició gestiones por Tiago Palacios, el volante de Estudiantes, y evalúa incluir al delantero Milton Giménez como parte de pago. Segundo, Boca consultó condiciones por Ignacio Ovando, el marcador central de diecinueve años de Rosario Central que también está en la mira de River. Y tercero, con la entrada en vigencia de la nueva ley contra la ludopatía en el deporte argentino, el club está muy cerca de perder a Betsson, su principal sponsor en el frente de la camiseta. Para acompañar al Xeneize con la posta de cada novedad, unite a la comunidad y suscribite.",
+      "topics": [
+        "El método Ascacibar que puede repetirse entre Boca y Estudiantes en la operación por Tiago Palacios",
+        "Boca, más cerca de perder a Betsson: entra en vigencia la ley contra la ludopatía",
+        "Boca preguntó por Ignacio Ovando y River también lo quiere"
       ]
     }
   ]
