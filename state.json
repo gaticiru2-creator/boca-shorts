@@ -631,15 +631,33 @@
       "ts": "2026-12-22T04:59:20.394133+00:00",
       "video": "_31VSjgZnhs",
       "manual": true
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/carlostevez-rioferdinand-bombonera-diegomaradona-viniciusjr-manchesterunited-realmadrid-boca-copalibertadores-superclasico-river-instagram_0_DWjpv3hqsZ.html",
+      "title": "El guiño inesperado de Vinicius a Boca por la histórica camiseta que usó Tevez",
+      "ts": "2026-12-22T10:14:16.608411+00:00",
+      "video": "-NL7BDoaRbs"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/video-boca-intimidad-despedida-carlos-tevez-bombonera-juan-roman-riquelme_0_ysPMZg1CUV.html",
+      "title": "El video de la intimidad de la despedida de Tevez, con Riquelme y Messi como protagonistas",
+      "ts": "2026-12-22T10:14:16.608411+00:00",
+      "video": "-NL7BDoaRbs"
+    },
+    {
+      "id": "https://www.infobae.com/deportes/2026/12/22/el-video-inedito-de-boca-con-la-intimidad-del-reencuentro-entre-riquelme-y-las-leyendas-del-futbol-mundial-en-la-despedida-de-tevez/",
+      "title": "El video inédito de Boca con la intimidad del reencuentro entre Riquelme y las leyendas del fútbol mundial en la despedida de Tevez",
+      "ts": "2026-12-22T10:14:16.608411+00:00",
+      "video": "-NL7BDoaRbs"
+    },
+    {
+      "id": "https://lanumero12.com.ar/posibles-sede-boca-river-supercopa-internacional/",
+      "title": "Las sedes que podrían albergar el Boca vs. River de la Supercopa Internacional",
+      "ts": "2026-12-22T10:14:16.608411+00:00",
+      "video": "-NL7BDoaRbs"
     }
   ],
   "recent_styles": [
-    {
-      "format": "tres_cosas",
-      "hook": "pregunta",
-      "opening": "¿Te enteraste de las novedades que sacudieron la actualidad azul y oro?",
-      "ts": "2026-12-20T01:04:36.813867+00:00"
-    },
     {
       "format": "ultimo_momento",
       "hook": "si_te_perdiste",
@@ -682,19 +700,15 @@
       "opening": "¡Atención bosteros, noche histórica para el orgullo xeneize!",
       "ts": "2026-12-22T04:59:20.394133+00:00",
       "manual": true
+    },
+    {
+      "format": "ultimo_momento",
+      "hook": "numero",
+      "opening": "Diez fue el número que Carlos Tevez llevó en la espalda y desató un guiño inesperado de Vinicius Jr hacia Boca.",
+      "ts": "2026-12-22T10:14:16.608411+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-20T17:07:55.010230+00:00",
-      "video": "9-XD0uFA8mY",
-      "title": "¿Dubái para la Supercopa? y la Copa Argentina con 64 equipos",
-      "script": "¡La Supercopa Internacional 2027 entre Boca y River podría disputarse en Dubái! Según informó Planeta Boca Juniors, la AFA está evaluando que el duelo se juegue en la ciudad de los rascacielos, aunque todavía no hay confirmación oficial. Mientras tanto, la Copa Argentina 2027 ya tiene definidos sus 64 participantes. El torneo reunirá a los 30 equipos de la Liga Profesional 2026, los 15 mejores de la Primera Nacional, cinco de la Primera B Metropolitana, cuatro de la Primera C y diez del Torneo Federal, sin equipos debutantes, y se jugará en 63 partidos entre enero y diciembre. ¿Creés que jugar la Supercopa en Dubái le da un plus al clásico o preferís que siga en Argentina? Si te copa estar al día con todo lo xeneize, animate y suscribite al canal.",
-      "topics": [
-        "Copa Argentina 2027: los 64 equipos clasificados y cuándo es el sorteo",
-        "Atento, Boca: ¿la final de la Supercopa Internacional ante River se juega en Dubái?"
-      ]
-    },
     {
       "ts": "2026-12-21T01:03:58.014880+00:00",
       "video": "oYEKUmAHAL4",
@@ -751,6 +765,18 @@
         "Leandro Paredes logró el Olimpia de Oro: los premios para Messi, Colapinto, Faustino Oro y todos los ganadores"
       ],
       "manual": true
+    },
+    {
+      "ts": "2026-12-22T10:14:16.608411+00:00",
+      "video": "-NL7BDoaRbs",
+      "title": "El guiño de Vinicius a Boca y las sedes de la Supercopa",
+      "script": "Diez fue el número que Carlos Tevez llevó en la espalda y desató un guiño inesperado de Vinicius Jr hacia Boca. El atacante brasileño del Real Madrid compartió en Instagram el momento donde Rio Ferdinand le besa la histórica camiseta al Apache. En paralelo, el club publicó un video inédito de la intimidad del vestuario en la Bombonera, revelando el encuentro entre el presidente Juan Román Riquelme y Lionel Messi junto a otras leyendas mundiales. Además, actualización sobre la Supercopa Internacional 2027 frente a River: a la opción de Dubái se suman ahora Asunción y Miami como posibles sedes que analiza la AFA. Unite a la comunidad xeneize y dale a suscribite para seguir las novedades del club.",
+      "topics": [
+        "El guiño inesperado de Vinicius a Boca por la histórica camiseta que usó Tevez",
+        "El video de la intimidad de la despedida de Tevez, con Riquelme y Messi como protagonistas",
+        "El video inédito de Boca con la intimidad del reencuentro entre Riquelme y las leyendas del fútbol mundial en la despedida de Tevez",
+        "Las sedes que podrían albergar el Boca vs. River de la Supercopa Internacional"
+      ]
     }
   ]
 }
