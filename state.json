@@ -691,15 +691,27 @@
       "title": "Cuándo debuta Boca en el Torneo Apertura 2027: fecha y rival",
       "ts": "2026-12-22T18:58:46.074329+00:00",
       "video": "4H7K5F0XFTU"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/dybala-pais-preguntaron-boca-paredes-hablamos-muchas-cosas_0_WNiwVaj3wJ.html",
+      "title": "Dybala llegó al país y le preguntaron por Boca: \"Con Paredes hablamos de muchas cosas...\"",
+      "ts": "2026-12-23T04:23:05.499195+00:00",
+      "video": "E7wTC51OHq8"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/boca-argentinosjuniors-franciscoalvarez-juanromanriquelme-cristianmalaspina-copaargentina2027-tycsports-premiosolimpia-jabessaralegui-lucasblondel-nicolasfigal-rodolfoarruabarrena-lautarodilollo-lapaternal-xeneize_0_Q6sFm7rGzQ.html",
+      "title": "Malaspina y un mensaje optimista para Boca por Francisco Álvarez: \"Va a salir algo bueno\"",
+      "ts": "2026-12-23T04:23:05.499195+00:00",
+      "video": "E7wTC51OHq8"
+    },
+    {
+      "id": "https://www.infobae.com/deportes/2026/12/23/paulo-dybala-conto-como-son-sus-charlas-con-leandro-paredes-y-se-refirio-a-los-rumores-que-lo-vinculan-con-boca-juniors/",
+      "title": "Paulo Dybala contó cómo son sus charlas con Leandro Paredes y se refirió a los rumores que lo vinculan con Boca Juniors",
+      "ts": "2026-12-23T04:23:05.499195+00:00",
+      "video": "E7wTC51OHq8"
     }
   ],
   "recent_styles": [
-    {
-      "format": "debate",
-      "hook": "dato",
-      "opening": "¡La Supercopa Internacional 2027 entre Boca y River podría disputarse en Dubái!",
-      "ts": "2026-12-20T17:07:55.010230+00:00"
-    },
     {
       "format": "tres_cosas",
       "hook": "atencion",
@@ -742,20 +754,15 @@
       "hook": "pregunta",
       "opening": "¿Ya sabés cómo arranca la agenda xeneize para el comienzo del próximo año?",
       "ts": "2026-12-22T18:58:46.074329+00:00"
+    },
+    {
+      "format": "debate",
+      "hook": "si_te_perdiste",
+      "opening": "Si estuviste desconectado de las redes, te perdiste novedades fuertes del mercado xeneize.",
+      "ts": "2026-12-23T04:23:05.499195+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-21T09:03:57.199381+00:00",
-      "video": "xKgq4r2qymA",
-      "title": "Bombonera en pausa y ya se define el fixture 2027",
-      "script": "Se hablaba de una Bombonera de 80 mil, pero Boca la dejó en pausa y ya anunció el sorteo del fixture 2027. El martes se realizará el sorteo de la Liga Profesional y de la Copa Argentina, definiendo los partidos y horarios de los 30 equipos de la máxima categoría y los 64 participantes del torneo nacional. En la última reunión del club se decidió postergar el anuncio oficial de la ampliación del estadio, pese a la aprobación de la CNRT para las torres y puentes. Por otro lado, Ángel Romero confirmó que ya tiene nuevo club, aunque aún no se reveló el equipo. Si querés estar al día con todo lo xeneíz, animate a suscribirte.",
-      "topics": [
-        "Sorteos de la Liga Profesional y de la Copa Argentina: día, horario y todos los participantes",
-        "La decisión que tomó Boca Juniors sobre el anuncio de la ampliación de la Bombonera",
-        "Boca hoy: la despedida de Tevez, Ángel Romero tiene nuevo club y finales con River"
-      ]
-    },
     {
       "ts": "2026-12-21T17:08:28.553552+00:00",
       "video": "Tn_0m9L_1M8",
@@ -815,6 +822,17 @@
         "Se sorteó el fixture de los torneos de Primera División de 2027: el Superclásico entre Boca y River será en la fecha 10",
         "Boca debutará ante Atenas de Río Cuarto en la Copa Argentina 2027",
         "Cuándo debuta Boca en el Torneo Apertura 2027: fecha y rival"
+      ]
+    },
+    {
+      "ts": "2026-12-23T04:23:05.499195+00:00",
+      "video": "E7wTC51OHq8",
+      "title": "Malaspina habló por Francisco Álvarez y Dybala respondió sobre Boca",
+      "script": "Si estuviste desconectado de las redes, te perdiste novedades fuertes del mercado xeneize. Cristian Malaspina, presidente de Argentinos Juniors, confirmó que negocia con Boca por el defensor Francisco Álvarez. El dirigente aseguró que habla seguido con Juan Román Riquelme, se mostró muy optimista y avisó que seguramente van a vender al zaguero porque saldrá algo bueno para ambos. Por otro lado, Paulo Dybala aterrizó en el país y enfrentó las versiones que lo vinculan al club por su amistad con Leandro Paredes. La Joya aclaró que charlan de todo, pero que eso no significa nada y está muy feliz en la Roma. ¿A vos te convence Francisco Álvarez para reforzar la defensa de Boca? Dejá tu mirada abajo y dale a suscribite para sumarte al aguante.",
+      "topics": [
+        "Dybala llegó al país y le preguntaron por Boca: \"Con Paredes hablamos de muchas cosas...\"",
+        "Malaspina y un mensaje optimista para Boca por Francisco Álvarez: \"Va a salir algo bueno\"",
+        "Paulo Dybala contó cómo son sus charlas con Leandro Paredes y se refirió a los rumores que lo vinculan con Boca Juniors"
       ]
     }
   ]
