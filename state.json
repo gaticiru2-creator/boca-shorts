@@ -709,15 +709,27 @@
       "title": "Paulo Dybala contó cómo son sus charlas con Leandro Paredes y se refirió a los rumores que lo vinculan con Boca Juniors",
       "ts": "2026-12-23T04:23:05.499195+00:00",
       "video": "E7wTC51OHq8"
+    },
+    {
+      "id": "https://www.infobae.com/deportes/2026/12/23/sancionaron-a-siete-hinchas-de-boca-juniors-por-amenazar-a-un-chofer-de-un-micro-en-la-final-de-la-copa-argentina/",
+      "title": "Sancionaron a siete hinchas de Boca Juniors por amenazar a un chofer de un micro en la final de la Copa Argentina",
+      "ts": "2026-12-23T12:04:02.254599+00:00",
+      "video": "DjJQjNTr8K4"
+    },
+    {
+      "id": "https://www.infobae.com/deportes/2026/12/23/surgio-de-boca-descendio-con-un-equipo-brasileno-lo-busco-river-y-esta-a-un-paso-de-jugar-con-messi-en-el-inter-miami/",
+      "title": "Surgió de Boca, descendió con un equipo brasileño, lo buscó River y está a un paso de jugar con Messi en el Inter Miami",
+      "ts": "2026-12-23T12:04:02.254599+00:00",
+      "video": "DjJQjNTr8K4"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPemtsSTQ5QWhoWWtFSnlIMFpzZ0JpOG43cXVCMUNlWHpYanhyNGY2VWRsdjlfQjdmWGNYV25YZW1CSVFtaU16N2E2UHVRcFF3cm9hcGZSY1lCTWQyaGxPakNWMTZOQnR6X0tHbjVDWUpMeTFheFRtcFFCcV9fRXV6UXFHandXLXVBUTBQb0o4SE5HNFNqV3Fubm9LLVZNM0pzODNvaVBIOV85Yy1mMXVPOUxtbmtzODRyeGp0NFVB?oc=5",
+      "title": "Confirmado el fixture de Boca para el Torneo Apertura 2027: arranque durísimo",
+      "ts": "2026-12-23T12:04:02.254599+00:00",
+      "video": "DjJQjNTr8K4"
     }
   ],
   "recent_styles": [
-    {
-      "format": "tres_cosas",
-      "hook": "atencion",
-      "opening": "¡Paren los oídos, Boca!",
-      "ts": "2026-12-21T01:03:58.014880+00:00"
-    },
     {
       "format": "ultimo_momento",
       "hook": "contraste",
@@ -760,19 +772,15 @@
       "hook": "si_te_perdiste",
       "opening": "Si estuviste desconectado de las redes, te perdiste novedades fuertes del mercado xeneize.",
       "ts": "2026-12-23T04:23:05.499195+00:00"
+    },
+    {
+      "format": "resumen",
+      "hook": "contraste",
+      "opening": "Lo que esperábamos en la Bombonera: un inicio de Apertura que se anuncia como el más duro del campeonato.",
+      "ts": "2026-12-23T12:04:02.254599+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-21T17:08:28.553552+00:00",
-      "video": "Tn_0m9L_1M8",
-      "title": "El misterio del papelito de Bianchi a Paredes en la Bombonera",
-      "script": "¿Querés saber qué decía realmente el papelito que Carlos Bianchi le mostró a Leandro Paredes? Durante el homenaje de Carlos Tevez en el Templo, una imagen en la mitad de la cancha captó la atención de todos: el Virrey anotaba concentrado en una pequeña hoja y se la compartía al volante xeneize, despertando todo tipo de teorías entre los hinchas. Finalmente se develó el misterio: el histórico entrenador redactó a mano nada menos que la alineación del equipo para el partido. Además, en esa misma fiesta, el inglés Rio Ferdinand conmovió a la gente al besar la mítica camiseta de Diego Maradona de 1981, luego de que Carlitos se la pusiera pasados los diez minutos. Si te apasiona estar enterado de cada detalle del club de tus amores, no dudes en suscribirte.",
-      "topics": [
-        "Se supo: qué le anotó Bianchi a Paredes en un papelito en medio de la Bombonera",
-        "La reacción de Rio Ferdinand al video de su beso a la camiseta de Maradona que usó Tevez en su despedida"
-      ]
-    },
     {
       "ts": "2026-12-22T02:05:07.964184+00:00",
       "video": "u8JDKTndXX8",
@@ -833,6 +841,17 @@
         "Dybala llegó al país y le preguntaron por Boca: \"Con Paredes hablamos de muchas cosas...\"",
         "Malaspina y un mensaje optimista para Boca por Francisco Álvarez: \"Va a salir algo bueno\"",
         "Paulo Dybala contó cómo son sus charlas con Leandro Paredes y se refirió a los rumores que lo vinculan con Boca Juniors"
+      ]
+    },
+    {
+      "ts": "2026-12-23T12:04:02.254599+00:00",
+      "video": "DjJQjNTr8K4",
+      "title": "Apertura dura, sanciones a hinchas y Medina rumbo al MLS",
+      "script": "Lo que esperábamos en la Bombonera: un inicio de Apertura que se anuncia como el más duro del campeonato. Al mismo tiempo, la autoridad sancionó a siete hinchas xeneizes por amenazar al chofer del micro que los llevaba a la final de la Copa Argentina, imponiéndoles una prohibición de asistencia de 24 meses. En otro frente, el mediocampista surgido de las inferiores, Cristian Medina, quedó libre tras el descenso de Botafogo y ahora está a un paso de firmar con el Inter Miami, mientras River sigue mostrándose interesado. Todo esto marca una jornada de sorpresas para los bosteros. No te pierdas la posta xeneiza, suscribite y mantené la pasión viva en cada momento.",
+      "topics": [
+        "Sancionaron a siete hinchas de Boca Juniors por amenazar a un chofer de un micro en la final de la Copa Argentina",
+        "Surgió de Boca, descendió con un equipo brasileño, lo buscó River y está a un paso de jugar con Messi en el Inter Miami",
+        "Confirmado el fixture de Boca para el Torneo Apertura 2027: arranque durísimo"
       ]
     }
   ]
