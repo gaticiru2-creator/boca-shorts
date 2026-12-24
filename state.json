@@ -757,15 +757,33 @@
       "title": "La importante oferta que un club de México hizo por Merentiel que Boca rechazó",
       "ts": "2026-12-24T03:29:42.473530+00:00",
       "video": "6iynzONgdPY"
+    },
+    {
+      "id": "https://lanumero12.com.ar/otro-lateral-boca-carpeta-refuerzo-2027/",
+      "title": "Además de Mateo del Blanco, el otro lateral que Boca tiene en carpeta",
+      "ts": "2026-12-24T11:08:33.087083+00:00",
+      "video": "B-CjckftCkE"
+    },
+    {
+      "id": "https://bolavip.com/ar/futbolargentino/marchesin-no-seguira-en-boca-y-hay-acuerdo-para-que-llegue-a-estudiantes",
+      "title": "Marchesín no seguirá en Boca y hay acuerdo para que llegue a Estudiantes",
+      "ts": "2026-12-24T11:08:33.087083+00:00",
+      "video": "B-CjckftCkE"
+    },
+    {
+      "id": "https://bolavip.com/ar/boca/julian-aude-la-nueva-alternativa-de-boca-para-el-lateral-izquierdo",
+      "title": "Julián Aude, la nueva alternativa de Boca para el lateral izquierdo",
+      "ts": "2026-12-24T11:08:33.087083+00:00",
+      "video": "B-CjckftCkE"
+    },
+    {
+      "id": "https://bolavip.com/ar/boca/boca-podria-empezar-el-torneo-apertura-2027-sin-tomas-aranda-ni-leonel-flores-por-el-sudamericano-sub-20",
+      "title": "Boca podría empezar el Torneo Apertura 2027 sin Tomás Aranda ni Leonel Flores por el Sudamericano Sub-20",
+      "ts": "2026-12-24T11:08:33.087083+00:00",
+      "video": "B-CjckftCkE"
     }
   ],
   "recent_styles": [
-    {
-      "format": "tres_cosas",
-      "hook": "si_te_perdiste",
-      "opening": "Si anduviste colgado con la rutina y no miraste las noticias de Boca, acá te resumo tres temas clave del día.",
-      "ts": "2026-12-22T02:05:07.964184+00:00"
-    },
     {
       "format": "a_fondo",
       "hook": "atencion",
@@ -808,21 +826,15 @@
       "hook": "pregunta",
       "opening": "¿Qué te parece que el presidente de la Nación se cruce con el ídolo de Boca en plena calle?",
       "ts": "2026-12-24T03:29:42.473530+00:00"
+    },
+    {
+      "format": "resumen",
+      "hook": "si_te_perdiste",
+      "opening": "Capaz no le diste bola a las noticias hoy, pero en el mundo azul y oro se activaron varios frentes.",
+      "ts": "2026-12-24T11:08:33.087083+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-22T10:14:16.608411+00:00",
-      "video": "-NL7BDoaRbs",
-      "title": "El guiño de Vinicius a Boca y las sedes de la Supercopa",
-      "script": "Diez fue el número que Carlos Tevez llevó en la espalda y desató un guiño inesperado de Vinicius Jr hacia Boca. El atacante brasileño del Real Madrid compartió en Instagram el momento donde Rio Ferdinand le besa la histórica camiseta al Apache. En paralelo, el club publicó un video inédito de la intimidad del vestuario en la Bombonera, revelando el encuentro entre el presidente Juan Román Riquelme y Lionel Messi junto a otras leyendas mundiales. Además, actualización sobre la Supercopa Internacional 2027 frente a River: a la opción de Dubái se suman ahora Asunción y Miami como posibles sedes que analiza la AFA. Unite a la comunidad xeneize y dale a suscribite para seguir las novedades del club.",
-      "topics": [
-        "El guiño inesperado de Vinicius a Boca por la histórica camiseta que usó Tevez",
-        "El video de la intimidad de la despedida de Tevez, con Riquelme y Messi como protagonistas",
-        "El video inédito de Boca con la intimidad del reencuentro entre Riquelme y las leyendas del fútbol mundial en la despedida de Tevez",
-        "Las sedes que podrían albergar el Boca vs. River de la Supercopa Internacional"
-      ]
-    },
     {
       "ts": "2026-12-22T18:58:46.074329+00:00",
       "video": "4H7K5F0XFTU",
@@ -878,6 +890,18 @@
       "topics": [
         "Javier Milei: los detalles del encuentro con Palermo en la calle y \"el 5 de Boca tiene que ser un carnicero\"",
         "La importante oferta que un club de México hizo por Merentiel que Boca rechazó"
+      ]
+    },
+    {
+      "ts": "2026-12-24T11:08:33.087083+00:00",
+      "video": "B-CjckftCkE",
+      "title": "Boca va por Julián Aude y el nuevo destino de Marchesín",
+      "script": "Capaz no le diste bola a las noticias hoy, pero en el mundo azul y oro se activaron varios frentes. Para el lateral izquierdo, además del interés por Mateo Del Blanco, el club tiene en carpeta un nombre potente. Se trata de Julián Aude, defensor de veintitrés años que actualmente compite en Los Ángeles Galaxy de Estados Unidos. Por otro lado, el cuerpo técnico mira con atención el Torneo Apertura: el equipo podría arrancar sin Tomás Aranda ni Leonel Flores debido al Sudamericano Sub-Veinte. Y hay una actualización sobre la salida de Agustín Marchesín: el arquero, que queda libre a fin de año, tiene muy avanzada su llegada a Estudiantes de La Plata. Si querés estar siempre al tanto de lo que pasa en la Ribera, dale a suscribirte.",
+      "topics": [
+        "Además de Mateo del Blanco, el otro lateral que Boca tiene en carpeta",
+        "Marchesín no seguirá en Boca y hay acuerdo para que llegue a Estudiantes",
+        "Julián Aude, la nueva alternativa de Boca para el lateral izquierdo",
+        "Boca podría empezar el Torneo Apertura 2027 sin Tomás Aranda ni Leonel Flores por el Sudamericano Sub-20"
       ]
     }
   ]
