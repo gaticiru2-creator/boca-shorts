@@ -781,16 +781,27 @@
       "title": "Boca podría empezar el Torneo Apertura 2027 sin Tomás Aranda ni Leonel Flores por el Sudamericano Sub-20",
       "ts": "2026-12-24T11:08:33.087083+00:00",
       "video": "B-CjckftCkE"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/interes-boca-tiago-palacios-tomas-aranda-alan-velasco_0_PK5q18zkca.html",
+      "title": "Boca, por Tiago Palacios: ¿para qué lo quiere el Vasco si ya tiene a Aranda y a Velasco?",
+      "ts": "2026-12-24T19:01:36.991179+00:00",
+      "video": "gtRnL8lBT1E"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/caso-comun-boca-jugo-minuto-intocable-arruabarrena_0_ItebFSogSW.html",
+      "title": "Un caso poco común en Boca: no jugó ni un minuto pero es indispensable para Arruabarrena",
+      "ts": "2026-12-24T19:01:36.991179+00:00",
+      "video": "gtRnL8lBT1E"
+    },
+    {
+      "id": "https://bolavip.com/ar/boca/el-resumen-del-mercado-de-pases-de-boca-altas-bajas-y-rumores",
+      "title": "El resumen del mercado de pases de Boca: altas, bajas y rumores",
+      "ts": "2026-12-24T19:01:36.991179+00:00",
+      "video": "gtRnL8lBT1E"
     }
   ],
   "recent_styles": [
-    {
-      "format": "a_fondo",
-      "hook": "atencion",
-      "opening": "¡Atención bosteros, noche histórica para el orgullo xeneize!",
-      "ts": "2026-12-22T04:59:20.394133+00:00",
-      "manual": true
-    },
     {
       "format": "ultimo_momento",
       "hook": "numero",
@@ -832,23 +843,15 @@
       "hook": "si_te_perdiste",
       "opening": "Capaz no le diste bola a las noticias hoy, pero en el mundo azul y oro se activaron varios frentes.",
       "ts": "2026-12-24T11:08:33.087083+00:00"
+    },
+    {
+      "format": "tres_cosas",
+      "hook": "atencion",
+      "opening": "¡Prestá atención, xeneize, que se mueven fichas clave en la Ribera!",
+      "ts": "2026-12-24T19:01:36.991179+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-22T18:58:46.074329+00:00",
-      "video": "4H7K5F0XFTU",
-      "title": "Rivales definidos para 2027, firma clave y el guiño de Yamal",
-      "script": "¿Ya sabés cómo arranca la agenda xeneize para el comienzo del próximo año? Acá te resumo tres novedades clave. Primero, quedó confirmado el calendario oficial: Boca debutará el 20 de enero contra Atenas de Río Cuarto por la Copa Argentina, visitará a Estudiantes de La Plata el 24 por el Torneo Apertura y recibirá a River en la fecha diez en la Bombonera. Segundo, Rodolfo Arruabarrena pidió la continuidad de Rodrigo Battaglia y el mediocampista ya tiene encaminada su renovación de contrato para la temporada 2027. Y tercero, el joven crack español Lamine Yamal revolucionó las redes sociales al mostrarse en Dubái con la camiseta azul y oro. Para acompañar la pasión de estos colores, acordate de suscribirte.",
-      "topics": [
-        "Boca ya tiene rival en la Copa Argentina: contra quién debuta el campeón",
-        "Boca renovó el contrato a un jugador que el Vasco considera importante para 2027",
-        "Lamine Yamal, con la camiseta de Boca: la lista de figuras mundiales seducida por el azul y oro",
-        "Se sorteó el fixture de los torneos de Primera División de 2027: el Superclásico entre Boca y River será en la fecha 10",
-        "Boca debutará ante Atenas de Río Cuarto en la Copa Argentina 2027",
-        "Cuándo debuta Boca en el Torneo Apertura 2027: fecha y rival"
-      ]
-    },
     {
       "ts": "2026-12-23T04:23:05.499195+00:00",
       "video": "E7wTC51OHq8",
@@ -902,6 +905,17 @@
         "Marchesín no seguirá en Boca y hay acuerdo para que llegue a Estudiantes",
         "Julián Aude, la nueva alternativa de Boca para el lateral izquierdo",
         "Boca podría empezar el Torneo Apertura 2027 sin Tomás Aranda ni Leonel Flores por el Sudamericano Sub-20"
+      ]
+    },
+    {
+      "ts": "2026-12-24T19:01:36.991179+00:00",
+      "video": "gtRnL8lBT1E",
+      "title": "3 noticias de Boca: Javi García, bajas y oferta por Palacios",
+      "script": "¡Prestá atención, xeneize, que se mueven fichas clave en la Ribera! Acá van tres cosas que tenés que saber hoy. Primero, Rodolfo Arruabarrena definió que Javier García continúe en 2027: aunque no jugó ningún minuto en el año y está cerca de los cuarenta, el técnico lo considera indispensable para el grupo. Segundo, asoman partidas del plantel: el juvenil Camilo Rey Domenech está cerca de pasar a Universidad de Chile y Ángel Romero no renovará su vínculo a fin de año. Y tercero, hay una actualización por Tiago Palacios, porque la dirigencia ya elevó una primera propuesta formal de cuatro millones de dólares a Estudiantes de La Plata para sumarlo al ataque. Si querés bancar este contenido bien bostero, suscribite.",
+      "topics": [
+        "Boca, por Tiago Palacios: ¿para qué lo quiere el Vasco si ya tiene a Aranda y a Velasco?",
+        "Un caso poco común en Boca: no jugó ni un minuto pero es indispensable para Arruabarrena",
+        "El resumen del mercado de pases de Boca: altas, bajas y rumores"
       ]
     }
   ]
