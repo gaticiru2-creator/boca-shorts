@@ -799,15 +799,27 @@
       "title": "El resumen del mercado de pases de Boca: altas, bajas y rumores",
       "ts": "2026-12-24T19:01:36.991179+00:00",
       "video": "gtRnL8lBT1E"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/leandroparedes-ligaprofesional-lionelmessi-theguardian-boca-bombonera-mundial2026-roma_0_kXt6Buai95.html",
+      "title": "Mundial: Paredes, entre los 100 mejores del planeta y el único de Argentina",
+      "ts": "2026-12-25T06:10:41.838386+00:00",
+      "video": "u4zYQ1WImNA"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/camiloreydomenech-universidaddechile-boca-fernandogago-copalibertadores-alianzalima-juventude-copaargentina-rodolfoarruabarrena-claudioubeda-gimnasiademendoza-torneoapertura-reserva-pintita-xeneize_0_QkIU1zyLPj.html",
+      "title": "El juvenil de Boca que Gago hizo debutar y que quiere llevarse a Chile",
+      "ts": "2026-12-25T06:10:41.838386+00:00",
+      "video": "u4zYQ1WImNA"
+    },
+    {
+      "id": "https://www.infobae.com/deportes/2026/12/24/el-juvenil-de-boca-juniors-con-pasado-en-la-seleccion-argentina-que-pidio-gago-para-la-universidad-de-chile-el-monto-que-oferto/",
+      "title": "El juvenil de Boca Juniors con pasado en la selección argentina que pidió Gago para la Universidad de Chile: el monto que ofertó",
+      "ts": "2026-12-25T06:10:41.838386+00:00",
+      "video": "u4zYQ1WImNA"
     }
   ],
   "recent_styles": [
-    {
-      "format": "ultimo_momento",
-      "hook": "numero",
-      "opening": "Diez fue el número que Carlos Tevez llevó en la espalda y desató un guiño inesperado de Vinicius Jr hacia Boca.",
-      "ts": "2026-12-22T10:14:16.608411+00:00"
-    },
     {
       "format": "tres_cosas",
       "hook": "pregunta",
@@ -849,20 +861,15 @@
       "hook": "atencion",
       "opening": "¡Prestá atención, xeneize, que se mueven fichas clave en la Ribera!",
       "ts": "2026-12-24T19:01:36.991179+00:00"
+    },
+    {
+      "format": "debate",
+      "hook": "numero",
+      "opening": "Setenta y cuatro es el puesto que consiguió Leandro Paredes en el ranking de The Guardian con los mejores futbolistas del mundo de 2026.",
+      "ts": "2026-12-25T06:10:41.838386+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-23T04:23:05.499195+00:00",
-      "video": "E7wTC51OHq8",
-      "title": "Malaspina habló por Francisco Álvarez y Dybala respondió sobre Boca",
-      "script": "Si estuviste desconectado de las redes, te perdiste novedades fuertes del mercado xeneize. Cristian Malaspina, presidente de Argentinos Juniors, confirmó que negocia con Boca por el defensor Francisco Álvarez. El dirigente aseguró que habla seguido con Juan Román Riquelme, se mostró muy optimista y avisó que seguramente van a vender al zaguero porque saldrá algo bueno para ambos. Por otro lado, Paulo Dybala aterrizó en el país y enfrentó las versiones que lo vinculan al club por su amistad con Leandro Paredes. La Joya aclaró que charlan de todo, pero que eso no significa nada y está muy feliz en la Roma. ¿A vos te convence Francisco Álvarez para reforzar la defensa de Boca? Dejá tu mirada abajo y dale a suscribite para sumarte al aguante.",
-      "topics": [
-        "Dybala llegó al país y le preguntaron por Boca: \"Con Paredes hablamos de muchas cosas...\"",
-        "Malaspina y un mensaje optimista para Boca por Francisco Álvarez: \"Va a salir algo bueno\"",
-        "Paulo Dybala contó cómo son sus charlas con Leandro Paredes y se refirió a los rumores que lo vinculan con Boca Juniors"
-      ]
-    },
     {
       "ts": "2026-12-23T12:04:02.254599+00:00",
       "video": "DjJQjNTr8K4",
@@ -916,6 +923,17 @@
         "Boca, por Tiago Palacios: ¿para qué lo quiere el Vasco si ya tiene a Aranda y a Velasco?",
         "Un caso poco común en Boca: no jugó ni un minuto pero es indispensable para Arruabarrena",
         "El resumen del mercado de pases de Boca: altas, bajas y rumores"
+      ]
+    },
+    {
+      "ts": "2026-12-25T06:10:41.838386+00:00",
+      "video": "u4zYQ1WImNA",
+      "title": "Paredes entre los 100 mejores del mundo y oferta por Rey Domenech",
+      "script": "Setenta y cuatro es el puesto que consiguió Leandro Paredes en el ranking de The Guardian con los mejores futbolistas del mundo de 2026. El volante de Boca se metió entre figuras de elite internacional y ostenta una marca única: es el único jugador del fútbol argentino presente en la nómina. Por otro lado, hay novedades sobre Camilo Rey Domenech: Universidad de Chile elevó su oferta a cien mil dólares por el préstamo de un año, incluyendo una opción de compra de dos millones trescientos mil dólares por la mitad de su ficha. ¿Vos qué opinás del lugar que le dieron a Paredes? ¿Te parece justo o merecía estar más arriba? Dejá tu punto de vista en los comentarios y acordate de suscribirte para estar conectado con el club.",
+      "topics": [
+        "Mundial: Paredes, entre los 100 mejores del planeta y el único de Argentina",
+        "El juvenil de Boca que Gago hizo debutar y que quiere llevarse a Chile",
+        "El juvenil de Boca Juniors con pasado en la selección argentina que pidió Gago para la Universidad de Chile: el monto que ofertó"
       ]
     }
   ]
