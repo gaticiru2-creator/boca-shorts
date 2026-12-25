@@ -817,15 +817,27 @@
       "title": "El juvenil de Boca Juniors con pasado en la selección argentina que pidió Gago para la Universidad de Chile: el monto que ofertó",
       "ts": "2026-12-25T06:10:41.838386+00:00",
       "video": "u4zYQ1WImNA"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/detalle-especial-navidad-paredes_0_iOAgkluG3W.html",
+      "title": "El detalle especial en la Navidad de Leandro Paredes y su familia",
+      "ts": "2026-12-25T14:03:01.373124+00:00",
+      "video": "BtIB_QVFZC8"
+    },
+    {
+      "id": "https://www.infobae.com/deportes/2026/12/25/fue-multicampeona-con-boca-y-paso-de-jugar-sin-estructura-a-formar-a-las-juveniles-argentinas-por-ser-mujeres-no-teniamos-las-mismas-oportunidades/",
+      "title": "Fue multicampeona con Boca y pasó de jugar sin estructura a formar a las juveniles argentinas: “Por ser mujeres no teníamos las mismas oportunidades”",
+      "ts": "2026-12-25T14:03:01.373124+00:00",
+      "video": "BtIB_QVFZC8"
+    },
+    {
+      "id": "https://bolavip.com/ar/river/la-polemica-foto-que-subio-tobias-ramirez-para-chicanear-a-boca",
+      "title": "La polémica foto que subió Tobías Ramírez para chicanear a Boca",
+      "ts": "2026-12-25T14:03:01.373124+00:00",
+      "video": "BtIB_QVFZC8"
     }
   ],
   "recent_styles": [
-    {
-      "format": "tres_cosas",
-      "hook": "pregunta",
-      "opening": "¿Ya sabés cómo arranca la agenda xeneize para el comienzo del próximo año?",
-      "ts": "2026-12-22T18:58:46.074329+00:00"
-    },
     {
       "format": "debate",
       "hook": "si_te_perdiste",
@@ -867,20 +879,15 @@
       "hook": "numero",
       "opening": "Setenta y cuatro es el puesto que consiguió Leandro Paredes en el ranking de The Guardian con los mejores futbolistas del mundo de 2026.",
       "ts": "2026-12-25T06:10:41.838386+00:00"
+    },
+    {
+      "format": "resumen",
+      "hook": "contraste",
+      "opening": "Se esperaba una tranquila Navidad de Leandro Paredes y, en cambio, un polémico selfie de River encendió la rivalidad.",
+      "ts": "2026-12-25T14:03:01.373124+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-23T12:04:02.254599+00:00",
-      "video": "DjJQjNTr8K4",
-      "title": "Apertura dura, sanciones a hinchas y Medina rumbo al MLS",
-      "script": "Lo que esperábamos en la Bombonera: un inicio de Apertura que se anuncia como el más duro del campeonato. Al mismo tiempo, la autoridad sancionó a siete hinchas xeneizes por amenazar al chofer del micro que los llevaba a la final de la Copa Argentina, imponiéndoles una prohibición de asistencia de 24 meses. En otro frente, el mediocampista surgido de las inferiores, Cristian Medina, quedó libre tras el descenso de Botafogo y ahora está a un paso de firmar con el Inter Miami, mientras River sigue mostrándose interesado. Todo esto marca una jornada de sorpresas para los bosteros. No te pierdas la posta xeneiza, suscribite y mantené la pasión viva en cada momento.",
-      "topics": [
-        "Sancionaron a siete hinchas de Boca Juniors por amenazar a un chofer de un micro en la final de la Copa Argentina",
-        "Surgió de Boca, descendió con un equipo brasileño, lo buscó River y está a un paso de jugar con Messi en el Inter Miami",
-        "Confirmado el fixture de Boca para el Torneo Apertura 2027: arranque durísimo"
-      ]
-    },
     {
       "ts": "2026-12-23T20:07:18.250165+00:00",
       "video": "VM01N3W6y58",
@@ -934,6 +941,17 @@
         "Mundial: Paredes, entre los 100 mejores del planeta y el único de Argentina",
         "El juvenil de Boca que Gago hizo debutar y que quiere llevarse a Chile",
         "El juvenil de Boca Juniors con pasado en la selección argentina que pidió Gago para la Universidad de Chile: el monto que ofertó"
+      ]
+    },
+    {
+      "ts": "2026-12-25T14:03:01.373124+00:00",
+      "video": "BtIB_QVFZC8",
+      "title": "Navidad familiar, polémica en River y el impulso femenino de Boca",
+      "script": "Se esperaba una tranquila Navidad de Leandro Paredes y, en cambio, un polémico selfie de River encendió la rivalidad. El capitán de Boca compartió en sus redes una foto familiar con su esposa Camila y sus tres hijos, además de una botella de vino con su nombre, celebrando la fecha junto a su madre y hermanas. Por su lado, Tobías Ramírez subió a Instagram una imagen con una cabeza de cerdo y la frase de la canción de cancha, provocando a los xeneizes justo antes de la Nochebuena. En el plano femenino, Clarisa Huber, exjugadora del Xeneize y ahora ayudante de campo, sigue sumando títulos con las juveniles de la selección Argentina, tras una trayectoria de veinte trofeos en Boca y un paso por Zaragoza. No te pierdas nada, mantené la pasión viva y suscribite al canal.",
+      "topics": [
+        "El detalle especial en la Navidad de Leandro Paredes y su familia",
+        "Fue multicampeona con Boca y pasó de jugar sin estructura a formar a las juveniles argentinas: “Por ser mujeres no teníamos las mismas oportunidades”",
+        "La polémica foto que subió Tobías Ramírez para chicanear a Boca"
       ]
     }
   ]
