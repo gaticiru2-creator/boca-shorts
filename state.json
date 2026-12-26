@@ -835,15 +835,27 @@
       "title": "La polémica foto que subió Tobías Ramírez para chicanear a Boca",
       "ts": "2026-12-25T14:03:01.373124+00:00",
       "video": "BtIB_QVFZC8"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/especial-regalo-enner-valencia-michael-estrada-cerca-boca-camiseta-ecuador_0_bdjLQZ3EMt.html",
+      "title": "El especial regalo de Enner Valencia para un jugador que estuvo cerca de Boca",
+      "ts": "2026-12-26T00:10:03.434347+00:00",
+      "video": "FvL7jWwv5sA"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/boca-juniors-patrice-evra-riquelme-roman-despedida-carlos-tevez_0_ptbwCdXtOa.html",
+      "title": "Evra a puro Boca: camiseta y \"Román, llamame seis meses\"",
+      "ts": "2026-12-26T00:10:03.434347+00:00",
+      "video": "FvL7jWwv5sA"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/navidad-jugadores-boca-banda-cumbia-lautario-di-lollo_0_R48mGEoYJn.html",
+      "title": "El jugador de Boca que llevó una banda de cumbia a su casa para celebrar la Navidad",
+      "ts": "2026-12-26T00:10:03.434347+00:00",
+      "video": "FvL7jWwv5sA"
     }
   ],
   "recent_styles": [
-    {
-      "format": "debate",
-      "hook": "si_te_perdiste",
-      "opening": "Si estuviste desconectado de las redes, te perdiste novedades fuertes del mercado xeneize.",
-      "ts": "2026-12-23T04:23:05.499195+00:00"
-    },
     {
       "format": "resumen",
       "hook": "contraste",
@@ -885,20 +897,15 @@
       "hook": "contraste",
       "opening": "Se esperaba una tranquila Navidad de Leandro Paredes y, en cambio, un polémico selfie de River encendió la rivalidad.",
       "ts": "2026-12-25T14:03:01.373124+00:00"
+    },
+    {
+      "format": "tres_cosas",
+      "hook": "dato",
+      "opening": "Patrice Evra le pidió públicamente a Juan Román Riquelme que lo llame seis meses para jugar en Boca.",
+      "ts": "2026-12-26T00:10:03.434347+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-23T20:07:18.250165+00:00",
-      "video": "VM01N3W6y58",
-      "title": "Salida en el arco, millones Conmebol y nuevo préstamo",
-      "script": "Agustín Marchesín dejará Boca el 31 de diciembre y ya hay decisiones de peso para 2027. Acá tenés tres cosas fundamentales que tenés que saber hoy del Xeneize. La primera: Rodolfo Arruabarrena definió que el arquero no renueve su contrato tras su lesión de abril, ratificando a Álvaro Montero como el dueño indiscutido de los tres palos. La segunda: la Conmebol hizo oficial que el club recaudó dieciséis millones doscientos ochenta mil dólares por levantar la Copa Sudamericana y disputar la Libertadores durante 2026. Y la tercera: el delantero Gonzalo Morales no será tenido en cuenta por el cuerpo técnico y jugará a préstamo en Central Córdoba luego de su paso por Barracas Central. Para bancar esta pasión azul y oro todos los días, animate a suscribirte.",
-      "topics": [
-        "El arco de Boca: la decisión que analiza Arruabarrena para el 2027",
-        "Conmebol hizo oficial cuánto recaudó Boca por la Sudamericana: la comparación con Palmeiras",
-        "Boca mandará a Gonzalo Morales a préstamo a Central Córdoba tras su paso por Barracas Central"
-      ]
-    },
     {
       "ts": "2026-12-24T03:29:42.473530+00:00",
       "video": "6iynzONgdPY",
@@ -952,6 +959,17 @@
         "El detalle especial en la Navidad de Leandro Paredes y su familia",
         "Fue multicampeona con Boca y pasó de jugar sin estructura a formar a las juveniles argentinas: “Por ser mujeres no teníamos las mismas oportunidades”",
         "La polémica foto que subió Tobías Ramírez para chicanear a Boca"
+      ]
+    },
+    {
+      "ts": "2026-12-26T00:10:03.434347+00:00",
+      "video": "FvL7jWwv5sA",
+      "title": "El insólito pedido de Evra a Riquelme y regalos de Navidad",
+      "script": "Patrice Evra le pidió públicamente a Juan Román Riquelme que lo llame seis meses para jugar en Boca. Acá tenés tres perlitas del mundo xeneize que tenés que saber hoy. Primero, después del homenaje a Carlos Tevez, el histórico lateral francés subió un video con la azul y oro pidiéndole entre risas una chance a Román y prometiendo ser más profesional. Segundo, en plenas fiestas, Enner Valencia le mandó de regalo una camiseta del club a Michael Estrada, atacante de Liga de Quito que estuvo cerca de llegar a la Ribera en 2021. Y tercero, para celebrar la Nochebuena, el defensor Lautaro Di Lollo armó un fiestón en su casa y contrató a la banda de cumbia Erica y Su Sonora para tocar en vivo. Sumate a la comunidad dejando tu huella: dale a suscribirte.",
+      "topics": [
+        "El especial regalo de Enner Valencia para un jugador que estuvo cerca de Boca",
+        "Evra a puro Boca: camiseta y \"Román, llamame seis meses\"",
+        "El jugador de Boca que llevó una banda de cumbia a su casa para celebrar la Navidad"
       ]
     }
   ]
