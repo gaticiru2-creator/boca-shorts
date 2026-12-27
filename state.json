@@ -1,18 +1,6 @@
 {
   "used": [
     {
-      "id": "https://www.ole.com.ar/boca-juniors/boca-nuevo-titulo-copa-disputar-2028-copa-argentina-tabla-anual_0_JVPS4dvOUz.html",
-      "title": "Insólito: el reglamento de AFA clasificó a Boca a un trofeo de 2028",
-      "ts": "2026-12-13T00:43:32.368144+00:00",
-      "video": "oZz8L1bP2Vo"
-    },
-    {
-      "id": "https://www.ole.com.ar/boca-juniors/nombres-carpeta-puesto-clave-11-arruabarrena_0_V9pyecLoV8.html",
-      "title": "Los dos nombres en carpeta para un puesto clave en el 11 de Arruabarrena",
-      "ts": "2026-12-13T00:43:32.368144+00:00",
-      "video": "oZz8L1bP2Vo"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYk5NUm44RlYtWGN3RFpIOUp1STI0c1hDSElmWDRYT3dZako1cUxrNHB5OS16SU10UUJPeFROdjlHUmhZUENWdWtPUjhlSU0zdGtTYTRMWG9oaE9sNURWVEtXM3R0TGpiVk9wMTh3U2ZETTJWeUdENWtTSjNDdkJqaXA1aVlBVEU1djZxNlFNdGRMR1BjOWlKOU16cmpneUlGZDlJbW53aG81X09yVmc?oc=5",
       "title": "Miguel Merentiel y su futuro en Boca: la postura del club que podría cambiar su carrera en 2027",
       "ts": "2026-12-13T06:46:48.927890+00:00",
@@ -787,15 +775,21 @@
       "title": "Sin lugar en Boca, Maximiliano Zalazar se irá a préstamo por quinto año consecutivo",
       "ts": "2026-12-26T18:06:48.203802+00:00",
       "video": "bns9d-_hHug"
+    },
+    {
+      "id": "https://bolavip.com/ar/boca/boca-taso-el-pase-de-miguel-merentiel-y-espera-una-nueva-oferta-de-tigres",
+      "title": "Boca tasó el pase de Miguel Merentiel y espera una nueva oferta de Tigres",
+      "ts": "2026-12-27T04:14:28.442127+00:00",
+      "video": "XeZwQARtbLg"
+    },
+    {
+      "id": "https://bolavip.com/ar/futbolargentino/brian-aguirre-no-entra-en-los-planes-de-boca-y-platense-lo-quiere-como-refuerzo",
+      "title": "Brian Aguirre no entra en los planes de Boca y Platense lo quiere como refuerzo",
+      "ts": "2026-12-27T04:14:28.442127+00:00",
+      "video": "XeZwQARtbLg"
     }
   ],
   "recent_styles": [
-    {
-      "format": "debate",
-      "hook": "pregunta",
-      "opening": "¿Qué te parece que el presidente de la Nación se cruce con el ídolo de Boca en plena calle?",
-      "ts": "2026-12-24T03:29:42.473530+00:00"
-    },
     {
       "format": "resumen",
       "hook": "si_te_perdiste",
@@ -837,20 +831,15 @@
       "hook": "numero",
       "opening": "Veinte millones de euros es la impresionante cotización con la que Tomás Aranda cierra el año en lo más alto del fútbol argentino.",
       "ts": "2026-12-26T18:06:48.203802+00:00"
+    },
+    {
+      "format": "a_fondo",
+      "hook": "pregunta",
+      "opening": "¿Venderías a Miguel Merentiel si llega una oferta millonaria desde México?",
+      "ts": "2026-12-27T04:14:28.442127+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-24T19:01:36.991179+00:00",
-      "video": "gtRnL8lBT1E",
-      "title": "3 noticias de Boca: Javi García, bajas y oferta por Palacios",
-      "script": "¡Prestá atención, xeneize, que se mueven fichas clave en la Ribera! Acá van tres cosas que tenés que saber hoy. Primero, Rodolfo Arruabarrena definió que Javier García continúe en 2027: aunque no jugó ningún minuto en el año y está cerca de los cuarenta, el técnico lo considera indispensable para el grupo. Segundo, asoman partidas del plantel: el juvenil Camilo Rey Domenech está cerca de pasar a Universidad de Chile y Ángel Romero no renovará su vínculo a fin de año. Y tercero, hay una actualización por Tiago Palacios, porque la dirigencia ya elevó una primera propuesta formal de cuatro millones de dólares a Estudiantes de La Plata para sumarlo al ataque. Si querés bancar este contenido bien bostero, suscribite.",
-      "topics": [
-        "Boca, por Tiago Palacios: ¿para qué lo quiere el Vasco si ya tiene a Aranda y a Velasco?",
-        "Un caso poco común en Boca: no jugó ni un minuto pero es indispensable para Arruabarrena",
-        "El resumen del mercado de pases de Boca: altas, bajas y rumores"
-      ]
-    },
     {
       "ts": "2026-12-25T06:10:41.838386+00:00",
       "video": "u4zYQ1WImNA",
@@ -903,6 +892,16 @@
         "El nuevo reconocimiento mundial a la Bombonera que enorgullece a Boca",
         "Tomás Aranda desplazó a una figura de River y cerró el 2026 como el jugador más caro del fútbol argentino",
         "Sin lugar en Boca, Maximiliano Zalazar se irá a préstamo por quinto año consecutivo"
+      ]
+    },
+    {
+      "ts": "2026-12-27T04:14:28.442127+00:00",
+      "video": "XeZwQARtbLg",
+      "title": "¿Se va Merentiel? Boca rechazó una oferta y fijó su precio",
+      "script": "¿Venderías a Miguel Merentiel si llega una oferta millonaria desde México? El delantero uruguayo es el primer jugador del plantel con posibilidades reales de salir en este mercado. Tigres ofertó cuatro millones de dólares por el setenta por ciento de su ficha, el porcentaje que pertenece a Boca, pero el club consideró insuficiente ese monto. De todos modos, en la Ribera no cerraron la puerta: le fijaron una cotización a su pase y esperan una propuesta superadora para seguir negociando, pese a que la Bestia es una pieza fundamental en el esquema de Rodolfo Arruabarrena para la próxima temporada. Además, Brian Aguirre vuelve de su préstamo en Estudiantes y, como no entra en los planes del técnico, Platense pretende incorporarlo como refuerzo. Hacete parte de esta tribuna digital y dale a suscribirte.",
+      "topics": [
+        "Boca tasó el pase de Miguel Merentiel y espera una nueva oferta de Tigres",
+        "Brian Aguirre no entra en los planes de Boca y Platense lo quiere como refuerzo"
       ]
     }
   ]
