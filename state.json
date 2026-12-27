@@ -1,24 +1,6 @@
 {
   "used": [
     {
-      "id": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaUJTQ2lCdmR3OTZ4bTBfODYzejlsUW9HR1FKSGpDQWpoVXpOdWMyV1hsakhCN2lIYVNtWEg1ZndGM0Nkb0VuUm1xME5LNDlOemNBeE92WFFDWXRHS2NiN2c5X0hkMG1KeXgyX182TmdEbzFqVjc4VzJsU3FrRkk2SVBjWGR2Wk9NTWVVLVd1UVRkQ1RJaXc4VmpJVWtUMzZBcy1NVW9ZZzVvS1g3NGN3VE1PbjZaZWZFSDlxRjA1ejVxTndNQzRDX2JKQk1tT2xBNF96OWNObUI4eTBOU0dILXRB?oc=5",
-      "title": "Quién es el arquero de la Reserva de Boca que peleará el puesto con Brey",
-      "ts": "2026-12-13T13:36:48.382094+00:00",
-      "video": "9_asxkDhSPA"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPMDljLU1hYjZ4ZzJ1NmhyWnI5Z3JGQ0lnVGItSVVSdG10Tkg5TU9zTldoOVB6Nks0bVhFM3pVR0NmbVRJaWxVRlJhcDZCTVJaZmpwaFNEd0tyeDE3cFVTOEZMUjV1dXlUSUVFMWhqNlJOYmd5SU5fendhU1hrTGtiTHBnaVh3anF5aHdkemlnbkZNZHdWbW1DcWQxcTlNcVlfdTkxN1F5SmdHQXpic2VONk9rY0V5M2ROTlFXTGNHdWxDOHQ1d3pGX2tmTGJWaXR3M0pmY0FqRGE4ZUR1MlpvSHdMRVVxQ1pYS04xRnNMMnkxYXZHWGN2QmJnQXJXbEJZR1FZ?oc=5",
-      "title": "Las dos figuras de la Reserva que Arruabarrena mira para la pretemporada de Boca",
-      "ts": "2026-12-13T13:36:48.382094+00:00",
-      "video": "9_asxkDhSPA"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRl90anFTQmFGa2lfVVlvenM2RnQ1dVB6NXYxeHhBTUF1Y3VzNzEzZGxrVElzMkJrUXJidWg1X291OS1RNlhFU3FnSzRVVlY4TWREN0hjMDRxa1Bwa1EzaGlINDFNcEtxRVV6MlZ2QnNtc1dHSllObFlxWXp3MUsxTlloNHUxS3RGQ3RLVm4xc2lESng1bHNBS01rZUZmX0RjdjloQUF1aU9ta0pfaDFUQTJyRlZYSFhVN1lxdmNKRlBqNVpwLVpzck95ZC15X2lmR0VsVmd4T1dWeHlaSXh1NFJuaw?oc=5",
-      "title": "Sebastián Battaglia y Óscar Córdoba confirmaron su presencia en la despedida de Carlos Tevez",
-      "ts": "2026-12-13T13:36:48.382094+00:00",
-      "video": "9_asxkDhSPA"
-    },
-    {
       "id": "https://www.ole.com.ar/boca-juniors/bareiro-mensaje-despedir-ano-inolvidable-boca_0_WW8h28SIng.html",
       "title": "Bareiro y su mensaje para cerrar el 2026 con la gente de Boca: \"Fue un año...\"",
       "ts": "2026-12-13T22:50:38.834959+00:00",
@@ -778,15 +760,39 @@
       "title": "Paulo Dybala volvió a alejarse de Boca y coqueteó con seguir en Roma: “En 2027”",
       "ts": "2026-12-27T12:10:53.764043+00:00",
       "video": "lU_ihdi-OnQ"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/ano-bestial-merentiel-logro-futbol-argentino_0_ErSmyjx4LO.html",
+      "title": "Año Bestial: Merentiel y su logro en el fútbol argentino",
+      "ts": "2026-12-27T20:52:45.672182+00:00",
+      "video": "ptT-J0Q81WQ"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/paredes-arruabarrena-van-racha-boca-quiere-cortar-2026_0_wTKQCG49H8.html",
+      "title": "Paredes y Arruabarrena van por otra racha que Boca quiere cortar en 2026",
+      "ts": "2026-12-27T20:52:45.672182+00:00",
+      "video": "ptT-J0Q81WQ"
+    },
+    {
+      "id": "https://www.infobae.com/deportes/2026/12/27/boca-juniors-cerro-la-cesion-a-prestamo-de-dos-futbolistas/",
+      "title": "Boca Juniors cerró la cesión a préstamo de dos futbolistas",
+      "ts": "2026-12-27T20:52:45.672182+00:00",
+      "video": "ptT-J0Q81WQ"
+    },
+    {
+      "id": "https://bolavip.com/ar/boca/boca-cede-a-dos-futbolistas-a-platense-y-godoy-cruz-tras-no-ser-tenidos-en-cuenta-por-arruabarrena",
+      "title": "Boca cede a dos futbolistas a Platense y Godoy Cruz tras no ser tenidos en cuenta por Arruabarrena",
+      "ts": "2026-12-27T20:52:45.672182+00:00",
+      "video": "ptT-J0Q81WQ"
+    },
+    {
+      "id": "https://planetabj.com/noticias/dos-salidas-mas-en-boca-platense-y-godoy-cruz-se-llevan-a-jugadores-que-arruabarrena-no-tendra-en-cuenta-aWWZb6B945y4/",
+      "title": "Dos salidas más en Boca: Platense y Godoy Cruz se llevan a jugadores que Arruabarrena no tendrá en cuenta",
+      "ts": "2026-12-27T20:52:45.672182+00:00",
+      "video": "ptT-J0Q81WQ"
     }
   ],
   "recent_styles": [
-    {
-      "format": "tres_cosas",
-      "hook": "atencion",
-      "opening": "¡Prestá atención, xeneize, que se mueven fichas clave en la Ribera!",
-      "ts": "2026-12-24T19:01:36.991179+00:00"
-    },
     {
       "format": "debate",
       "hook": "numero",
@@ -828,20 +834,15 @@
       "hook": "dato",
       "opening": "Carlos Tevez le recomendó a Boca la contratación de Matías Galarza para reforzar el mediocampo.",
       "ts": "2026-12-27T12:10:53.764043+00:00"
+    },
+    {
+      "format": "resumen",
+      "hook": "contraste",
+      "opening": "Pese a la exigente rotación por el apretado calendario, Miguel Merentiel cerró el año consagrándose como el futbolista con más partidos de t",
+      "ts": "2026-12-27T20:52:45.672182+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-25T14:03:01.373124+00:00",
-      "video": "BtIB_QVFZC8",
-      "title": "Navidad familiar, polémica en River y el impulso femenino de Boca",
-      "script": "Se esperaba una tranquila Navidad de Leandro Paredes y, en cambio, un polémico selfie de River encendió la rivalidad. El capitán de Boca compartió en sus redes una foto familiar con su esposa Camila y sus tres hijos, además de una botella de vino con su nombre, celebrando la fecha junto a su madre y hermanas. Por su lado, Tobías Ramírez subió a Instagram una imagen con una cabeza de cerdo y la frase de la canción de cancha, provocando a los xeneizes justo antes de la Nochebuena. En el plano femenino, Clarisa Huber, exjugadora del Xeneize y ahora ayudante de campo, sigue sumando títulos con las juveniles de la selección Argentina, tras una trayectoria de veinte trofeos en Boca y un paso por Zaragoza. No te pierdas nada, mantené la pasión viva y suscribite al canal.",
-      "topics": [
-        "El detalle especial en la Navidad de Leandro Paredes y su familia",
-        "Fue multicampeona con Boca y pasó de jugar sin estructura a formar a las juveniles argentinas: “Por ser mujeres no teníamos las mismas oportunidades”",
-        "La polémica foto que subió Tobías Ramírez para chicanear a Boca"
-      ]
-    },
     {
       "ts": "2026-12-26T00:10:03.434347+00:00",
       "video": "FvL7jWwv5sA",
@@ -892,6 +893,19 @@
       "topics": [
         "Tevez recomendó un jugador para Boca: \"Tiene mucha personalidad\"",
         "Paulo Dybala volvió a alejarse de Boca y coqueteó con seguir en Roma: “En 2027”"
+      ]
+    },
+    {
+      "ts": "2026-12-27T20:52:45.672182+00:00",
+      "video": "ptT-J0Q81WQ",
+      "title": "El récord de Merentiel y dos salidas confirmadas en Boca",
+      "script": "Pese a la exigente rotación por el apretado calendario, Miguel Merentiel cerró el año consagrándose como el futbolista con más partidos de toda la Argentina. La Bestia acumuló cincuenta y dos presencias con la camiseta xeneize, superando a Santiago Ascacibar y Lautaro Blanco como pieza indiscutida del Vasco Arruabarrena. Además, el cierre de 2026 puede traer otra alegría: el diario uruguayo El País nominó a Leandro Paredes al premio Rey de América y a Arruabarrena entre los mejores técnicos del continente. En paralelo, avanza la depuración del plantel: la dirigencia ya acordó las cesiones del defensor Renzo Giampaoli a Platense, a préstamo por un año con opción de compra, y de Joaquín Ruiz a Godoy Cruz. Unite a nuestra comunidad xeneize y acordate de suscribirte.",
+      "topics": [
+        "Año Bestial: Merentiel y su logro en el fútbol argentino",
+        "Paredes y Arruabarrena van por otra racha que Boca quiere cortar en 2026",
+        "Boca Juniors cerró la cesión a préstamo de dos futbolistas",
+        "Boca cede a dos futbolistas a Platense y Godoy Cruz tras no ser tenidos en cuenta por Arruabarrena",
+        "Dos salidas más en Boca: Platense y Godoy Cruz se llevan a jugadores que Arruabarrena no tendrá en cuenta"
       ]
     }
   ]
