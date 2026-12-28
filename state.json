@@ -1,24 +1,6 @@
 {
   "used": [
     {
-      "id": "https://www.ole.com.ar/boca-juniors/bareiro-mensaje-despedir-ano-inolvidable-boca_0_WW8h28SIng.html",
-      "title": "Bareiro y su mensaje para cerrar el 2026 con la gente de Boca: \"Fue un año...\"",
-      "ts": "2026-12-13T22:50:38.834959+00:00",
-      "video": "ucBsPq-ijpo"
-    },
-    {
-      "id": "https://www.ole.com.ar/boca-juniors/boca-2026-contraste-efectividad-partidos-eliminacion-directa-comparacion_0_RSYXOzOIDO.html",
-      "title": "El contraste de Boca en los mata-mata: del caos en 2025 al tremendo porcentaje de triunfos con el Vasco",
-      "ts": "2026-12-13T22:50:38.834959+00:00",
-      "video": "ucBsPq-ijpo"
-    },
-    {
-      "id": "https://www.ole.com.ar/boca-juniors/mercado-pases-boca-salidas-ventas-millonarias-leonel-flores-milton-delgado_0_CGceyQdWIv.html",
-      "title": "De las posibles ventas millonarias a la limpieza del plantel: el mercado que se le viene a Boca",
-      "ts": "2026-12-13T22:50:38.834959+00:00",
-      "video": "ucBsPq-ijpo"
-    },
-    {
       "id": "https://www.ole.com.ar/boca-juniors/agenda-boca-libertadores-2026-fechas-tenes-saber_0_oVeHChOoHp.html",
       "title": "La agenda de Boca en la Libertadores 2027: las fechas que tenés que saber",
       "ts": "2026-12-14T07:06:08.099400+00:00",
@@ -790,15 +772,33 @@
       "title": "Dos salidas más en Boca: Platense y Godoy Cruz se llevan a jugadores que Arruabarrena no tendrá en cuenta",
       "ts": "2026-12-27T20:52:45.672182+00:00",
       "video": "ptT-J0Q81WQ"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/refuerzo-millonario-palmeiras-recopa-sudamericana-boca-2027_0_7v3kN2rh0k.html",
+      "title": "Atención, Boca: Palmeiras tiene cerrado un refuerzo millonario para la Recopa",
+      "ts": "2026-12-28T05:11:09.991238+00:00",
+      "video": "nSE12pC7ulY"
+    },
+    {
+      "id": "https://www.infobae.com/deportes/2026/12/28/la-nueva-estrella-que-compro-palmeiras-para-reforzar-su-ataque-de-cara-a-la-recopa-sudamericana-ante-boca-juniors/",
+      "title": "La nueva estrella que compró Palmeiras para reforzar su ataque de cara a la Recopa Sudamericana ante Boca Juniors",
+      "ts": "2026-12-28T05:11:09.991238+00:00",
+      "video": "nSE12pC7ulY"
+    },
+    {
+      "id": "https://bolavip.com/ar/boca/argentinos-quiere-a-lucas-blondel-y-ya-le-hizo-una-oferta-formal-a-boca",
+      "title": "Argentinos quiere a Lucas Blondel y ya le hizo una oferta formal a Boca",
+      "ts": "2026-12-28T05:11:09.991238+00:00",
+      "video": "nSE12pC7ulY"
+    },
+    {
+      "id": "https://bolavip.com/ar/futbolargentino/sonrien-boca-river-y-san-lorenzo-lanus-permitiria-publico-visitante-durante-la-liga-profesional-2027",
+      "title": "Sonríen Boca, River y San Lorenzo: Lanús permitiría público visitante durante la Liga Profesional 2027",
+      "ts": "2026-12-28T05:11:09.991238+00:00",
+      "video": "nSE12pC7ulY"
     }
   ],
   "recent_styles": [
-    {
-      "format": "debate",
-      "hook": "numero",
-      "opening": "Setenta y cuatro es el puesto que consiguió Leandro Paredes en el ranking de The Guardian con los mejores futbolistas del mundo de 2026.",
-      "ts": "2026-12-25T06:10:41.838386+00:00"
-    },
     {
       "format": "resumen",
       "hook": "contraste",
@@ -840,20 +840,15 @@
       "hook": "contraste",
       "opening": "Pese a la exigente rotación por el apretado calendario, Miguel Merentiel cerró el año consagrándose como el futbolista con más partidos de t",
       "ts": "2026-12-27T20:52:45.672182+00:00"
+    },
+    {
+      "format": "ultimo_momento",
+      "hook": "si_te_perdiste",
+      "opening": "Si estuviste desconectado en las últimas horas, ponete al día porque hay movimientos fuertes que involucran a Boca.",
+      "ts": "2026-12-28T05:11:09.991238+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-26T00:10:03.434347+00:00",
-      "video": "FvL7jWwv5sA",
-      "title": "El insólito pedido de Evra a Riquelme y regalos de Navidad",
-      "script": "Patrice Evra le pidió públicamente a Juan Román Riquelme que lo llame seis meses para jugar en Boca. Acá tenés tres perlitas del mundo xeneize que tenés que saber hoy. Primero, después del homenaje a Carlos Tevez, el histórico lateral francés subió un video con la azul y oro pidiéndole entre risas una chance a Román y prometiendo ser más profesional. Segundo, en plenas fiestas, Enner Valencia le mandó de regalo una camiseta del club a Michael Estrada, atacante de Liga de Quito que estuvo cerca de llegar a la Ribera en 2021. Y tercero, para celebrar la Nochebuena, el defensor Lautaro Di Lollo armó un fiestón en su casa y contrató a la banda de cumbia Erica y Su Sonora para tocar en vivo. Sumate a la comunidad dejando tu huella: dale a suscribirte.",
-      "topics": [
-        "El especial regalo de Enner Valencia para un jugador que estuvo cerca de Boca",
-        "Evra a puro Boca: camiseta y \"Román, llamame seis meses\"",
-        "El jugador de Boca que llevó una banda de cumbia a su casa para celebrar la Navidad"
-      ]
-    },
     {
       "ts": "2026-12-26T09:04:34.382265+00:00",
       "video": "Turc38HHTRA",
@@ -906,6 +901,18 @@
         "Boca Juniors cerró la cesión a préstamo de dos futbolistas",
         "Boca cede a dos futbolistas a Platense y Godoy Cruz tras no ser tenidos en cuenta por Arruabarrena",
         "Dos salidas más en Boca: Platense y Godoy Cruz se llevan a jugadores que Arruabarrena no tendrá en cuenta"
+      ]
+    },
+    {
+      "ts": "2026-12-28T05:11:09.991238+00:00",
+      "video": "nSE12pC7ulY",
+      "title": "Refuerzo millonario de Palmeiras, oferta por Blondel y visitantes",
+      "script": "Si estuviste desconectado en las últimas horas, ponete al día porque hay movimientos fuertes que involucran a Boca. De cara a la Recopa Sudamericana, Palmeiras no pierde el tiempo y cerró a su primer refuerzo millonario. El club brasileño acordó la compra del delantero Lucas Barbosa, de Red Bull Bragantino, por una cifra cercana a los ocho millones de dólares. Mientras tanto, en el plano local, Argentinos Juniors ya le presentó una oferta formal a la dirigencia xeneize para quedarse con Lucas Blondel. El lateral derecho regresó de su préstamo en Huracán y busca continuidad para la próxima temporada. Además, Lanús anunció su intención de habilitar público visitante en dos mil veintisiete, por lo que los hinchas xeneizes podrían viajar de visitante en la fecha ocho del Apertura. No dejes de suscribirte para mantener viva la pasión por los colores.",
+      "topics": [
+        "Atención, Boca: Palmeiras tiene cerrado un refuerzo millonario para la Recopa",
+        "La nueva estrella que compró Palmeiras para reforzar su ataque de cara a la Recopa Sudamericana ante Boca Juniors",
+        "Argentinos quiere a Lucas Blondel y ya le hizo una oferta formal a Boca",
+        "Sonríen Boca, River y San Lorenzo: Lanús permitiría público visitante durante la Liga Profesional 2027"
       ]
     }
   ]
