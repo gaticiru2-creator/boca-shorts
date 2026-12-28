@@ -1,42 +1,6 @@
 {
   "used": [
     {
-      "id": "https://www.ole.com.ar/boca-juniors/agenda-boca-libertadores-2026-fechas-tenes-saber_0_oVeHChOoHp.html",
-      "title": "La agenda de Boca en la Libertadores 2027: las fechas que tenés que saber",
-      "ts": "2026-12-14T07:06:08.099400+00:00",
-      "video": "F_7wOV6tg-M"
-    },
-    {
-      "id": "https://www.ole.com.ar/futbol-internacional/mls/major-league-soccer-final-mls-cup-new-england-vs-vancouver-whitecaps-ex-boca-andres-cubas-luca-langoni_0_TzTQwcNe3h.html",
-      "title": "Los dos ex Boca que siguen en carrera por conquistar la MLS 2026",
-      "ts": "2026-12-14T07:06:08.099400+00:00",
-      "video": "F_7wOV6tg-M"
-    },
-    {
-      "id": "https://bolavip.com/ar/boca/boca-hoy-homenaje-a-arruabarrena-inminente-venta-de-weigandt-max-verstappen-y-mas",
-      "title": "Boca hoy: homenaje a Arruabarrena, inminente venta de Weigandt, Max Verstappen y más",
-      "ts": "2026-12-14T07:06:08.099400+00:00",
-      "video": "F_7wOV6tg-M"
-    },
-    {
-      "id": "https://planetabj.com/noticias/boca-hoy-los-posibles-rivales-para-la-libertadores-que-pasara-con-saralegui-y-los-objetivos-para-este-mercado-a0nel2x3JCSI/",
-      "title": "Boca hoy: los posibles rivales para la Libertadores, qué pasará con Saralegui y los objetivos para este mercado",
-      "ts": "2026-12-14T15:19:30.215035+00:00",
-      "video": "QbdlnaFadFs"
-    },
-    {
-      "id": "https://planetabj.com/noticias/saralegui-nombre-clave-en-este-mercado-de-boca-se-queda-o-se-va-como-parte-de-pago-awow31T2PMOR/",
-      "title": "Saralegui, nombre clave en este mercado de Boca: se queda o se va como parte de pago",
-      "ts": "2026-12-14T15:19:30.215035+00:00",
-      "video": "QbdlnaFadFs"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTDgzSUd1ZHozNUJnN0xOd2JsNUNlckM5TXdVTFZRcGxaTVZJa3otbzVLVTZnS1RVdXlrS2huYU5leTdVdW02cTFBTG1mSlljdE1aN0w0am92SGpEaXptT3ZrOU5Lb3Vadmd2RDRVcUU0TERsRGNBZ3NIcnpucmZlcDI3MjNSdU9HVFEtd3BKV0pjSllXUFF6RWJjYWZOYVg1?oc=5",
-      "title": "Ryan Giggs se suma a la despedida de Tevez en la bombonera",
-      "ts": "2026-12-14T15:19:30.215035+00:00",
-      "video": "QbdlnaFadFs"
-    },
-    {
       "id": "https://www.ole.com.ar/futbol-internacional/conmebo-ranking-top-30-clubes-argentinos-influye-sorteos-libertadores-sudamericana-2027_0_MuVKNZ8TlA.html",
       "title": "Conmebol actualizó el ranking de clubes: los argentinos que integran el Top 30 y cómo influye para la Copa Libertadores y la Sudamericana 2027",
       "ts": "2026-12-14T22:53:47.904321+00:00",
@@ -796,15 +760,21 @@
       "title": "Sonríen Boca, River y San Lorenzo: Lanús permitiría público visitante durante la Liga Profesional 2027",
       "ts": "2026-12-28T05:11:09.991238+00:00",
       "video": "nSE12pC7ulY"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/aranda-flores-pibes-boca-mandan-mundo_0_PuRCWAKYPR.html",
+      "title": "Aranda y Flores, las joyas xeneizes que lideran un prestigioso ranking mundial: a quiénes superan",
+      "ts": "2026-12-28T18:04:57.556759+00:00",
+      "video": "YN7CmhpdsoU"
+    },
+    {
+      "id": "https://bolavip.com/ar/boca/necaxa-vuelve-a-la-carga-por-williams-alarcon-gran-candidato-a-salir-de-boca",
+      "title": "Necaxa vuelve a la carga por Williams Alarcón, gran candidato a salir de Boca",
+      "ts": "2026-12-28T18:04:57.556759+00:00",
+      "video": "YN7CmhpdsoU"
     }
   ],
   "recent_styles": [
-    {
-      "format": "resumen",
-      "hook": "contraste",
-      "opening": "Se esperaba una tranquila Navidad de Leandro Paredes y, en cambio, un polémico selfie de River encendió la rivalidad.",
-      "ts": "2026-12-25T14:03:01.373124+00:00"
-    },
     {
       "format": "tres_cosas",
       "hook": "dato",
@@ -846,19 +816,15 @@
       "hook": "si_te_perdiste",
       "opening": "Si estuviste desconectado en las últimas horas, ponete al día porque hay movimientos fuertes que involucran a Boca.",
       "ts": "2026-12-28T05:11:09.991238+00:00"
+    },
+    {
+      "format": "debate",
+      "hook": "numero",
+      "opening": "Tres noticias que están moviendo la Bombonera.",
+      "ts": "2026-12-28T18:04:57.556759+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-26T09:04:34.382265+00:00",
-      "video": "Turc38HHTRA",
-      "title": "Estratégia de fichajes y el nuevo título femenino: ¿Qué decís?",
-      "script": "¡Atenti, xeneize! Arruabarrena ya dejó clara su política de mercado: este 2027 buscará pocos refuerzos y depurará a los que tienen escasos minutos, sin achicar ni ampliar demasiado el plantel. Por otro lado, el fútbol femenino de Boca volvió a levantar un trofeo, al coronarse campeón del Clausura tras una definición agónica contra Talleres. Con este título, Boca suma otra copa al palmarés que ya incluye la Tabla Anual, la Copa Argentina y la Sudamericana. ¿Cómo te parece la combinación de una estrategia de fichajes contenida y el impulso a la femenina para volver a la Libertadores? Decime en los comentarios y, si te gusta estar al día con la Bombonera, suscribite al canal.",
-      "topics": [
-        "Boca encamina salidas en el mercado de pases: los prescindibles, los posibles cedidos y los que serían vendidos",
-        "Fútbol femenino: Boca fue campeón del Clausura tras una definición agónica ante Talleres"
-      ]
-    },
     {
       "ts": "2026-12-26T18:06:48.203802+00:00",
       "video": "bns9d-_hHug",
@@ -913,6 +879,16 @@
         "La nueva estrella que compró Palmeiras para reforzar su ataque de cara a la Recopa Sudamericana ante Boca Juniors",
         "Argentinos quiere a Lucas Blondel y ya le hizo una oferta formal a Boca",
         "Sonríen Boca, River y San Lorenzo: Lanús permitiría público visitante durante la Liga Profesional 2027"
+      ]
+    },
+    {
+      "ts": "2026-12-28T18:04:57.556759+00:00",
+      "video": "YN7CmhpdsoU",
+      "title": "Tres novedades: Flores en el ranking y Alarcón cerca de Necaxa",
+      "script": "Tres noticias que están moviendo la Bombonera. Primero, el CIES Football Observatory ubicó a Leonel Flores, la joya de la cantera, entre los mejores del mundo en su categoría, superando a varios nombres europeos. Segundo, según versiones, el mediocampista chileno Williams Alarcón podría recibir una oferta del club mexicano Necaxa, ya que el Xeneize lo tiene como prescindible y busca opciones. Estos datos podrían influir en la agenda del mercado de pases que Arruabarrena está armando para 2027. ¿Qué pensás, debería Boca intentar retener a Alarcón o dejarlo marchar, y cómo valorás el reconocimiento internacional de Flores para su futuro en la primera? Decime en los comentarios y, para seguir al día con todo lo xeneize, suscribite al canal.",
+      "topics": [
+        "Aranda y Flores, las joyas xeneizes que lideran un prestigioso ranking mundial: a quiénes superan",
+        "Necaxa vuelve a la carga por Williams Alarcón, gran candidato a salir de Boca"
       ]
     }
   ]
