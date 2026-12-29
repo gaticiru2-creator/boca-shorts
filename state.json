@@ -1,30 +1,6 @@
 {
   "used": [
     {
-      "id": "https://www.ole.com.ar/futbol-internacional/conmebo-ranking-top-30-clubes-argentinos-influye-sorteos-libertadores-sudamericana-2027_0_MuVKNZ8TlA.html",
-      "title": "Conmebol actualizó el ranking de clubes: los argentinos que integran el Top 30 y cómo influye para la Copa Libertadores y la Sudamericana 2027",
-      "ts": "2026-12-14T22:53:47.904321+00:00",
-      "video": "HVHxMkGQ0fc"
-    },
-    {
-      "id": "https://www.infobae.com/deportes/2026/12/14/la-conmebol-actualizo-el-ranking-con-los-mejores-30-equipos-de-la-libertadores-como-quedaron-boca-y-river-tras-sus-titulos/",
-      "title": "La Conmebol actualizó el ranking con los mejores 30 equipos de la Libertadores: cómo quedaron Boca y River tras sus títulos",
-      "ts": "2026-12-14T22:53:47.904321+00:00",
-      "video": "HVHxMkGQ0fc"
-    },
-    {
-      "id": "https://www.infobae.com/deportes/2026/12/14/boca-juniors-negocia-en-simultaneo-por-dos-figuras-del-futbol-argentino-que-falta-para-que-sean-refuerzos/",
-      "title": "Boca Juniors negocia en simultáneo por dos figuras del fútbol argentino: qué falta para que sean refuerzos",
-      "ts": "2026-12-14T22:53:47.904321+00:00",
-      "video": "HVHxMkGQ0fc"
-    },
-    {
-      "id": "https://lanumero12.com.ar/boca-supero-river-ranking-conmebol-2027/",
-      "title": "Boca superó a River en el ranking que define los bombos de la Libertadores 2027",
-      "ts": "2026-12-14T22:53:47.904321+00:00",
-      "video": "HVHxMkGQ0fc"
-    },
-    {
       "id": "https://www.ole.com.ar/boca-juniors/paredes-merentiel-compinches-boca-vacaciones-juntos-miami_0_iV2UGcwiY4.html",
       "title": "Paredes y Merentiel, de compinches en Boca a vacacionar juntos en Miami",
       "ts": "2026-12-15T09:13:20.135242+00:00",
@@ -772,15 +748,33 @@
       "title": "Necaxa vuelve a la carga por Williams Alarcón, gran candidato a salir de Boca",
       "ts": "2026-12-28T18:04:57.556759+00:00",
       "video": "YN7CmhpdsoU"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/mateodelblanco-boca-juanromanriquelme-vascoarruabarrena-lautaroblanco-racingdeestrasburgo-ligue1_0_CxYBNPUzrN.html",
+      "title": "La ventana que se le abrió a Boca por una prioridad para el Vasco Arruabarrena",
+      "ts": "2026-12-29T02:07:24.275965+00:00",
+      "video": "eZ_4jqok3n4"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/tiagopalacios-boca-estudiantes-agustinalayes-vascoarruabarrena-miltongimenez_0_U80Dal0whj.html",
+      "title": "La revelación desde Estudiantes sobre el pase de Tiago Palacios: \"Lo de Boca hoy no está\"",
+      "ts": "2026-12-29T02:07:24.275965+00:00",
+      "video": "eZ_4jqok3n4"
+    },
+    {
+      "id": "https://www.infobae.com/deportes/2026/12/29/las-novedades-del-mercado-de-pases-de-boca-juniors-la-salida-que-puede-destrabar-un-refuerzo-y-la-negociacion-que-se-complico/",
+      "title": "Las novedades del mercado de pases de Boca Juniors: la salida que puede destrabar un refuerzo y la negociación que se complicó",
+      "ts": "2026-12-29T02:07:24.275965+00:00",
+      "video": "eZ_4jqok3n4"
+    },
+    {
+      "id": "https://www.infobae.com/deportes/2026/12/28/boca-juniors-avanzo-en-las-negociaciones-para-incorporar-a-un-jugador-del-futbol-frances-esta-cada-vez-mas-cerca/",
+      "title": "Boca Juniors avanzó en las negociaciones para incorporar a un jugador del fútbol francés: “Está cada vez más cerca”",
+      "ts": "2026-12-29T02:07:24.275965+00:00",
+      "video": "eZ_4jqok3n4"
     }
   ],
   "recent_styles": [
-    {
-      "format": "tres_cosas",
-      "hook": "dato",
-      "opening": "Patrice Evra le pidió públicamente a Juan Román Riquelme que lo llame seis meses para jugar en Boca.",
-      "ts": "2026-12-26T00:10:03.434347+00:00"
-    },
     {
       "format": "debate",
       "hook": "atencion",
@@ -822,20 +816,15 @@
       "hook": "numero",
       "opening": "Tres noticias que están moviendo la Bombonera.",
       "ts": "2026-12-28T18:04:57.556759+00:00"
+    },
+    {
+      "format": "a_fondo",
+      "hook": "dato",
+      "opening": "Boca acelera a fondo para incorporar a Mateo Del Blanco y darle a Rodolfo Arruabarrena uno de sus pedidos prioritarios para 2027.",
+      "ts": "2026-12-29T02:07:24.275965+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-26T18:06:48.203802+00:00",
-      "video": "bns9d-_hHug",
-      "title": "Tomás Aranda récord en el fútbol argentino y orgullo en la Bombonera",
-      "script": "Veinte millones de euros es la impresionante cotización con la que Tomás Aranda cierra el año en lo más alto del fútbol argentino. La joya de diecinueve años, que ya porta la diez y sumó tres títulos con el club, desplazó a Thiago Almada y se transformó en el jugador más valioso del plano local. Además, La Bombonera recibió una nueva distinción internacional: la plataforma OneFootball la eligió entre los estadios más icónicos del planeta que cualquier fanático del fútbol tiene que visitar alguna vez en la vida. Y en el rubro salidas, el delantero Maximiliano Zalazar no será tenido en cuenta por Rodolfo Arruabarrena y pasará a préstamo por un año con opción de compra a Atlético Tucumán. Poné primera y dale a suscribirte para acompañar el día a día del club.",
-      "topics": [
-        "El nuevo reconocimiento mundial a la Bombonera que enorgullece a Boca",
-        "Tomás Aranda desplazó a una figura de River y cerró el 2026 como el jugador más caro del fútbol argentino",
-        "Sin lugar en Boca, Maximiliano Zalazar se irá a préstamo por quinto año consecutivo"
-      ]
-    },
     {
       "ts": "2026-12-27T04:14:28.442127+00:00",
       "video": "XeZwQARtbLg",
@@ -889,6 +878,18 @@
       "topics": [
         "Aranda y Flores, las joyas xeneizes que lideran un prestigioso ranking mundial: a quiénes superan",
         "Necaxa vuelve a la carga por Williams Alarcón, gran candidato a salir de Boca"
+      ]
+    },
+    {
+      "ts": "2026-12-29T02:07:24.275965+00:00",
+      "video": "eZ_4jqok3n4",
+      "title": "Boca acelera por Mateo Del Blanco: las novedades del mercado",
+      "script": "Boca acelera a fondo para incorporar a Mateo Del Blanco y darle a Rodolfo Arruabarrena uno de sus pedidos prioritarios para 2027. Las negociaciones con el Racing de Estrasburgo de Francia ya están en marcha y el regreso del ex lateral izquierdo de Unión está cada vez más cerca, según reveló el periodista Fabrizio Romano. El Vasco le pidió especialmente este puesto a Juan Román Riquelme para tener una alternativa que compita directamente con Lautaro Blanco de cara a la próxima Copa Libertadores. Además, Agustín Alayes reconoció desde Estudiantes que el pase de Tiago Palacios hoy no está avanzado tras una diferencia en las cifras económicas. Si te apasiona estar informado con la verdad del Xeneize, dale al botón de suscribirte.",
+      "topics": [
+        "La ventana que se le abrió a Boca por una prioridad para el Vasco Arruabarrena",
+        "La revelación desde Estudiantes sobre el pase de Tiago Palacios: \"Lo de Boca hoy no está\"",
+        "Las novedades del mercado de pases de Boca Juniors: la salida que puede destrabar un refuerzo y la negociación que se complicó",
+        "Boca Juniors avanzó en las negociaciones para incorporar a un jugador del fútbol francés: “Está cada vez más cerca”"
       ]
     }
   ]
