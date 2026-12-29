@@ -1,18 +1,6 @@
 {
   "used": [
     {
-      "id": "https://planetabj.com/noticias/el-peor-grupo-que-le-podria-tocar-a-boca-en-la-copa-libertadores-2027-aOHm87U8k7SS/",
-      "title": "El peor grupo que le podría tocar a Boca en la Copa Libertadores 2027",
-      "ts": "2026-12-15T17:09:07.328802+00:00",
-      "video": "9M4eti6_tP4"
-    },
-    {
-      "id": "https://planetabj.com/noticias/rodolfo-arruabarrena-quiere-si-o-si-en-boca-a-tiago-palacios-para-2027-ayQMS7u00tf1/",
-      "title": "Rodolfo Arruabarrena quiere sí o sí en Boca a Tiago Palacios para 2027",
-      "ts": "2026-12-15T17:09:07.328802+00:00",
-      "video": "9M4eti6_tP4"
-    },
-    {
       "id": "https://www.ole.com.ar/boca-juniors/riquelme-paredes-merentiel-villa_0_c8nVlSlYYg.html",
       "title": "El uno por uno de Riquelme y los campeones de Boca: de \"Paredes no se vende\" a \"Merentiel tiene contrato...\"",
       "ts": "2026-12-16T01:05:48.839071+00:00",
@@ -772,15 +760,21 @@
       "title": "Diego Martínez destacó características de Arruabarrena como DT: “Lo que ha hecho en Boca es tremendo”",
       "ts": "2026-12-29T10:08:05.165958+00:00",
       "video": "DiZpKzjQclM"
+    },
+    {
+      "id": "https://lanumero12.com.ar/boca-camilo-rey-domenech-jugara-chile/",
+      "title": "Sin lugar en Boca: Camilo Rey Domenech jugará en Chile",
+      "ts": "2026-12-29T18:03:58.200373+00:00",
+      "video": "AYAs3iBQUEA"
+    },
+    {
+      "id": "https://bolavip.com/ar/boca/lucas-janson-fue-autocritico-sobre-su-paso-por-boca-no-fue-el-mejor",
+      "title": "Lucas Janson fue autocrítico sobre su paso por Boca: “No fue el mejor”",
+      "ts": "2026-12-29T18:03:58.200373+00:00",
+      "video": "AYAs3iBQUEA"
     }
   ],
   "recent_styles": [
-    {
-      "format": "resumen",
-      "hook": "numero",
-      "opening": "Veinte millones de euros es la impresionante cotización con la que Tomás Aranda cierra el año en lo más alto del fútbol argentino.",
-      "ts": "2026-12-26T18:06:48.203802+00:00"
-    },
     {
       "format": "a_fondo",
       "hook": "pregunta",
@@ -822,19 +816,15 @@
       "hook": "pregunta",
       "opening": "¿Sabías qué figura de Boca superó a Lionel Messi y a Neymar en una estadística internacional?",
       "ts": "2026-12-29T10:08:05.165958+00:00"
+    },
+    {
+      "format": "debate",
+      "hook": "atencion",
+      "opening": "¡Paren la pelota, que vienen dos temas calientes!",
+      "ts": "2026-12-29T18:03:58.200373+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-27T12:10:53.764043+00:00",
-      "video": "lU_ihdi-OnQ",
-      "title": "El volante que recomendó Tevez y la señal de Dybala",
-      "script": "Carlos Tevez le recomendó a Boca la contratación de Matías Galarza para reforzar el mediocampo. El Apache, que conoce bien al volante de su etapa como técnico en Talleres de Córdoba, destacó su capacidad para recuperar pelotas y su calidad técnica. Además, explicó que tiene personalidad para adaptarse al esquema de Rodolfo Arruabarrena y ser la alternativa cuando Leandro Paredes necesite descansar. En otro frente, Paulo Dybala enfrió el interés de Juan Román Riquelme tras publicar un mensaje en redes sociales insinuando que seguirá en la Roma durante 2027. ¿Le harías caso a la recomendación de Tevez para traer a Galarza al mediocampo o irías por otro refuerzo? Dejá tu mensaje en los comentarios y acordate de suscribirte para seguir de cerca la actualidad de Boca.",
-      "topics": [
-        "Tevez recomendó un jugador para Boca: \"Tiene mucha personalidad\"",
-        "Paulo Dybala volvió a alejarse de Boca y coqueteó con seguir en Roma: “En 2027”"
-      ]
-    },
     {
       "ts": "2026-12-27T20:52:45.672182+00:00",
       "video": "ptT-J0Q81WQ",
@@ -891,6 +881,16 @@
         "Paredes, por encima de Messi y Neymar en un informe internacional",
         "Independiente pretende a Milton Giménez: la postura de Boca",
         "Diego Martínez destacó características de Arruabarrena como DT: “Lo que ha hecho en Boca es tremendo”"
+      ]
+    },
+    {
+      "ts": "2026-12-29T18:03:58.200373+00:00",
+      "video": "AYAs3iBQUEA",
+      "title": "Janson se autocrítica y Rey Domenech al Chile: ¿qué opinás?",
+      "script": "¡Paren la pelota, que vienen dos temas calientes! Primero, el delantero Lucas Janson reconoció que su paso por Boca no fue el mejor y se mostró autocrítico en una entrevista reciente. Segundo, el mediocampista de 20 años Camilo Rey Domenech será cedido a Universidad de Chile por un año, buscando minutos bajo las órdenes de Fernando Gago. El Xeneize sigue trabajando en la planificación del plantel y este préstamo forma parte de la política de dar minutos a los juveniles. ¿Qué pensás, debería Janson buscar volver al club o buscar otro rumbo, y creés que Rey Domenech podrá relucir en la Superliga chilena? Dejá tu opinión en los comentarios y, para no perderte nada de la Bombonera, suscribite al canal.",
+      "topics": [
+        "Sin lugar en Boca: Camilo Rey Domenech jugará en Chile",
+        "Lucas Janson fue autocrítico sobre su paso por Boca: “No fue el mejor”"
       ]
     }
   ]
