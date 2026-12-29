@@ -1,24 +1,6 @@
 {
   "used": [
     {
-      "id": "https://www.ole.com.ar/boca-juniors/paredes-merentiel-compinches-boca-vacaciones-juntos-miami_0_iV2UGcwiY4.html",
-      "title": "Paredes y Merentiel, de compinches en Boca a vacacionar juntos en Miami",
-      "ts": "2026-12-15T09:13:20.135242+00:00",
-      "video": "SBMclXDQiS8"
-    },
-    {
-      "id": "https://www.ole.com.ar/boca-juniors/boca-river-globesoccerawards-realmadrid-superclasico-barcelona-penarol-flamengo-dubai-manchesterunited-bayernmunich-liverpool-juventus-votopopular-atlantisthepalm_0_uYxaMbf9sT.html",
-      "title": "El premio internacional por el que Boca competirá con River y las grandes potencias de Europa",
-      "ts": "2026-12-15T09:13:20.135242+00:00",
-      "video": "SBMclXDQiS8"
-    },
-    {
-      "id": "https://bolavip.com/ar/boca/boca-supero-a-river-y-ahora-cuenta-con-el-plantel-mas-valioso-del-futbol-argentino",
-      "title": "Boca superó a River y ahora cuenta con el plantel más valioso del fútbol argentino",
-      "ts": "2026-12-15T09:13:20.135242+00:00",
-      "video": "SBMclXDQiS8"
-    },
-    {
       "id": "https://planetabj.com/noticias/el-peor-grupo-que-le-podria-tocar-a-boca-en-la-copa-libertadores-2027-aOHm87U8k7SS/",
       "title": "El peor grupo que le podría tocar a Boca en la Copa Libertadores 2027",
       "ts": "2026-12-15T17:09:07.328802+00:00",
@@ -772,15 +754,27 @@
       "title": "Boca Juniors avanzó en las negociaciones para incorporar a un jugador del fútbol francés: “Está cada vez más cerca”",
       "ts": "2026-12-29T02:07:24.275965+00:00",
       "video": "eZ_4jqok3n4"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/ranking-internacional-leandro-paredes-boca-encima-lionel-messi-neymar_0_IEeUYHfaId.html",
+      "title": "Paredes, por encima de Messi y Neymar en un informe internacional",
+      "ts": "2026-12-29T10:08:05.165958+00:00",
+      "video": "DiZpKzjQclM"
+    },
+    {
+      "id": "https://bolavip.com/ar/futbolargentino/independiente-pretende-a-milton-gimenez-la-postura-de-boca",
+      "title": "Independiente pretende a Milton Giménez: la postura de Boca",
+      "ts": "2026-12-29T10:08:05.165958+00:00",
+      "video": "DiZpKzjQclM"
+    },
+    {
+      "id": "https://bolavip.com/ar/futbolargentino/diego-martinez-destaco-caracteristicas-de-arruabarrena-como-dt-lo-que-ha-hecho-en-boca-es-tremendo",
+      "title": "Diego Martínez destacó características de Arruabarrena como DT: “Lo que ha hecho en Boca es tremendo”",
+      "ts": "2026-12-29T10:08:05.165958+00:00",
+      "video": "DiZpKzjQclM"
     }
   ],
   "recent_styles": [
-    {
-      "format": "debate",
-      "hook": "atencion",
-      "opening": "¡Atenti, xeneize!",
-      "ts": "2026-12-26T09:04:34.382265+00:00"
-    },
     {
       "format": "resumen",
       "hook": "numero",
@@ -822,19 +816,15 @@
       "hook": "dato",
       "opening": "Boca acelera a fondo para incorporar a Mateo Del Blanco y darle a Rodolfo Arruabarrena uno de sus pedidos prioritarios para 2027.",
       "ts": "2026-12-29T02:07:24.275965+00:00"
+    },
+    {
+      "format": "tres_cosas",
+      "hook": "pregunta",
+      "opening": "¿Sabías qué figura de Boca superó a Lionel Messi y a Neymar en una estadística internacional?",
+      "ts": "2026-12-29T10:08:05.165958+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-27T04:14:28.442127+00:00",
-      "video": "XeZwQARtbLg",
-      "title": "¿Se va Merentiel? Boca rechazó una oferta y fijó su precio",
-      "script": "¿Venderías a Miguel Merentiel si llega una oferta millonaria desde México? El delantero uruguayo es el primer jugador del plantel con posibilidades reales de salir en este mercado. Tigres ofertó cuatro millones de dólares por el setenta por ciento de su ficha, el porcentaje que pertenece a Boca, pero el club consideró insuficiente ese monto. De todos modos, en la Ribera no cerraron la puerta: le fijaron una cotización a su pase y esperan una propuesta superadora para seguir negociando, pese a que la Bestia es una pieza fundamental en el esquema de Rodolfo Arruabarrena para la próxima temporada. Además, Brian Aguirre vuelve de su préstamo en Estudiantes y, como no entra en los planes del técnico, Platense pretende incorporarlo como refuerzo. Hacete parte de esta tribuna digital y dale a suscribirte.",
-      "topics": [
-        "Boca tasó el pase de Miguel Merentiel y espera una nueva oferta de Tigres",
-        "Brian Aguirre no entra en los planes de Boca y Platense lo quiere como refuerzo"
-      ]
-    },
     {
       "ts": "2026-12-27T12:10:53.764043+00:00",
       "video": "lU_ihdi-OnQ",
@@ -890,6 +880,17 @@
         "La revelación desde Estudiantes sobre el pase de Tiago Palacios: \"Lo de Boca hoy no está\"",
         "Las novedades del mercado de pases de Boca Juniors: la salida que puede destrabar un refuerzo y la negociación que se complicó",
         "Boca Juniors avanzó en las negociaciones para incorporar a un jugador del fútbol francés: “Está cada vez más cerca”"
+      ]
+    },
+    {
+      "ts": "2026-12-29T10:08:05.165958+00:00",
+      "video": "DiZpKzjQclM",
+      "title": "Paredes líder continental, Milton en la mira y elogios al Vasco",
+      "script": "¿Sabías qué figura de Boca superó a Lionel Messi y a Neymar en una estadística internacional? Acá van tres cosas que tenés que saber del Xeneize. Primero, el Observatorio CIES ubicó a Leandro Paredes en la cima de un ranking continental que mide la influencia en el juego de pases, superando a estrellas mundiales y coronando su tricampeonato con el Vasco. Segundo, Independiente tiene en la mira a Milton Giménez para reforzar su ataque, ya que el delantero perdió terreno frente a Merentiel, Bareiro y Valencia en la consideración de Arruabarrena. Y tercero, antes de asumir como técnico de Independiente del Valle, Diego Martínez llenó de elogios a Arruabarrena afirmando que lo que logró en Boca fue tremendo. Sumate a esta comunidad azul y oro haciendo clic en suscribirte.",
+      "topics": [
+        "Paredes, por encima de Messi y Neymar en un informe internacional",
+        "Independiente pretende a Milton Giménez: la postura de Boca",
+        "Diego Martínez destacó características de Arruabarrena como DT: “Lo que ha hecho en Boca es tremendo”"
       ]
     }
   ]
