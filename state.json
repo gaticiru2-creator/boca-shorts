@@ -1,24 +1,6 @@
 {
   "used": [
     {
-      "id": "https://www.ole.com.ar/boca-juniors/dia-hora-tv-despedida-tevez-bombonera_0_RfBB3GEr9z.html",
-      "title": "Día, hora, invitados y TV de la despedida de Carlos Tevez",
-      "ts": "2026-12-16T09:05:31.241997+00:00",
-      "video": "tM-UCHK_p4M"
-    },
-    {
-      "id": "https://www.infobae.com/deportes/2026/12/15/las-confesiones-de-benedetto-de-la-brutal-frase-sobre-el-gol-de-river-sacando-del-medio-a-los-detalles-de-su-pelea-con-zambrano/",
-      "title": "Las confesiones de Benedetto: de la brutal frase sobre el gol de River “sacando del medio” a los detalles de su pelea con Zambrano",
-      "ts": "2026-12-16T09:05:31.241997+00:00",
-      "video": "tM-UCHK_p4M"
-    },
-    {
-      "id": "https://lanumero12.com.ar/no-hay-elecciones-riquelme-reeleccion-boca/",
-      "title": "“No hay elecciones”: la picante frase con la que Riquelme abandonó un móvil de TV",
-      "ts": "2026-12-16T09:05:31.241997+00:00",
-      "video": "tM-UCHK_p4M"
-    },
-    {
       "id": "https://www.ole.com.ar/boca-juniors/cristianmedina-juanromanriquelme-vascoarruabarrena-boca-estudiantes-botafogo-fostergillett_0_qpNUnB1v6Z.html",
       "title": "La vuelta de Cristian Medina a Boca: el pedido del Vasco y qué chances hay",
       "ts": "2026-12-16T17:06:45.253787+00:00",
@@ -772,15 +754,27 @@
       "title": "La importante decisión que tomó Boca con una de sus máximas promesas que jugó apenas 90 minutos en Primera",
       "ts": "2026-12-30T02:06:41.901362+00:00",
       "video": "nOXBEdNDAkc"
+    },
+    {
+      "id": "https://www.infobae.com/deportes/2026/12/29/alexis-mac-allister-comparo-al-liverpool-con-boca-juniors-con-que-otro-club-ingles-emparejo-a-river-plate/",
+      "title": "Alexis Mac Allister comparó al Liverpool con Boca Juniors: con qué otro club inglés emparejó a River Plate",
+      "ts": "2026-12-30T10:09:27.854923+00:00",
+      "video": "ydX8szZUIIo"
+    },
+    {
+      "id": "https://bolavip.com/ar/futbolsudamericano/amistosos-confirmados-boca-y-river-enfrentaran-a-nacional-y-penarol-en-plena-pretemporada",
+      "title": "Amistosos confirmados: Boca y River enfrentarán a Nacional y Peñarol en plena pretemporada",
+      "ts": "2026-12-30T10:09:27.854923+00:00",
+      "video": "ydX8szZUIIo"
+    },
+    {
+      "id": "https://planetabj.com/noticias/paredes-candidato-al-premio-rey-de-americas-que-es-y-que-idolos-de-boca-ya-lo-ganaron-aBJtO4u8XLfa/",
+      "title": "Paredes, candidato al premio Rey de Américas: qué es y qué ídolos de Boca ya lo ganaron",
+      "ts": "2026-12-30T10:09:27.854923+00:00",
+      "video": "ydX8szZUIIo"
     }
   ],
   "recent_styles": [
-    {
-      "format": "debate",
-      "hook": "dato",
-      "opening": "Carlos Tevez le recomendó a Boca la contratación de Matías Galarza para reforzar el mediocampo.",
-      "ts": "2026-12-27T12:10:53.764043+00:00"
-    },
     {
       "format": "resumen",
       "hook": "contraste",
@@ -822,21 +816,15 @@
       "hook": "numero",
       "opening": "Veintitrés títulos internacionales tiene Boca en su vitrina, y la cuenta podría agrandarse muy pronto.",
       "ts": "2026-12-30T02:06:41.901362+00:00"
+    },
+    {
+      "format": "ultimo_momento",
+      "hook": "dato",
+      "opening": "Boca ya tiene confirmado su primer gran amistoso de verano: enfrentará a Nacional de Uruguay en plena pretemporada de enero.",
+      "ts": "2026-12-30T10:09:27.854923+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-28T05:11:09.991238+00:00",
-      "video": "nSE12pC7ulY",
-      "title": "Refuerzo millonario de Palmeiras, oferta por Blondel y visitantes",
-      "script": "Si estuviste desconectado en las últimas horas, ponete al día porque hay movimientos fuertes que involucran a Boca. De cara a la Recopa Sudamericana, Palmeiras no pierde el tiempo y cerró a su primer refuerzo millonario. El club brasileño acordó la compra del delantero Lucas Barbosa, de Red Bull Bragantino, por una cifra cercana a los ocho millones de dólares. Mientras tanto, en el plano local, Argentinos Juniors ya le presentó una oferta formal a la dirigencia xeneize para quedarse con Lucas Blondel. El lateral derecho regresó de su préstamo en Huracán y busca continuidad para la próxima temporada. Además, Lanús anunció su intención de habilitar público visitante en dos mil veintisiete, por lo que los hinchas xeneizes podrían viajar de visitante en la fecha ocho del Apertura. No dejes de suscribirte para mantener viva la pasión por los colores.",
-      "topics": [
-        "Atención, Boca: Palmeiras tiene cerrado un refuerzo millonario para la Recopa",
-        "La nueva estrella que compró Palmeiras para reforzar su ataque de cara a la Recopa Sudamericana ante Boca Juniors",
-        "Argentinos quiere a Lucas Blondel y ya le hizo una oferta formal a Boca",
-        "Sonríen Boca, River y San Lorenzo: Lanús permitiría público visitante durante la Liga Profesional 2027"
-      ]
-    },
     {
       "ts": "2026-12-28T18:04:57.556759+00:00",
       "video": "YN7CmhpdsoU",
@@ -888,6 +876,17 @@
       "topics": [
         "Cómo se jugará la nueva copa internacional que tendrá a Boca en su primera edición",
         "La importante decisión que tomó Boca con una de sus máximas promesas que jugó apenas 90 minutos en Primera"
+      ]
+    },
+    {
+      "ts": "2026-12-30T10:09:27.854923+00:00",
+      "video": "ydX8szZUIIo",
+      "title": "Amistoso de verano confirmado y Paredes candidato a Rey de América",
+      "script": "Boca ya tiene confirmado su primer gran amistoso de verano: enfrentará a Nacional de Uruguay en plena pretemporada de enero. El equipo de Rodolfo Arruabarrena se medirá ante el gigante charrúa antes de iniciar las competencias oficiales del año. Además, Leandro Paredes cerró un 2026 brillante con su nominación oficial al premio Rey de América, la histórica distinción del diario uruguayo El País al mejor futbolista del continente, tras haber ganado tres títulos en la temporada. Por su parte, Alexis Mac Allister llenó de orgullo a los hinchas al comparar a Liverpool con Boca por la pasión de su gente y la exigencia de darlo todo. Para seguir bien de cerca toda la actualidad xeneize, asegurate de suscribirte.",
+      "topics": [
+        "Alexis Mac Allister comparó al Liverpool con Boca Juniors: con qué otro club inglés emparejó a River Plate",
+        "Amistosos confirmados: Boca y River enfrentarán a Nacional y Peñarol en plena pretemporada",
+        "Paredes, candidato al premio Rey de Américas: qué es y qué ídolos de Boca ya lo ganaron"
       ]
     }
   ]
