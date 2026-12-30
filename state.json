@@ -1,18 +1,6 @@
 {
   "used": [
     {
-      "id": "https://www.ole.com.ar/boca-juniors/riquelme-paredes-merentiel-villa_0_c8nVlSlYYg.html",
-      "title": "El uno por uno de Riquelme y los campeones de Boca: de \"Paredes no se vende\" a \"Merentiel tiene contrato...\"",
-      "ts": "2026-12-16T01:05:48.839071+00:00",
-      "video": "85Zj9ADOdt0"
-    },
-    {
-      "id": "https://www.ole.com.ar/futbol-primera/enner-valencia-deseo-jugar-gonzalo-plata-boca-declaraciones_0_QvpO7YQ7E3.html",
-      "title": "Valencia y el deseo de jugar con Plata en Boca: \"Ojalá que se dé\"",
-      "ts": "2026-12-16T01:05:48.839071+00:00",
-      "video": "85Zj9ADOdt0"
-    },
-    {
       "id": "https://www.ole.com.ar/boca-juniors/dia-hora-tv-despedida-tevez-bombonera_0_RfBB3GEr9z.html",
       "title": "Día, hora, invitados y TV de la despedida de Carlos Tevez",
       "ts": "2026-12-16T09:05:31.241997+00:00",
@@ -772,15 +760,21 @@
       "title": "Lucas Janson fue autocrítico sobre su paso por Boca: “No fue el mejor”",
       "ts": "2026-12-29T18:03:58.200373+00:00",
       "video": "AYAs3iBQUEA"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/jugara-nueva-copa-internacional-boca-protagonista-primera-edicion_0_GKdcWjqffg.html",
+      "title": "Cómo se jugará la nueva copa internacional que tendrá a Boca en su primera edición",
+      "ts": "2026-12-30T02:06:41.901362+00:00",
+      "video": "nOXBEdNDAkc"
+    },
+    {
+      "id": "https://www.infobae.com/deportes/2026/12/29/la-importante-decision-que-tomo-boca-con-una-de-sus-maximas-promesas-que-jugo-apenas-90-minutos-en-primera/",
+      "title": "La importante decisión que tomó Boca con una de sus máximas promesas que jugó apenas 90 minutos en Primera",
+      "ts": "2026-12-30T02:06:41.901362+00:00",
+      "video": "nOXBEdNDAkc"
     }
   ],
   "recent_styles": [
-    {
-      "format": "a_fondo",
-      "hook": "pregunta",
-      "opening": "¿Venderías a Miguel Merentiel si llega una oferta millonaria desde México?",
-      "ts": "2026-12-27T04:14:28.442127+00:00"
-    },
     {
       "format": "debate",
       "hook": "dato",
@@ -822,22 +816,15 @@
       "hook": "atencion",
       "opening": "¡Paren la pelota, que vienen dos temas calientes!",
       "ts": "2026-12-29T18:03:58.200373+00:00"
+    },
+    {
+      "format": "a_fondo",
+      "hook": "numero",
+      "opening": "Veintitrés títulos internacionales tiene Boca en su vitrina, y la cuenta podría agrandarse muy pronto.",
+      "ts": "2026-12-30T02:06:41.901362+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-27T20:52:45.672182+00:00",
-      "video": "ptT-J0Q81WQ",
-      "title": "El récord de Merentiel y dos salidas confirmadas en Boca",
-      "script": "Pese a la exigente rotación por el apretado calendario, Miguel Merentiel cerró el año consagrándose como el futbolista con más partidos de toda la Argentina. La Bestia acumuló cincuenta y dos presencias con la camiseta xeneize, superando a Santiago Ascacibar y Lautaro Blanco como pieza indiscutida del Vasco Arruabarrena. Además, el cierre de 2026 puede traer otra alegría: el diario uruguayo El País nominó a Leandro Paredes al premio Rey de América y a Arruabarrena entre los mejores técnicos del continente. En paralelo, avanza la depuración del plantel: la dirigencia ya acordó las cesiones del defensor Renzo Giampaoli a Platense, a préstamo por un año con opción de compra, y de Joaquín Ruiz a Godoy Cruz. Unite a nuestra comunidad xeneize y acordate de suscribirte.",
-      "topics": [
-        "Año Bestial: Merentiel y su logro en el fútbol argentino",
-        "Paredes y Arruabarrena van por otra racha que Boca quiere cortar en 2026",
-        "Boca Juniors cerró la cesión a préstamo de dos futbolistas",
-        "Boca cede a dos futbolistas a Platense y Godoy Cruz tras no ser tenidos en cuenta por Arruabarrena",
-        "Dos salidas más en Boca: Platense y Godoy Cruz se llevan a jugadores que Arruabarrena no tendrá en cuenta"
-      ]
-    },
     {
       "ts": "2026-12-28T05:11:09.991238+00:00",
       "video": "nSE12pC7ulY",
@@ -891,6 +878,16 @@
       "topics": [
         "Sin lugar en Boca: Camilo Rey Domenech jugará en Chile",
         "Lucas Janson fue autocrítico sobre su paso por Boca: “No fue el mejor”"
+      ]
+    },
+    {
+      "ts": "2026-12-30T02:06:41.901362+00:00",
+      "video": "nOXBEdNDAkc",
+      "title": "Nueva copa internacional oficial confirmada para Boca",
+      "script": "Veintitrés títulos internacionales tiene Boca en su vitrina, y la cuenta podría agrandarse muy pronto. La AFA y la Asociación Uruguaya de Fútbol tienen avanzadas las gestiones para crear un nuevo certamen binacional. Esta competencia oficial enfrentará en su primera edición a Boca, como campeón de la Copa Argentina, frente a Nacional, ganador de la Copa Uruguay. La realización ya está confirmada internamente con su formato resuelto, y el título sumará para los logros internacionales del vencedor. En paralelo, el club definió que el zaguero Matías Satas, de apenas dieciocho años, no saldrá a préstamo y seguirá en el plantel del Vasco Arruabarrena. Para bancar el contenido de la mitad más uno, no dudes en suscribirte.",
+      "topics": [
+        "Cómo se jugará la nueva copa internacional que tendrá a Boca en su primera edición",
+        "La importante decisión que tomó Boca con una de sus máximas promesas que jugó apenas 90 minutos en Primera"
       ]
     }
   ]
