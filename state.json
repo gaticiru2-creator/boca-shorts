@@ -1,24 +1,6 @@
 {
   "used": [
     {
-      "id": "https://www.ole.com.ar/boca-juniors/cristianmedina-juanromanriquelme-vascoarruabarrena-boca-estudiantes-botafogo-fostergillett_0_qpNUnB1v6Z.html",
-      "title": "La vuelta de Cristian Medina a Boca: el pedido del Vasco y qué chances hay",
-      "ts": "2026-12-16T17:06:45.253787+00:00",
-      "video": "zXuDonTm_Z0"
-    },
-    {
-      "id": "https://www.ole.com.ar/futbol-femenino/racing-boca-definen-trofeo-de-campeonas-cuando-juega-como-conseguir-entradas_0_of2GAnbFgb.html",
-      "title": "Racing y Boca definen el Trofeo de Campeonas: cuándo se juega, cómo ver y dónde comprar las entradas",
-      "ts": "2026-12-16T17:06:45.253787+00:00",
-      "video": "zXuDonTm_Z0"
-    },
-    {
-      "id": "https://planetabj.com/noticias/argentinos-quiere-a-figal-y-blondel-por-que-no-seran-parte-de-pago-por-alvarez-ahaMm8i8vgr4/",
-      "title": "Argentinos quiere a Figal y Blondel: por qué no serán parte de pago por Álvarez",
-      "ts": "2026-12-16T17:06:45.253787+00:00",
-      "video": "zXuDonTm_Z0"
-    },
-    {
       "id": "https://www.ole.com.ar/boca-juniors/arruabarrena-valor-sudamericana-clausura-torneo-boca-river_0_CyyGoQXeMH.html",
       "title": "Arruabarrena, a lo Arruabarrena: \"Los premios que tengo son mejores por la Sudamericana que por el torneo local\"",
       "ts": "2026-12-17T01:01:32.689093+00:00",
@@ -772,15 +754,27 @@
       "title": "Paredes, candidato al premio Rey de Américas: qué es y qué ídolos de Boca ya lo ganaron",
       "ts": "2026-12-30T10:09:27.854923+00:00",
       "video": "ydX8szZUIIo"
+    },
+    {
+      "id": "https://lanumero12.com.ar/agustin-marchesin-nuevo-club-tras-dejar-boca/",
+      "title": "No va a Estudiantes: Agustín Marchesín acordó con otro club tras dejar Boca",
+      "ts": "2026-12-30T19:14:28.755136+00:00",
+      "video": "3M-JbYpdG3k"
+    },
+    {
+      "id": "https://bolavip.com/ar/boca/el-panorama-de-la-negociacion-entre-tigres-y-boca-por-miguel-merentiel-la-postura-del-delantero",
+      "title": "El panorama de la negociación entre Tigres y Boca por Miguel Merentiel: la postura del delantero",
+      "ts": "2026-12-30T19:14:28.755136+00:00",
+      "video": "3M-JbYpdG3k"
+    },
+    {
+      "id": "https://planetabj.com/noticias/la-postura-de-tigres-por-merentiel-tras-conocer-las-condiciones-que-pone-boca-para-vender-al-delantero-aU99X2r0CifP/",
+      "title": "La postura de Tigres por Merentiel tras conocer las condiciones que pone Boca para vender al delantero",
+      "ts": "2026-12-30T19:14:28.755136+00:00",
+      "video": "3M-JbYpdG3k"
     }
   ],
   "recent_styles": [
-    {
-      "format": "resumen",
-      "hook": "contraste",
-      "opening": "Pese a la exigente rotación por el apretado calendario, Miguel Merentiel cerró el año consagrándose como el futbolista con más partidos de t",
-      "ts": "2026-12-27T20:52:45.672182+00:00"
-    },
     {
       "format": "ultimo_momento",
       "hook": "si_te_perdiste",
@@ -822,19 +816,15 @@
       "hook": "dato",
       "opening": "Boca ya tiene confirmado su primer gran amistoso de verano: enfrentará a Nacional de Uruguay en plena pretemporada de enero.",
       "ts": "2026-12-30T10:09:27.854923+00:00"
+    },
+    {
+      "format": "debate",
+      "hook": "si_te_perdiste",
+      "opening": "Si estuviste desconectado en las últimas horas, te perdiste una oferta muy importante que llegó a las oficinas del club.",
+      "ts": "2026-12-30T19:14:28.755136+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-28T18:04:57.556759+00:00",
-      "video": "YN7CmhpdsoU",
-      "title": "Tres novedades: Flores en el ranking y Alarcón cerca de Necaxa",
-      "script": "Tres noticias que están moviendo la Bombonera. Primero, el CIES Football Observatory ubicó a Leonel Flores, la joya de la cantera, entre los mejores del mundo en su categoría, superando a varios nombres europeos. Segundo, según versiones, el mediocampista chileno Williams Alarcón podría recibir una oferta del club mexicano Necaxa, ya que el Xeneize lo tiene como prescindible y busca opciones. Estos datos podrían influir en la agenda del mercado de pases que Arruabarrena está armando para 2027. ¿Qué pensás, debería Boca intentar retener a Alarcón o dejarlo marchar, y cómo valorás el reconocimiento internacional de Flores para su futuro en la primera? Decime en los comentarios y, para seguir al día con todo lo xeneize, suscribite al canal.",
-      "topics": [
-        "Aranda y Flores, las joyas xeneizes que lideran un prestigioso ranking mundial: a quiénes superan",
-        "Necaxa vuelve a la carga por Williams Alarcón, gran candidato a salir de Boca"
-      ]
-    },
     {
       "ts": "2026-12-29T02:07:24.275965+00:00",
       "video": "eZ_4jqok3n4",
@@ -887,6 +877,17 @@
         "Alexis Mac Allister comparó al Liverpool con Boca Juniors: con qué otro club inglés emparejó a River Plate",
         "Amistosos confirmados: Boca y River enfrentarán a Nacional y Peñarol en plena pretemporada",
         "Paredes, candidato al premio Rey de Américas: qué es y qué ídolos de Boca ya lo ganaron"
+      ]
+    },
+    {
+      "ts": "2026-12-30T19:14:28.755136+00:00",
+      "video": "3M-JbYpdG3k",
+      "title": "Ofertón por Merentiel y Marchesín cambia de club",
+      "script": "Si estuviste desconectado en las últimas horas, te perdiste una oferta muy importante que llegó a las oficinas del club. Tigres de México mandó una propuesta formal de cuatro millones de dólares por el setenta por ciento del pase de Miguel Merentiel. La dirigencia xeneize la consideró insuficiente y la rechazó, ya que pretende ocho millones de dólares por la ficha de la Bestia, cuyo contrato termina recién a fines de 2027. Por otro lado, Agustín Marchesín, que quedó libre de Boca y tenía un acuerdo verbal con Estudiantes de La Plata, cambió de rumbo y jugará en Independiente por dos temporadas. ¿Vos qué harías con Merentiel si los mexicanos se acercan a esa cifra: lo retenés como sea o lo vendés? Dejá tu postura y acordate de suscribirte.",
+      "topics": [
+        "No va a Estudiantes: Agustín Marchesín acordó con otro club tras dejar Boca",
+        "El panorama de la negociación entre Tigres y Boca por Miguel Merentiel: la postura del delantero",
+        "La postura de Tigres por Merentiel tras conocer las condiciones que pone Boca para vender al delantero"
       ]
     }
   ]
