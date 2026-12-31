@@ -1,18 +1,6 @@
 {
   "used": [
     {
-      "id": "https://www.ole.com.ar/futbol-internacional/libertadores/copa-libertadores-2027-clasificados-bombos_0_Go3NC5uary.html",
-      "title": "Acá están, estos son... Los 47 clasificados a la Libertadores con River y Boca en el bombo 1",
-      "ts": "2026-12-17T09:10:30.367133+00:00",
-      "video": "AilajRh1CSM"
-    },
-    {
-      "id": "https://www.infobae.com/deportes/2026/12/17/fue-multicampeon-en-boca-juniors-jugo-un-mundial-y-regresa-al-futbol-argentino-como-agente-libre/",
-      "title": "Fue multicampeón en Boca Juniors, jugó un Mundial y regresa al fútbol argentino como agente libre",
-      "ts": "2026-12-17T09:10:30.367133+00:00",
-      "video": "AilajRh1CSM"
-    },
-    {
       "id": "https://www.ole.com.ar/boca-juniors/boca-declaraciones-salida-nicolas-valentini-defensor-arrepentido-riquelme_0_sSyYBSdKPD.html",
       "title": "El ex Boca que lamentó su salida del club: \"Hoy hubiera buscado que sea de otra manera\"",
       "ts": "2026-12-17T18:04:38.416655+00:00",
@@ -766,15 +754,21 @@
       "title": "Boca y River no quieren jugar la Supercopa Internacional en marzo",
       "ts": "2026-12-31T02:56:03.106198+00:00",
       "video": "J8vj_syq3sc"
+    },
+    {
+      "id": "https://bolavip.com/ar/futbolargentino/la-justicia-suspendio-la-sentencia-que-obligaba-a-talleres-a-pagarle-a-boca-por-pavon",
+      "title": "La Justicia suspendió la sentencia que obligaba a Talleres a pagarle a Boca por Pavón",
+      "ts": "2026-12-31T11:13:16.258684+00:00",
+      "video": "1KGViPRIemE"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVUJIN0hmLWFLb2Z5dzRGMG80UGxGMWQzME1wVUJXWkdCN2gtVDN5aUdCVVVVanpMeXJhWW95REZyOEpIN1dkUEE3WWQ4ME9NV0VsdmFYbllvR1pTYkljUGJPSFdjSkJ5eU9zMnRPLVdyWFI2aXlIN2RlZkVsbG5TWVFiaDRCakhuTWxQQk9jeFBmTHpKODkxeHZTa9IBtgFBVV95cUxNd0JaMUFDdVhRMC1LRXNENmNFY0F1OGNqQnRRdkZNUkt1RDdJdG1YUEZILUp6MlVaeVl4VnpmUnY1WjcwUHVNaHp1cm5WTFdRVDJjbEVMVURtY2ZPZEFvUVBlSDVuS0FsQ2czVVRRRGRYbUItY0FlQTU4NjBqck01R0R6YkhpbzJJV1VHclg0U29LZ0MxRWxLT2FOMmR5Y01INV9PYWhrQTE4MFRLeEQ0MWk3cDFlQQ?oc=5",
+      "title": "Leandro Paredes es el nuevo 'Rey de América'",
+      "ts": "2026-12-31T11:13:16.258684+00:00",
+      "video": "1KGViPRIemE"
     }
   ],
   "recent_styles": [
-    {
-      "format": "debate",
-      "hook": "numero",
-      "opening": "Tres noticias que están moviendo la Bombonera.",
-      "ts": "2026-12-28T18:04:57.556759+00:00"
-    },
     {
       "format": "a_fondo",
       "hook": "dato",
@@ -816,20 +810,15 @@
       "hook": "atencion",
       "opening": "¡Atenti, Xeneize, esto es lo que no podés perder!",
       "ts": "2026-12-31T02:56:03.106198+00:00"
+    },
+    {
+      "format": "a_fondo",
+      "hook": "contraste",
+      "opening": "Boca esperaba cobrar una millonada por Cristian Pavón, pero la Justicia acaba de frenar el fallo que le daba la razón al club.",
+      "ts": "2026-12-31T11:13:16.258684+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-29T10:08:05.165958+00:00",
-      "video": "DiZpKzjQclM",
-      "title": "Paredes líder continental, Milton en la mira y elogios al Vasco",
-      "script": "¿Sabías qué figura de Boca superó a Lionel Messi y a Neymar en una estadística internacional? Acá van tres cosas que tenés que saber del Xeneize. Primero, el Observatorio CIES ubicó a Leandro Paredes en la cima de un ranking continental que mide la influencia en el juego de pases, superando a estrellas mundiales y coronando su tricampeonato con el Vasco. Segundo, Independiente tiene en la mira a Milton Giménez para reforzar su ataque, ya que el delantero perdió terreno frente a Merentiel, Bareiro y Valencia en la consideración de Arruabarrena. Y tercero, antes de asumir como técnico de Independiente del Valle, Diego Martínez llenó de elogios a Arruabarrena afirmando que lo que logró en Boca fue tremendo. Sumate a esta comunidad azul y oro haciendo clic en suscribirte.",
-      "topics": [
-        "Paredes, por encima de Messi y Neymar en un informe internacional",
-        "Independiente pretende a Milton Giménez: la postura de Boca",
-        "Diego Martínez destacó características de Arruabarrena como DT: “Lo que ha hecho en Boca es tremendo”"
-      ]
-    },
     {
       "ts": "2026-12-29T18:03:58.200373+00:00",
       "video": "AYAs3iBQUEA",
@@ -881,6 +870,16 @@
         "El ex Boca que fue presentado en dos clubes españoles a la vez",
         "Boca recargado: el plan de Riquelme y Arruabarrena para potenciar al tricampeón en el mercado de pases",
         "Boca y River no quieren jugar la Supercopa Internacional en marzo"
+      ]
+    },
+    {
+      "ts": "2026-12-31T11:13:16.258684+00:00",
+      "video": "1KGViPRIemE",
+      "title": "Fallo judicial frenó un cobro millonario de Boca",
+      "script": "Boca esperaba cobrar una millonada por Cristian Pavón, pero la Justicia acaba de frenar el fallo que le daba la razón al club. El reclamo xeneize exigía dos millones y medio de dólares más intereses a Talleres de Córdoba por aquel viejo adelanto de una futura venta que jamás se concretó. Justo cuando el delantero vuelve al fútbol argentino para jugar en la T, el Tribunal Superior de Justicia de la Ciudad de Buenos Aires aceptó un recurso del conjunto cordobés y suspendió la sentencia que obligaba a pagarle a Boca, poniendo en pausa el embargo económico. Por otra parte, llegó una enorme alegría continental: Leandro Paredes fue elegido oficialmente como el nuevo Rey de América. Apoyá el canal dándole a suscribirte.",
+      "topics": [
+        "La Justicia suspendió la sentencia que obligaba a Talleres a pagarle a Boca por Pavón",
+        "Leandro Paredes es el nuevo 'Rey de América'"
       ]
     }
   ]
