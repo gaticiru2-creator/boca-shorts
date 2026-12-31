@@ -1,30 +1,6 @@
 {
   "used": [
     {
-      "id": "https://www.ole.com.ar/boca-juniors/arruabarrena-valor-sudamericana-clausura-torneo-boca-river_0_CyyGoQXeMH.html",
-      "title": "Arruabarrena, a lo Arruabarrena: \"Los premios que tengo son mejores por la Sudamericana que por el torneo local\"",
-      "ts": "2026-12-17T01:01:32.689093+00:00",
-      "video": "wa9jW4hgJDI"
-    },
-    {
-      "id": "https://www.infobae.com/deportes/2026/12/17/arruabarrena-se-metio-en-la-polemica-entre-boca-y-river-por-el-valor-de-los-titulos-los-premios-por-la-sudamericana-son-mejores/",
-      "title": "Arruabarrena se metió en la polémica entre Boca y River por el valor de los títulos: “Los premios por la Sudamericana son mejores”",
-      "ts": "2026-12-17T01:01:32.689093+00:00",
-      "video": "wa9jW4hgJDI"
-    },
-    {
-      "id": "https://lanumero12.com.ar/dario-benedetto-hablo-riquelme-retiro-boca/",
-      "title": "Darío Benedetto reveló que habló con Riquelme para volver y retirarse en Boca",
-      "ts": "2026-12-17T01:01:32.689093+00:00",
-      "video": "wa9jW4hgJDI"
-    },
-    {
-      "id": "https://lanumero12.com.ar/ayrton-costa-operado-boca-vacaciones/",
-      "title": "Ayrton Costa fue operado: de qué y cuándo podrá volver a entrenar",
-      "ts": "2026-12-17T01:01:32.689093+00:00",
-      "video": "wa9jW4hgJDI"
-    },
-    {
       "id": "https://www.ole.com.ar/futbol-internacional/libertadores/copa-libertadores-2027-clasificados-bombos_0_Go3NC5uary.html",
       "title": "Acá están, estos son... Los 47 clasificados a la Libertadores con River y Boca en el bombo 1",
       "ts": "2026-12-17T09:10:30.367133+00:00",
@@ -772,15 +748,27 @@
       "title": "La postura de Tigres por Merentiel tras conocer las condiciones que pone Boca para vender al delantero",
       "ts": "2026-12-30T19:14:28.755136+00:00",
       "video": "3M-JbYpdG3k"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/ezequielgonzalez-boca-burgoscf-candelaria-espana-recreativodehuelva-fernandogago-torneoproyeccion-antoniovidalgonzalez-atleticoonubense-jesusgalvan-europa-reserva-misiones_0_tNfplSlAmD.html",
+      "title": "El ex Boca que fue presentado en dos clubes españoles a la vez",
+      "ts": "2026-12-31T02:56:03.106198+00:00",
+      "video": "J8vj_syq3sc"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/boca-recargado-plan-riquelme-arruabarrena-potenciar-tricampeon_0_FwWsCPKSEf.html",
+      "title": "Boca recargado: el plan de Riquelme y Arruabarrena para potenciar al tricampeón en el mercado de pases",
+      "ts": "2026-12-31T02:56:03.106198+00:00",
+      "video": "J8vj_syq3sc"
+    },
+    {
+      "id": "https://bolavip.com/ar/futbolargentino/boca-y-river-no-quieren-jugar-la-supercopa-internacional-en-marzo",
+      "title": "Boca y River no quieren jugar la Supercopa Internacional en marzo",
+      "ts": "2026-12-31T02:56:03.106198+00:00",
+      "video": "J8vj_syq3sc"
     }
   ],
   "recent_styles": [
-    {
-      "format": "ultimo_momento",
-      "hook": "si_te_perdiste",
-      "opening": "Si estuviste desconectado en las últimas horas, ponete al día porque hay movimientos fuertes que involucran a Boca.",
-      "ts": "2026-12-28T05:11:09.991238+00:00"
-    },
     {
       "format": "debate",
       "hook": "numero",
@@ -822,21 +810,15 @@
       "hook": "si_te_perdiste",
       "opening": "Si estuviste desconectado en las últimas horas, te perdiste una oferta muy importante que llegó a las oficinas del club.",
       "ts": "2026-12-30T19:14:28.755136+00:00"
+    },
+    {
+      "format": "tres_cosas",
+      "hook": "atencion",
+      "opening": "¡Atenti, Xeneize, esto es lo que no podés perder!",
+      "ts": "2026-12-31T02:56:03.106198+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-29T02:07:24.275965+00:00",
-      "video": "eZ_4jqok3n4",
-      "title": "Boca acelera por Mateo Del Blanco: las novedades del mercado",
-      "script": "Boca acelera a fondo para incorporar a Mateo Del Blanco y darle a Rodolfo Arruabarrena uno de sus pedidos prioritarios para 2027. Las negociaciones con el Racing de Estrasburgo de Francia ya están en marcha y el regreso del ex lateral izquierdo de Unión está cada vez más cerca, según reveló el periodista Fabrizio Romano. El Vasco le pidió especialmente este puesto a Juan Román Riquelme para tener una alternativa que compita directamente con Lautaro Blanco de cara a la próxima Copa Libertadores. Además, Agustín Alayes reconoció desde Estudiantes que el pase de Tiago Palacios hoy no está avanzado tras una diferencia en las cifras económicas. Si te apasiona estar informado con la verdad del Xeneize, dale al botón de suscribirte.",
-      "topics": [
-        "La ventana que se le abrió a Boca por una prioridad para el Vasco Arruabarrena",
-        "La revelación desde Estudiantes sobre el pase de Tiago Palacios: \"Lo de Boca hoy no está\"",
-        "Las novedades del mercado de pases de Boca Juniors: la salida que puede destrabar un refuerzo y la negociación que se complicó",
-        "Boca Juniors avanzó en las negociaciones para incorporar a un jugador del fútbol francés: “Está cada vez más cerca”"
-      ]
-    },
     {
       "ts": "2026-12-29T10:08:05.165958+00:00",
       "video": "DiZpKzjQclM",
@@ -888,6 +870,17 @@
         "No va a Estudiantes: Agustín Marchesín acordó con otro club tras dejar Boca",
         "El panorama de la negociación entre Tigres y Boca por Miguel Merentiel: la postura del delantero",
         "La postura de Tigres por Merentiel tras conocer las condiciones que pone Boca para vender al delantero"
+      ]
+    },
+    {
+      "ts": "2026-12-31T02:56:03.106198+00:00",
+      "video": "J8vj_syq3sc",
+      "title": "Tres novedades clave del Xeneize para 2027",
+      "script": "¡Atenti, Xeneize, esto es lo que no podés perder! Primero, el ex juvenil Ezequiel González, que dejó Boca al terminar su contrato, ya tiene nuevo destino: firmó con el Burgos CF de la Segunda española y será cedido al Recreativo de Huelva para esta temporada. Segundo, la dirigencia del Xeneize, liderada por Juan Román Riquelme y Rodolfo Arruabarrena, reveló su plan para 2027: mantener a las figuras clave, reforzar puestos puntuales y montar un plantel con más variantes, listo para la Libertadores y los demás títulos del año. Tercero, Boca y River dejaron claro que no jugarán la Supercopa Internacional en marzo, prefiriendo enfocarse en otras prioridades antes del inicio de la temporada. Suscribite y seguí al Xeneiza al pie de la cancha.",
+      "topics": [
+        "El ex Boca que fue presentado en dos clubes españoles a la vez",
+        "Boca recargado: el plan de Riquelme y Arruabarrena para potenciar al tricampeón en el mercado de pases",
+        "Boca y River no quieren jugar la Supercopa Internacional en marzo"
       ]
     }
   ]
