@@ -1,30 +1,6 @@
 {
   "used": [
     {
-      "id": "https://www.ole.com.ar/futbol-internacional/america/oficial-fecha-dia-horario-recopa-sudamericana-boca-vs-palmeiras-febrero-2027_0_sB4qnTW7U0.html",
-      "title": "Oficial: día y horario para la Recopa Sudamericana 2027 entre Boca y Palmeiras",
-      "ts": "2026-12-18T02:08:27.703969+00:00",
-      "video": "oHDFR4l-uig"
-    },
-    {
-      "id": "https://www.ole.com.ar/boca-juniors/jugador-vasco-quiere-copa-boca-busca-renovar_0_v8qpNpkK1I.html",
-      "title": "El jugador que el Vasco quiere sí o sí para la Copa y Boca busca renovar",
-      "ts": "2026-12-18T02:08:27.703969+00:00",
-      "video": "oHDFR4l-uig"
-    },
-    {
-      "id": "https://www.infobae.com/deportes/2026/12/17/la-conmebol-confirmo-las-fechas-y-horarios-de-los-partidos-de-la-recopa-sudamericana-entre-boca-y-palmeiras/",
-      "title": "La Conmebol confirmó las fechas y horarios de los partidos de la Recopa Sudamericana entre Boca y Palmeiras",
-      "ts": "2026-12-18T02:08:27.703969+00:00",
-      "video": "oHDFR4l-uig"
-    },
-    {
-      "id": "https://planetabj.com/noticias/cambio-de-fecha-cuando-juega-boca-la-recopa-sudamericana-vs.-palmeiras-aSueK9t0Vp4q/",
-      "title": "Cambio de fecha: cuándo juega Boca la Recopa Sudamericana vs. Palmeiras",
-      "ts": "2026-12-18T02:08:27.703969+00:00",
-      "video": "oHDFR4l-uig"
-    },
-    {
       "id": "https://www.ole.com.ar/boca-juniors/carlos-tevez-partido-despedida-dia-hora-tv-ver-tv-online-invitados-equipos_0_9bFcgGUZGQ.html",
       "title": "Despedida de Carlos Tevez: hora, TV, lista de invitados y todos los detalles",
       "ts": "2026-12-18T10:08:39.095133+00:00",
@@ -760,15 +736,27 @@
       "title": "Messi se sumó a Atenas de Río Cuarto, el próximo rival de Boca en la Copa Argentina",
       "ts": "2026-12-31T18:57:23.627306+00:00",
       "video": "vVDJFKuLHuQ"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/boca-angel-romero-despedida-club-salida-cerro-porteno_0_s8ipFVTFti.html",
+      "title": "El jugador que se despidió de Boca agradeciendo por el sueño cumplido",
+      "ts": "2027-01-01T04:05:25.625163+00:00",
+      "video": "wQg-Y48h6T0"
+    },
+    {
+      "id": "https://www.infobae.com/deportes/2026/12/31/el-nuevo-destino-de-kishi-nunez-tras-haber-puesto-en-pausa-su-carrera-y-la-emotiva-despedida-de-boca-juniors/",
+      "title": "El nuevo destino de Kishi Núñez tras haber puesto en pausa su carrera y la emotiva despedida de Boca Juniors",
+      "ts": "2027-01-01T04:05:25.625163+00:00",
+      "video": "wQg-Y48h6T0"
+    },
+    {
+      "id": "https://lanumero12.com.ar/disputa-boca-talleres-pavon-sumo-capitulo/",
+      "title": "La disputa entre Boca y Talleres por Pavón sumó otro capítulo y pasa a 2027",
+      "ts": "2027-01-01T04:05:25.625163+00:00",
+      "video": "wQg-Y48h6T0"
     }
   ],
   "recent_styles": [
-    {
-      "format": "tres_cosas",
-      "hook": "pregunta",
-      "opening": "¿Sabías qué figura de Boca superó a Lionel Messi y a Neymar en una estadística internacional?",
-      "ts": "2026-12-29T10:08:05.165958+00:00"
-    },
     {
       "format": "debate",
       "hook": "atencion",
@@ -810,19 +798,15 @@
       "hook": "numero",
       "opening": "Cuatro futbolistas de Boca integran el once ideal de Sudamérica en la tradicional encuesta del diario El País.",
       "ts": "2026-12-31T18:57:23.627306+00:00"
+    },
+    {
+      "format": "ultimo_momento",
+      "hook": "dato",
+      "opening": "Ángel Romero finalizó su contrato y se despidió definitivamente de Boca.",
+      "ts": "2027-01-01T04:05:25.625163+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-30T02:06:41.901362+00:00",
-      "video": "nOXBEdNDAkc",
-      "title": "Nueva copa internacional oficial confirmada para Boca",
-      "script": "Veintitrés títulos internacionales tiene Boca en su vitrina, y la cuenta podría agrandarse muy pronto. La AFA y la Asociación Uruguaya de Fútbol tienen avanzadas las gestiones para crear un nuevo certamen binacional. Esta competencia oficial enfrentará en su primera edición a Boca, como campeón de la Copa Argentina, frente a Nacional, ganador de la Copa Uruguay. La realización ya está confirmada internamente con su formato resuelto, y el título sumará para los logros internacionales del vencedor. En paralelo, el club definió que el zaguero Matías Satas, de apenas dieciocho años, no saldrá a préstamo y seguirá en el plantel del Vasco Arruabarrena. Para bancar el contenido de la mitad más uno, no dudes en suscribirte.",
-      "topics": [
-        "Cómo se jugará la nueva copa internacional que tendrá a Boca en su primera edición",
-        "La importante decisión que tomó Boca con una de sus máximas promesas que jugó apenas 90 minutos en Primera"
-      ]
-    },
     {
       "ts": "2026-12-30T10:09:27.854923+00:00",
       "video": "ydX8szZUIIo",
@@ -875,6 +859,17 @@
         "Se calienta la Recopa: el arquero de Palmeiras se quejó de que Paredes haya ganado el premio Rey de América",
         "Los cuatro jugadores de Boca que fueron elegidos en el 11 ideal de Sudamérica en 2026",
         "Messi se sumó a Atenas de Río Cuarto, el próximo rival de Boca en la Copa Argentina"
+      ]
+    },
+    {
+      "ts": "2027-01-01T04:05:25.625163+00:00",
+      "video": "wQg-Y48h6T0",
+      "title": "Ángel Romero se despidió de Boca y novedades en el caso Pavón",
+      "script": "Ángel Romero finalizó su contrato y se despidió definitivamente de Boca. El delantero cerró su etapa en el club tras cumplir el vínculo de un año que lo ligaba a la institución. Para decir adiós, compartió en sus redes un emotivo mensaje junto a su mujer y sus hijos en Boca Predio, acompañados por las tres copas obtenidas en 2026. Por otro lado, hay novedades en el conflicto judicial con Talleres por los dos millones y medio de dólares vinculados a Cristian Pavón. El conjunto cordobés presentó ante la Justicia civil su predio de entrenamiento habitual como garantía para intentar liberar los fondos de sus cuentas embargadas. Para terminar, tras su salida de Boca, la delantera Kishi Núñez continuará su carrera en el futsal femenino de Barracas Central. Hacé valer tu pasión y acordate de suscribirte.",
+      "topics": [
+        "El jugador que se despidió de Boca agradeciendo por el sueño cumplido",
+        "El nuevo destino de Kishi Núñez tras haber puesto en pausa su carrera y la emotiva despedida de Boca Juniors",
+        "La disputa entre Boca y Talleres por Pavón sumó otro capítulo y pasa a 2027"
       ]
     }
   ]
