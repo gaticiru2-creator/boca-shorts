@@ -1,18 +1,6 @@
 {
   "used": [
     {
-      "id": "https://lanumero12.com.ar/boca-contrato-ignacio-moroni-y-leon-astrada/",
-      "title": "Boca blindó a dos juveniles que Arruabarrena convocó para la pretemporada",
-      "ts": "2026-12-18T18:07:44.854573+00:00",
-      "video": "2EAv1RVjy_o"
-    },
-    {
-      "id": "https://bolavip.com/ar/boca/boca-hoy-fechas-de-la-recopa-el-interes-por-tiago-palacios-y-varias-mejoras-de-contrato",
-      "title": "Boca hoy: fechas de la Recopa, el interés por Tiago Palacios y varias mejoras de contrato",
-      "ts": "2026-12-18T18:07:44.854573+00:00",
-      "video": "2EAv1RVjy_o"
-    },
-    {
       "id": "https://www.ole.com.ar/boca-juniors/nueva-vida-negro-ibarra-lejos-bombonera_0_OOsISwwqnj.html",
       "title": "La nueva vida del Negro Ibarra lejos de la Bombonera",
       "ts": "2026-12-19T01:30:43.708286+00:00",
@@ -742,15 +730,33 @@
       "title": "Se fueron de Boca: los 3 jugadores que quedaron libres con el arranque del 2027",
       "ts": "2027-01-01T12:10:19.018130+00:00",
       "video": "Dnq1Vyi8Fs0"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/77-anos-murio-chango-pena-veces-campeon-boca_0_eikq97SsM1.html",
+      "title": "A sus 77 años, murió Ignacio Peña, tres veces campeón con Boca",
+      "ts": "2027-01-01T20:03:51.556419+00:00",
+      "video": "shjk5WgnE_c"
+    },
+    {
+      "id": "https://www.ole.com.ar/futbol-primera/liga-profesional-2027-formato-fixture-fechas-playoffs-finales_0_cLNLwiYxTq.html",
+      "title": "Liga Profesional 2027: formato, fixture completo, las fechas de los playoffs y de las finales",
+      "ts": "2027-01-01T20:03:51.556419+00:00",
+      "video": "shjk5WgnE_c"
+    },
+    {
+      "id": "https://www.infobae.com/deportes/2027/01/01/bomba-en-el-mercado-manchester-united-estaria-dispuesto-a-pagar-la-clausula-de-una-joven-figura-de-boca-juniors/",
+      "title": "Bomba en el mercado: Manchester United estaría dispuesto a pagar la cláusula de una joven figura de Boca Juniors",
+      "ts": "2027-01-01T20:03:51.556419+00:00",
+      "video": "shjk5WgnE_c"
+    },
+    {
+      "id": "https://bolavip.com/ar/boca/manchester-united-podria-pagar-la-clausula-de-rescision-de-leonel-flores-para-sacarlo-de-boca",
+      "title": "Manchester United podría pagar la cláusula de rescisión de Leonel Flores para sacarlo de Boca",
+      "ts": "2027-01-01T20:03:51.556419+00:00",
+      "video": "shjk5WgnE_c"
     }
   ],
   "recent_styles": [
-    {
-      "format": "a_fondo",
-      "hook": "numero",
-      "opening": "Veintitrés títulos internacionales tiene Boca en su vitrina, y la cuenta podría agrandarse muy pronto.",
-      "ts": "2026-12-30T02:06:41.901362+00:00"
-    },
     {
       "format": "ultimo_momento",
       "hook": "dato",
@@ -792,20 +798,15 @@
       "hook": "si_te_perdiste",
       "opening": "¿Te distrajiste en el inicio del año?",
       "ts": "2027-01-01T12:10:19.018130+00:00"
+    },
+    {
+      "format": "tres_cosas",
+      "hook": "pregunta",
+      "opening": "¿Estás al tanto de las novedades que sacuden al mundo Boca en este arranque de año?",
+      "ts": "2027-01-01T20:03:51.556419+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-30T19:14:28.755136+00:00",
-      "video": "3M-JbYpdG3k",
-      "title": "Ofertón por Merentiel y Marchesín cambia de club",
-      "script": "Si estuviste desconectado en las últimas horas, te perdiste una oferta muy importante que llegó a las oficinas del club. Tigres de México mandó una propuesta formal de cuatro millones de dólares por el setenta por ciento del pase de Miguel Merentiel. La dirigencia xeneize la consideró insuficiente y la rechazó, ya que pretende ocho millones de dólares por la ficha de la Bestia, cuyo contrato termina recién a fines de 2027. Por otro lado, Agustín Marchesín, que quedó libre de Boca y tenía un acuerdo verbal con Estudiantes de La Plata, cambió de rumbo y jugará en Independiente por dos temporadas. ¿Vos qué harías con Merentiel si los mexicanos se acercan a esa cifra: lo retenés como sea o lo vendés? Dejá tu postura y acordate de suscribirte.",
-      "topics": [
-        "No va a Estudiantes: Agustín Marchesín acordó con otro club tras dejar Boca",
-        "El panorama de la negociación entre Tigres y Boca por Miguel Merentiel: la postura del delantero",
-        "La postura de Tigres por Merentiel tras conocer las condiciones que pone Boca para vender al delantero"
-      ]
-    },
     {
       "ts": "2026-12-31T02:56:03.106198+00:00",
       "video": "J8vj_syq3sc",
@@ -857,6 +858,18 @@
       "topics": [
         "La emotiva carta de despedida de Agustín Marchesín: \"Gracias, Boca\"",
         "Se fueron de Boca: los 3 jugadores que quedaron libres con el arranque del 2027"
+      ]
+    },
+    {
+      "ts": "2027-01-01T20:03:51.556419+00:00",
+      "video": "shjk5WgnE_c",
+      "title": "3 cosas que tenés que saber de Boca en el inicio de 2027",
+      "script": "¿Estás al tanto de las novedades que sacuden al mundo Boca en este arranque de año? Prestá atención porque hay tres cosas que tenés que saber. La primera: según versiones de la prensa inglesa, Manchester United evalúa activar la cláusula de rescisión del juvenil Leonel Flores, extremo de diecinueve años, aunque por ahora no hay nada confirmado. La segunda es una noticia de luto para el pueblo bostero: falleció a los setenta y siete años Ramón Ignacio Peña, el recordado Chango, delantero que conquistó tres títulos con el club entre 1969 y 1970. Y la tercera tiene que ver con el torneo local: la AFA confirmó que el Torneo Apertura comenzará el veinticuatro de enero, con treinta equipos y definición por playoffs. Para estar siempre al día con las noticias, animate a suscribirte.",
+      "topics": [
+        "A sus 77 años, murió Ignacio Peña, tres veces campeón con Boca",
+        "Liga Profesional 2027: formato, fixture completo, las fechas de los playoffs y de las finales",
+        "Bomba en el mercado: Manchester United estaría dispuesto a pagar la cláusula de una joven figura de Boca Juniors",
+        "Manchester United podría pagar la cláusula de rescisión de Leonel Flores para sacarlo de Boca"
       ]
     }
   ]
