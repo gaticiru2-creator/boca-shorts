@@ -1,30 +1,6 @@
 {
   "used": [
     {
-      "id": "https://www.ole.com.ar/boca-juniors/carlos-tevez-partido-despedida-dia-hora-tv-ver-tv-online-invitados-equipos_0_9bFcgGUZGQ.html",
-      "title": "Despedida de Carlos Tevez: hora, TV, lista de invitados y todos los detalles",
-      "ts": "2026-12-18T10:08:39.095133+00:00",
-      "video": "FIUI37x4cFA"
-    },
-    {
-      "id": "https://www.ole.com.ar/futbol-primera/carlos-tevez-entrevista-exclusiva-ole-despedida-boca-seleccion-riquelme-arruabarrena-scaloni-maradona-messi_0_v55nTxTpYs.html",
-      "title": "Tevez con Olé: el sueño de dirigir Boca, el fútbol potrero, “el tiempo de Román”, Maradona y los secretos de un carrerón",
-      "ts": "2026-12-18T10:08:39.095133+00:00",
-      "video": "FIUI37x4cFA"
-    },
-    {
-      "id": "https://www.infobae.com/deportes/2026/12/18/superclasicos-a-la-vista-los-dos-titulos-que-podria-definir-river-plate-ante-boca-juniors-si-gana-el-trofeo-de-campeones/",
-      "title": "Superclásicos a la vista: los dos títulos que podría definir River Plate ante Boca Juniors si gana el Trofeo de Campeones",
-      "ts": "2026-12-18T10:08:39.095133+00:00",
-      "video": "FIUI37x4cFA"
-    },
-    {
-      "id": "https://bolavip.com/ar/boca/boca-hoy-ubeda-respaldo-a-merentiel-volvio-a-hablar-riquelme-y-la-lesion-de-ayrton-costa",
-      "title": "Boca hoy: Úbeda respaldó a Merentiel, volvió a hablar Riquelme y la lesión de Ayrton Costa",
-      "ts": "2026-12-18T10:08:39.095133+00:00",
-      "video": "FIUI37x4cFA"
-    },
-    {
       "id": "https://lanumero12.com.ar/boca-contrato-ignacio-moroni-y-leon-astrada/",
       "title": "Boca blindó a dos juveniles que Arruabarrena convocó para la pretemporada",
       "ts": "2026-12-18T18:07:44.854573+00:00",
@@ -754,15 +730,21 @@
       "title": "La disputa entre Boca y Talleres por Pavón sumó otro capítulo y pasa a 2027",
       "ts": "2027-01-01T04:05:25.625163+00:00",
       "video": "wQg-Y48h6T0"
+    },
+    {
+      "id": "https://planetabj.com/noticias/la-emotiva-carta-de-despedida-de-agustin-marchesin-gracias-boca-aPWYH0V5qurC/",
+      "title": "La emotiva carta de despedida de Agustín Marchesín: \"Gracias, Boca\"",
+      "ts": "2027-01-01T12:10:19.018130+00:00",
+      "video": "Dnq1Vyi8Fs0"
+    },
+    {
+      "id": "https://planetabj.com/noticias/se-fueron-de-boca-los-3-jugadores-que-quedaron-libres-con-el-arranque-del-2027-apRVu0T5kM9c/",
+      "title": "Se fueron de Boca: los 3 jugadores que quedaron libres con el arranque del 2027",
+      "ts": "2027-01-01T12:10:19.018130+00:00",
+      "video": "Dnq1Vyi8Fs0"
     }
   ],
   "recent_styles": [
-    {
-      "format": "debate",
-      "hook": "atencion",
-      "opening": "¡Paren la pelota, que vienen dos temas calientes!",
-      "ts": "2026-12-29T18:03:58.200373+00:00"
-    },
     {
       "format": "a_fondo",
       "hook": "numero",
@@ -804,20 +786,15 @@
       "hook": "dato",
       "opening": "Ángel Romero finalizó su contrato y se despidió definitivamente de Boca.",
       "ts": "2027-01-01T04:05:25.625163+00:00"
+    },
+    {
+      "format": "a_fondo",
+      "hook": "si_te_perdiste",
+      "opening": "¿Te distrajiste en el inicio del año?",
+      "ts": "2027-01-01T12:10:19.018130+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-30T10:09:27.854923+00:00",
-      "video": "ydX8szZUIIo",
-      "title": "Amistoso de verano confirmado y Paredes candidato a Rey de América",
-      "script": "Boca ya tiene confirmado su primer gran amistoso de verano: enfrentará a Nacional de Uruguay en plena pretemporada de enero. El equipo de Rodolfo Arruabarrena se medirá ante el gigante charrúa antes de iniciar las competencias oficiales del año. Además, Leandro Paredes cerró un 2026 brillante con su nominación oficial al premio Rey de América, la histórica distinción del diario uruguayo El País al mejor futbolista del continente, tras haber ganado tres títulos en la temporada. Por su parte, Alexis Mac Allister llenó de orgullo a los hinchas al comparar a Liverpool con Boca por la pasión de su gente y la exigencia de darlo todo. Para seguir bien de cerca toda la actualidad xeneize, asegurate de suscribirte.",
-      "topics": [
-        "Alexis Mac Allister comparó al Liverpool con Boca Juniors: con qué otro club inglés emparejó a River Plate",
-        "Amistosos confirmados: Boca y River enfrentarán a Nacional y Peñarol en plena pretemporada",
-        "Paredes, candidato al premio Rey de Américas: qué es y qué ídolos de Boca ya lo ganaron"
-      ]
-    },
     {
       "ts": "2026-12-30T19:14:28.755136+00:00",
       "video": "3M-JbYpdG3k",
@@ -870,6 +847,16 @@
         "El jugador que se despidió de Boca agradeciendo por el sueño cumplido",
         "El nuevo destino de Kishi Núñez tras haber puesto en pausa su carrera y la emotiva despedida de Boca Juniors",
         "La disputa entre Boca y Talleres por Pavón sumó otro capítulo y pasa a 2027"
+      ]
+    },
+    {
+      "ts": "2027-01-01T12:10:19.018130+00:00",
+      "video": "Dnq1Vyi8Fs0",
+      "title": "La primera baja confirmada para Arruabarrena en 2027",
+      "script": "¿Te distrajiste en el inicio del año? Prestá atención porque Rodolfo Arruabarrena ya empezó a recortar el plantel para la pretemporada que arranca este dos de enero. Con la llegada de 2027, Juan Ramírez quedó libre al finalizar su contrato y se despidió definitivamente de Boca. El volante, que no juega desde 2024, estuvo todo el último año marginado sin conseguir club. Al no estar en los planes del técnico, se marcha con el pase en su poder. Además, como actualización, Agustín Marchesín compartió una emotiva carta de despedida tras dos años en el club, luego de que el DT le avisara que no lo tendría en cuenta tras su rotura de ligamentos en abril. Sumate a la comunidad dándole a suscribirte.",
+      "topics": [
+        "La emotiva carta de despedida de Agustín Marchesín: \"Gracias, Boca\"",
+        "Se fueron de Boca: los 3 jugadores que quedaron libres con el arranque del 2027"
       ]
     }
   ]
