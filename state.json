@@ -1,30 +1,6 @@
 {
   "used": [
     {
-      "id": "https://www.ole.com.ar/boca-juniors/nueva-vida-negro-ibarra-lejos-bombonera_0_OOsISwwqnj.html",
-      "title": "La nueva vida del Negro Ibarra lejos de la Bombonera",
-      "ts": "2026-12-19T01:30:43.708286+00:00",
-      "video": "0dg3WFheSvg"
-    },
-    {
-      "id": "https://www.ole.com.ar/futbol-internacional/palmeiras-jefte-doping-furosemida-wada-boca_0_FSr5sci7kX.html",
-      "title": "Dos años de suspensión por doping para un jugador de Palmeiras",
-      "ts": "2026-12-19T01:30:43.708286+00:00",
-      "video": "0dg3WFheSvg"
-    },
-    {
-      "id": "https://www.ole.com.ar/boca-juniors/invitado-boca-evraapache-europeo-despedida-tevez-cumplira-sueno-jugar-bombonera_0_MBJlDMO1j1.html",
-      "title": "El invitado europeo a la despedida de Tevez que cumplirá el sueño de jugar en la Bombonera",
-      "ts": "2026-12-19T01:30:43.708286+00:00",
-      "video": "0dg3WFheSvg"
-    },
-    {
-      "id": "https://www.ole.com.ar/boca-juniors/video-carlos-tevez-subio-obelisco-pateo-penales-evra-park-ji-sung-wanchope-abila_0_PKbgGfWm17.html",
-      "title": "Video: Carlos Tevez se subió al Obelisco y pateó penales con Patrice Evra, Park-Ji sung y Wanchope Ábila",
-      "ts": "2026-12-19T01:30:43.708286+00:00",
-      "video": "0dg3WFheSvg"
-    },
-    {
       "id": "https://lanumero12.com.ar/rodrigo-battaglia-renovacion-contrato-boca/",
       "title": "Rodrigo Battaglia acordó la renovación de su contrato con Boca",
       "ts": "2026-12-19T09:05:36.974728+00:00",
@@ -754,15 +730,27 @@
       "title": "Manchester United podría pagar la cláusula de rescisión de Leonel Flores para sacarlo de Boca",
       "ts": "2027-01-01T20:03:51.556419+00:00",
       "video": "shjk5WgnE_c"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/fuerte-decision-arruabarrena-jugadores-vuelven-prestamo_0_6BxeIlbFQI.html",
+      "title": "La tajante decisión de Arruabarrena con los jugadores que deben volver a Boca",
+      "ts": "2027-01-02T05:05:43.710446+00:00",
+      "video": "wR8zcmqaJaI"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/deseo-oculto-matias-galarza-medio-disputa-judicial-boca-talleres_0_EW7Wlrqm15.html",
+      "title": "El deseo para el año nuevo de Matías Galarza, en medio de la disputa judicial entre Boca y Talleres",
+      "ts": "2027-01-02T05:05:43.710446+00:00",
+      "video": "wR8zcmqaJaI"
+    },
+    {
+      "id": "https://www.ole.com.ar/boca-juniors/boca-superclasico-river-rodolfoarruabarrena-racing-sanlorenzo-copaargentina-independiente-bombonera-lautarodilollo-leandroparedes-monumental-facundoherrera-miguelmerentiel-exequielzeballos-avellaneda_0_FmkAQuCalm.html",
+      "title": "Un punto clave para el Boca en la cima: invicto en clásicos y festejos contra todos los grandes",
+      "ts": "2027-01-02T05:05:43.710446+00:00",
+      "video": "wR8zcmqaJaI"
     }
   ],
   "recent_styles": [
-    {
-      "format": "ultimo_momento",
-      "hook": "dato",
-      "opening": "Boca ya tiene confirmado su primer gran amistoso de verano: enfrentará a Nacional de Uruguay en plena pretemporada de enero.",
-      "ts": "2026-12-30T10:09:27.854923+00:00"
-    },
     {
       "format": "debate",
       "hook": "si_te_perdiste",
@@ -804,20 +792,15 @@
       "hook": "pregunta",
       "opening": "¿Estás al tanto de las novedades que sacuden al mundo Boca en este arranque de año?",
       "ts": "2027-01-01T20:03:51.556419+00:00"
+    },
+    {
+      "format": "resumen",
+      "hook": "atencion",
+      "opening": "¡Atenti, Xeneize, hay cambios que no te podés perder!",
+      "ts": "2027-01-02T05:05:43.710446+00:00"
     }
   ],
   "recent_videos": [
-    {
-      "ts": "2026-12-31T02:56:03.106198+00:00",
-      "video": "J8vj_syq3sc",
-      "title": "Tres novedades clave del Xeneize para 2027",
-      "script": "¡Atenti, Xeneize, esto es lo que no podés perder! Primero, el ex juvenil Ezequiel González, que dejó Boca al terminar su contrato, ya tiene nuevo destino: firmó con el Burgos CF de la Segunda española y será cedido al Recreativo de Huelva para esta temporada. Segundo, la dirigencia del Xeneize, liderada por Juan Román Riquelme y Rodolfo Arruabarrena, reveló su plan para 2027: mantener a las figuras clave, reforzar puestos puntuales y montar un plantel con más variantes, listo para la Libertadores y los demás títulos del año. Tercero, Boca y River dejaron claro que no jugarán la Supercopa Internacional en marzo, prefiriendo enfocarse en otras prioridades antes del inicio de la temporada. Suscribite y seguí al Xeneiza al pie de la cancha.",
-      "topics": [
-        "El ex Boca que fue presentado en dos clubes españoles a la vez",
-        "Boca recargado: el plan de Riquelme y Arruabarrena para potenciar al tricampeón en el mercado de pases",
-        "Boca y River no quieren jugar la Supercopa Internacional en marzo"
-      ]
-    },
     {
       "ts": "2026-12-31T11:13:16.258684+00:00",
       "video": "1KGViPRIemE",
@@ -870,6 +853,17 @@
         "Liga Profesional 2027: formato, fixture completo, las fechas de los playoffs y de las finales",
         "Bomba en el mercado: Manchester United estaría dispuesto a pagar la cláusula de una joven figura de Boca Juniors",
         "Manchester United podría pagar la cláusula de rescisión de Leonel Flores para sacarlo de Boca"
+      ]
+    },
+    {
+      "ts": "2027-01-02T05:05:43.710446+00:00",
+      "video": "wR8zcmqaJaI",
+      "title": "Arruabarrena decide, Galarza sueña y Boca invicto en clásicos",
+      "script": "¡Atenti, Xeneize, hay cambios que no te podés perder! Rodolfo Arruabarrena dejó claro que los jugadores que vuelven de préstamo no entrenarán mañana en Boca Predio; los citó para el 9 de enero, una semana después del inicio de la pretemporada. Por otro lado, el volante de Talleres, Matías Galarza, volvió a alentar su sueño de vestir la X, subiendo a Instagram una frase que avivó la ilusión de los hinchas. Y cerramos con una buena noticia: en el 2026 Boca terminó invicto frente a los cuatro grandes, sumando cinco victorias y cuatro empates sin ninguna derrota en clásicos. Seguí la pasión del Xeneize, presioná “suscribirte” y no te pierdas nada.",
+      "topics": [
+        "La tajante decisión de Arruabarrena con los jugadores que deben volver a Boca",
+        "El deseo para el año nuevo de Matías Galarza, en medio de la disputa judicial entre Boca y Talleres",
+        "Un punto clave para el Boca en la cima: invicto en clásicos y festejos contra todos los grandes"
       ]
     }
   ]
